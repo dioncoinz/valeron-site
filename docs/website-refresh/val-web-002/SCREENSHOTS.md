@@ -1,5 +1,7 @@
 # Before-and-after homepage screenshots
 
+Latest caption-only refinement, candidate 299090c: [desktop hero](evidence/caption-refinement/hero-1440.png), [mobile hero](evidence/caption-refinement/hero-390.png), [320px](evidence/caption-refinement/hero-320.png), [tablet](evidence/caption-refinement/hero-768.png). The earlier full-page comparisons below retain the former caption as historical evidence; no other content or styling changed.
+
 Before: live production at cec51d9a2a37f734c20624b65d87dbc7648492a9.
 After: protected Vercel preview at 62970ffa14a62e819f09a97add8964d70e058467. This supersedes the initial candidate after a bounded image-width fix eliminated an observed loading shift.
 

@@ -4,10 +4,10 @@ Status: proposal only. The owner's VAL-WEB-002 implementation brief explicitly s
 
 ## Exact candidate for review
 
-- Application commit: 62970ffa14a62e819f09a97add8964d70e058467.
+- Application commit: 299090c6d2cda06b3fe572c5f310e3e3da55ec74 (owner-requested caption refinement; supersedes 62970ff).
 - Branch: work/val-web-002-homepage.
-- Protected preview: dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY.
-- URL: https://valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app.
+- Protected preview: dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS.
+- URL: https://valeron-site-luz01831m-dions-projects-820a4cef.vercel.app.
 - Production baseline / rollback target: dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi, commit cec51d9a2a37f734c20624b65d87dbc7648492a9.
 - Baseline deployment URL: https://valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app.
 

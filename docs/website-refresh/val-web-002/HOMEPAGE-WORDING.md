@@ -13,7 +13,6 @@ Practical software that helps industrial businesses manage their assets, people 
 
 Explore Shunter
 Book a demo
-AI-generated industrial scene.
 
 For contractors, mining services, labour hire and fleet operators.
 Start small. Grow with your business.

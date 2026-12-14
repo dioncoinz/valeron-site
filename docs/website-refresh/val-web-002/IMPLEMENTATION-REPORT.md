@@ -1,5 +1,7 @@
 # VAL-WEB-002 implementation review
 
+Current candidate update, 14 December 2026: **299090c6d2cda06b3fe572c5f310e3e3da55ec74** removes only the public hero caption at the owner's request. The image and internal provenance remain. Preview: https://valeron-site-luz01831m-dions-projects-820a4cef.vercel.app, deployment **dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS**. [Refinement record and checks](CAPTION-REFINEMENT.md) supersede the caption/identity statements in the original implementation record below. Production approval is still required.
+
 Status: implementation complete; production approval gate. VAL-WEB-001 remains deployed and closed; VAL-WEB-003 has not commenced.
 
 Application candidate **62970ffa14a62e819f09a97add8964d70e058467**, branch **work/val-web-002-homepage**. Protected preview **dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY**, READY at **14 December 2026, 14:53:31.210 AWST**: https://valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app. Use existing Vercel access. Protection remains enabled; no publicly accessible share link was created.

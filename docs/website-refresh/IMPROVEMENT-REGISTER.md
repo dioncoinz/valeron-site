@@ -4,6 +4,8 @@
 
 ## VAL-WEB-002 current dispositions
 
+Caption refinement: the owner explicitly requested removal of the public generated-image caption. Candidate 299090c retains the same image and internal provenance without replacement public text; this supersedes the initial labelled-image disposition below. No other content/design change. See [refinement verification](val-web-002/CAPTION-REFINEMENT.md).
+
 | Item | State / evidence | Next action |
 |---|---|---|
 | Approved commercial homepage | Eight sections implemented on protected preview; Shunter flagship, independent Metricz/products, founder and industry discovery preserved | Owner review and production approval; package stays open |
