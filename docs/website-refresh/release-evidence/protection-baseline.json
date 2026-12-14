@@ -1,0 +1,40 @@
+{
+  "result": {
+    "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+    "name": "valeron-site",
+    "framework": "nextjs",
+    "accountId": "team_7hT5ujcaNeaF9sdcjQj2IqXb",
+    "createdAt": 1770708979679,
+    "updatedAt": 1791287529265,
+    "nodeVersion": "24.x",
+    "live": false,
+    "latestDeployment": {
+      "id": "dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL",
+      "url": "valeron-site-g5v2bdbsr-dions-projects-820a4cef.vercel.app",
+      "createdAt": 1791287511359,
+      "readyState": "READY",
+      "target": "production"
+    },
+    "domains": [
+      "valeron.com.au",
+      "valeron-site-xi.vercel.app",
+      "www.valeron.com.au",
+      "valeron-site-dions-projects-820a4cef.vercel.app",
+      "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+    ],
+    "passwordProtection": {
+      "enabled": false,
+      "deploymentType": null
+    },
+    "ssoProtection": {
+      "enabled": true,
+      "deploymentType": "all_except_custom_domains"
+    },
+    "trustedIps": {
+      "enabled": false,
+      "deploymentType": null,
+      "addresses": [],
+      "protectionMode": null
+    }
+  }
+}

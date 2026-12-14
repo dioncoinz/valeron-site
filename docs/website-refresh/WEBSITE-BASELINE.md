@@ -1,5 +1,7 @@
 # Website and environment baseline
 
+**Historical baseline retained.** VAL-WEB-001 is now closed and production verified at cec51d9a2a37f734c20624b65d87dbc7648492a9. See [final release record](PRODUCTION-RELEASE.md) for the new production identity, unchanged-content/SEO verification and accepted cosmetic generated OG exception. The baseline evidence below remains unchanged.
+
 Frozen pre-implementation baseline. Current candidate changes and comparison exceptions are recorded in [IMPLEMENTATION-REPORT.md](IMPLEMENTATION-REPORT.md); this baseline is retained for audit history.
 Recorded 14 December 2026, Australia/Perth. Evidence is a point-in-time observation, not continuing monitoring.
 

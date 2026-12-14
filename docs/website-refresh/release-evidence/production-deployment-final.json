@@ -1,0 +1,42 @@
+{
+  "deployment": {
+    "id": "dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+    "name": "valeron-site",
+    "url": "valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app",
+    "type": "LAMBDAS",
+    "state": "READY",
+    "createdAt": 1797227750331,
+    "creator": {
+      "uid": "VoZamdUBec8wr84FDVqyAH4U",
+      "username": "dioncoinz-6532"
+    },
+    "project": {
+      "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+      "name": "valeron-site",
+      "framework": "nextjs"
+    },
+    "meta": {
+      "githubCommitRef": "master",
+      "githubCommitSha": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+      "githubCommitMessage": "Fix analytics privacy and enquiry integrity; patch critical dependencies",
+      "githubRepo": "valeron-site",
+      "githubOrg": "dioncoinz"
+    },
+    "alias": [
+      "valeron.com.au",
+      "valeron-site-xi.vercel.app",
+      "www.valeron.com.au",
+      "valeron-site-dions-projects-820a4cef.vercel.app",
+      "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+    ],
+    "target": "production",
+    "regions": [
+      "iad1"
+    ],
+    "buildingAt": 1797227751192,
+    "ready": 1797227773956,
+    "readyState": "READY",
+    "source": "git",
+    "aliasError": null
+  }
+}

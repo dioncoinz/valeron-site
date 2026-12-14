@@ -1,0 +1,44 @@
+{
+  "result": {
+    "deployment": {
+      "id": "dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL",
+      "name": "valeron-site",
+      "url": "valeron-site-g5v2bdbsr-dions-projects-820a4cef.vercel.app",
+      "type": "LAMBDAS",
+      "state": "READY",
+      "createdAt": 1791287511359,
+      "creator": {
+        "uid": "VoZamdUBec8wr84FDVqyAH4U",
+        "username": "dioncoinz-6532"
+      },
+      "project": {
+        "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+        "name": "valeron-site",
+        "framework": "nextjs"
+      },
+      "meta": {
+        "githubCommitRef": "master",
+        "githubCommitSha": "ff66c7eaa9741d7119a380b143904f40b1ede801",
+        "githubCommitMessage": "Align About portrait with founder name",
+        "githubRepo": "valeron-site",
+        "githubOrg": "dioncoinz"
+      },
+      "alias": [
+        "valeron.com.au",
+        "valeron-site-xi.vercel.app",
+        "www.valeron.com.au",
+        "valeron-site-dions-projects-820a4cef.vercel.app",
+        "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+      ],
+      "target": "production",
+      "regions": [
+        "iad1"
+      ],
+      "buildingAt": 1791287512597,
+      "ready": 1791287528859,
+      "readyState": "READY",
+      "source": "git",
+      "aliasError": null
+    }
+  }
+}

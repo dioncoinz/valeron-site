@@ -1,12 +1,8 @@
 # VAL-WEB-001 — Audit and implementation approval report
 
-**14 December 2026 / Australia/Perth / Current decision: stop at the production approval gate.**
+**Final status: VAL-WEB-001 CLOSED, 14 December 2026.** Production commit cec51d9a2a37f734c20624b65d87dbc7648492a9, deployment dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi, READY at 13:56:13.956 AWST. Protected preview and mandatory production verification passed. See [final release record](PRODUCTION-RELEASE.md), [release register](RELEASE-REGISTER.md) and [GA4 owner actions](GA4-OWNER-HANDOVER.md).
 
-## Controlled implementation update
-
-The owner approved stages 1-7, retaining G-SW6LXY29P7 and automatic page views. This supersedes the earlier implementation gate and manual-pageview proposal. Candidate implementation and isolated verification are complete; no production deployment or live settings change occurred.
-
-Read [IMPLEMENTATION-REPORT.md](IMPLEMENTATION-REPORT.md), [SECURITY-REMEDIATION.md](SECURITY-REMEDIATION.md) and [RELEASE-REGISTER.md](RELEASE-REGISTER.md). Candidate audit: 0 critical, 10 high, 7 moderate. Enquiry, privacy, navigation and environment-isolation checks pass. A generated homepage Open Graph fingerprint/rendering difference remains for explicit review. Historical reporting dates remain unconfirmed and non-blocking.
+The controlled implementation and conditional production release were approved and completed. Security: 0 critical, 10 high, 7 moderate; residual usage review identified no unacceptable production risk for this scope. OG cosmetic exception accepted. Reporting/account/privacy follow-ups remain explicit owner actions. The initial audit below is preserved as historical evidence.
 
 ## Original audit record - historical findings
 

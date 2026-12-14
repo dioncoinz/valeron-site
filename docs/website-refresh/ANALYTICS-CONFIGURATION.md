@@ -1,6 +1,6 @@
 # Analytics configuration and enquiry contract
 
-14 December 2026. Controlled implementation approved locally; production and account settings unchanged. The owner's approval supersedes the audit's proposed manual page-view architecture.
+14 December 2026. Deployed and verified in production; GA account settings unchanged. See [release record](PRODUCTION-RELEASE.md) and [six owner actions](GA4-OWNER-HANDOVER.md). The owner's approval supersedes the audit's proposed manual page-view architecture.
 
 ## Existing event ownership retained
 
@@ -28,7 +28,7 @@ Attempt state lives in the mounted form. Reload/navigation away or a changed pay
 
 The original intercepted production probe demonstrated synthetic name/phone in page-location payloads. This establishes an exposure path, not actual historic personal data. Account access/report dates remain unavailable. An authorised administrator should, after approval, investigate a bounded date range for unsafe parameter names in location/referrer/campaign dimensions, inspect derived events and downstream exports, and retain redacted counts/dates only. Do not copy suspected identifying rows into this repository. Restrict access and stop unsafe campaign-link generation while investigating.
 
-If real prohibited data is confirmed, prepare a separately approved scoped deletion request for affected dates/parameters/events, assess reporting loss and downstream copies, and review [Google's deletion process](https://support.google.com/analytics/answer/9940393). No historical deletion or live settings changes occurred. Deploying this candidate contains the tested website path; it does not clean history or other sources.
+If real prohibited data is confirmed, prepare a separately approved scoped deletion request for affected dates/parameters/events, assess reporting loss and downstream copies, and review [Google's deletion process](https://support.google.com/analytics/answer/9940393). No historical deletion or live settings changes occurred. The deployed release contains the tested website path; it does not clean history or other sources.
 
 Manual owner checks, not performed:
 
@@ -36,6 +36,6 @@ Manual owner checks, not performed:
 - Review generate_lead key-event status and duplicate account-created events. Proposed counting: once per event for accepted enquiries. Changes require approval.
 - Optional event dimensions: form_name, solution_interest, product, cta_id, placement, page_path. Never receipts or identity fields.
 - Confirm timezone/currency/retention and privacy policy. No live setting change is required merely to deploy this code.
-- After approved rollout, verify actual ingestion and processed session attribution, and obtain dated GSC exports. Local interception cannot prove account reports.
+- Following this completed rollout, verify actual ingestion and processed session attribution, and obtain dated GSC exports. Local and production interception cannot prove account reports.
 
 Historical supplied figures: 53 active/new users, 47-second average engagement, 271 events, 60 sessions (40 direct, 13 Google organic), seven Book a Demo users. Reporting range is **unconfirmed and non-blocking**. Missing LinkedIn/key-event display does not establish zero activity.

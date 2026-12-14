@@ -1,40 +1,33 @@
-# Release register and production gate
+# Release register
 
-## VAL-WEB-001 candidate
+## VAL-WEB-001 — closed
 
 | Field | Record |
 |---|---|
-| Status | Controlled implementation verified locally; stopped at production approval gate |
-| Approval | Owner explicitly approved controlled stages 1-7; no deployment/live settings approval |
-| Branch | work/val-web-001-controlled; working-tree candidate, not committed or pushed |
-| Baseline SHA | ff66c7eaa9741d7119a380b143904f40b1ede801 |
-| Baseline production | dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL, https://valeron.com.au |
-| Hosting | Existing Vercel valeron-site project, team dions-projects-820a4cef; Node 24 |
-| Candidate preview | Local production-mode and preview-mode builds; no remote candidate deployment |
-| Source changes | Targeted Next/toolchain security update, analytics privacy/isolation/CTA events, enquiry acceptance/idempotency, examples campaign redirect, tests |
-| GA destination | G-SW6LXY29P7 only, existing automatic page views and enhanced form events retained |
-| Live GA/GTM/env changes | None |
-| Verification | Build/lint/types pass; 24 tests including HTTP pass; browser privacy/enquiry/navigation and environment isolation pass |
-| Security | Candidate 0 critical, 10 high, 7 moderate; live baseline still unpatched |
-| Review exception | Generated homepage OG cache fingerprint and local text rendering differ after the security update; authored metadata and all public-page screenshots preserved |
-| Closure | Open pending owner review, approved rollout and post-release acceptance; VAL-WEB-002 not started |
+| Status | CLOSED, 14 December 2026 at 14:02 AWST; mandatory release criteria passed |
+| Authority | Owner's conditional Production Release and Package Closure approval; conditions satisfied before deployment |
+| Production commit | cec51d9a2a37f734c20624b65d87dbc7648492a9 |
+| Production deployment | dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi; READY 13:56:13.956 AWST / 05:56:13.956 UTC |
+| Production URL | https://valeron.com.au |
+| Verified protected preview | dpl_2sEpTAov3USrGVU9ozprGZeZkMf2; same SHA |
+| Release process | Existing Git integration; exact candidate fast-forwarded to master without force |
+| Previous production | dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL |
+| Previous SHA | ff66c7eaa9741d7119a380b143904f40b1ede801; unchanged immediately before release |
+| Hosting | Vercel valeron-site / dions-projects-820a4cef; Node 24 |
+| Verification | Build/lint/types and 24 tests pass; protected preview and production browser/HTTP/SEO/enquiry/analytics checks pass |
+| Security | Both critical findings resolved in deployed release; 0 critical, 10 high, 7 moderate; scoped residual review found no unacceptable production risk |
+| Accepted exception | Minor generated OG fingerprint/font-metric difference; branding/readability/dimensions/function preserved; accepted preview equals production |
+| Analytics | G-SW6LXY29P7 only; automatic views retained; no live GA/GTM setting changes; test collection intercepted |
+| Controlled enquiry | One labelled real provider acceptance; identical receipt on replay; inbox receipt not independently verified |
+| Owner follow-up | Account/stream confirmation, Realtime, generate_lead key event, attribution, GSC link and bounded historical privacy review |
+| Next package | VAL-WEB-002 not commenced; ready for separately authorised planning |
 
-Review [implementation report](IMPLEMENTATION-REPORT.md), [security summary](SECURITY-REMEDIATION.md), [source hashes](implementation-evidence/CANDIDATE-SHA256SUMS.txt) and [evidence hashes](implementation-evidence/SHA256SUMS.txt). The candidate is reviewable locally; no commit identifier is claimed. Baseline raw evidence remains in evidence/.
+[Final release record](PRODUCTION-RELEASE.md) is authoritative. [Implementation report](IMPLEMENTATION-REPORT.md) retains the pre-release technical record. [Owner actions](GA4-OWNER-HANDOVER.md) distinguish website transmission verification from unverified account reporting. Closure documentation is versioned separately; the deployed application remains the exact SHA above.
 
-## Proposed production procedure — not executed
+## Rollback pathway — preserved, not executed
 
-1. Review the concrete candidate diff and evidence, including residual security findings, the generated OG exception, registered campaign policy and enquiry/analytics delivery limits. Resolve the OG exception explicitly: accept this framework-generated artifact change with the security update, or separately scope an image-preservation change. Do not silently waive the no-SEO-change constraint.
-2. Freeze the approved source as a commit on the existing work branch. Verify Git/Vercel integration and branch protection before push: master is potentially production-deploying. Record SHA, clean diff and exact project/team. Do not deploy a working tree that differs from the approved manifest.
-3. Build/deploy an existing protected Vercel Preview from that commit and verify environment=preview, tag suppression, no live email delivery, routes and generated assets. No new environment or infrastructure is needed. Local preview simulation is current evidence; remote platform verification remains outstanding.
-4. Obtain explicit production deployment approval for the exact candidate SHA, preview, documented exceptions and rollback target. No automatic/manual page-view cutover or live GA changes are required. If desired GA changes are separately approved, record their exact scope and reversal.
-5. Deploy through the verified existing Git/Vercel production path. Production must build with VERCEL_ENV=production; do not simply promote a preview-built artifact containing a statically suppressed tag. Verify the resulting artifact/environment, approval timestamp (Perth), SHA, deployment ID and aliases.
-6. Read-only smoke test apex/WWW, all priority routes, redirects, canonicals/robots/sitemap and public enquiry usability. Verify no duplicate tags, accepted-event contract and environment isolation. Synthetic email and analytics remain mocked unless the owner explicitly authorises a real end-to-end smoke test. Actual inbox receipt and GA ingestion were not proved locally.
-7. With approved account access, check the existing stream's actual events/key-event configuration and later processed session attribution. Preserve historical reporting; obtain reporting dates when available (non-blocking). Record post-release evidence and close VAL-WEB-001 only after acceptance.
+Target **dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL**, commit **ff66c7eaa9741d7119a380b143904f40b1ede801**, URL https://valeron-site-g5v2bdbsr-dions-projects-820a4cef.vercel.app. Its identity and READY state were checked before release. Reconfirm retention/eligibility and current production when executing; do not choose an unverified latest deployment.
 
-## Rollback procedure — documented, not executed
+Triggers: mandatory verification failure, unavailable pages, broken enquiries, duplicate delivery/leads, identifying analytics payloads, wrong destination/environment collection or material SEO/asset regression. Under the owner's release/rollback authority, select this exact deployment in the existing Vercel project and use Instant Rollback. Record failed/restored IDs and times; verify homepage, products/solutions, desktop/mobile navigation, enquiry, analytics and SEO again. [Vercel rollback guidance](https://vercel.com/docs/instant-rollback).
 
-Baseline candidate target: **dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL**, SHA **ff66c7eaa9741d7119a380b143904f40b1ede801**. Confirm its retention/eligibility and actual current production before rollout. Select the exact approved deployment in the existing Vercel project and use Instant Rollback only under incident/deployment authority; never choose an unverified latest deployment. [Vercel guidance](https://vercel.com/docs/instant-rollback) describes eligibility and subsequent automatic production-domain behavior.
-
-Triggers: broken enquiry acceptance, duplicate delivery/leads, identifying analytics payloads, wrong destination/environment collection, availability failure or unacceptable SEO/asset regression. Capture failed/restored IDs and times; verify homepage/priority routes, enquiry availability, SEO and analytics again. No database migration or new infrastructure exists to reverse. Environment/account changes need separate reversal; none were made here.
-
-**The baseline reintroduces the original critical packages and privacy/enquiry defects.** Prefer a reviewed fix-forward when feasible; an emergency rollback is a temporary availability action, not a security solution. If the old deployment is unavailable or security-inappropriate, use an approved revert/fix-forward commit through the normal deployment path. Do not force-push/reset shared history. No rollback drill or live deployment occurred.
+No database migration, infrastructure or live account/environment change needs reversing. The baseline reintroduces original critical packages and privacy/enquiry defects: emergency rollback is temporary; prefer a reviewed fix-forward where feasible. If the retained deployment is unavailable, use a revert/fix-forward through the existing Git process without force-pushing shared history. No rollback drill or rollback was performed.

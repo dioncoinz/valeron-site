@@ -1,10 +1,10 @@
 # Valeron website refresh — VAL-WEB-001
 
-Audit date: 14 December 2026, Australia/Perth. Status: **controlled implementation prepared; production approval pending**.
+Closure date: 14 December 2026, Australia/Perth. Status: **VAL-WEB-001 CLOSED; mandatory release criteria satisfied**.
 
 ## Authority and boundaries
 
-The initial audit was read-only. The subsequent Controlled Implementation Approval authorises targeted security, privacy, enquiry integrity, commercial tracking, attribution, verification and documentation. Production deployment, live account changes and future packages remain outside that authority. This is the sole active release package. Do not begin another release while it remains open.
+The initial audit was read-only. Controlled Implementation Approval then authorised targeted security, privacy, enquiry integrity, tracking and attribution work. The later Production Release and Package Closure instruction conditionally authorised deployment after mandatory checks; those checks passed and production was released. Live GA settings and future commercial changes remain outside the executed scope.
 
 Scope is this marketing repository only. Preserve existing architecture, public routes, titles, descriptions, content, indexing directives and product boundaries. Do not modify Shunter, Metricz, other applications or databases. No new GA property, environment architecture, homepage redesign, commercial copy change or unrelated dependency upgrade is authorised.
 
@@ -22,8 +22,10 @@ Future positioning is “Enterprise capability. Without enterprise complexity.�
 
 Start with [AUDIT-REPORT.md](AUDIT-REPORT.md). Detailed baseline: [WEBSITE-BASELINE.md](WEBSITE-BASELINE.md), [SEO-BASELINE.md](SEO-BASELINE.md). Tracking contract: [ANALYTICS-CONFIGURATION.md](ANALYTICS-CONFIGURATION.md), [ANALYTICS-EVENT-REGISTER.md](ANALYTICS-EVENT-REGISTER.md). Attribution: [CAMPAIGN-LINKS.md](CAMPAIGN-LINKS.md). Decisions and controls: [IMPROVEMENT-REGISTER.md](IMPROVEMENT-REGISTER.md), [RELEASE-REGISTER.md](RELEASE-REGISTER.md).
 
-## Acceptance after approval
+## Final acceptance
 
 Verify one intentional GA architecture against the confirmed historical property; one page view per eligible navigation; successful accepted enquiries only; no duplicate leads; no form contents or identifying URL values; correct campaign attribution; production-only collection; unchanged SEO and user functionality. Require lint, typecheck, existing tests, production build, focused browser evidence, approved preview, deployment approval and post-release verification. Close only when outstanding acceptance items are met or explicitly accepted by the owner.
 
-Security triage and targeted remediation are completed in the candidate; production still awaits deployment approval. See [implementation results](IMPLEMENTATION-REPORT.md). The package remains open; VAL-WEB-002 has not started.
+**Final status: VAL-WEB-001 CLOSED, 14 December 2026.** Production commit cec51d9a2a37f734c20624b65d87dbc7648492a9, deployment dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi, READY at 13:56:13.956 AWST. Protected preview and mandatory production verification passed. See [final release record](PRODUCTION-RELEASE.md), [release register](RELEASE-REGISTER.md) and [GA4 owner actions](GA4-OWNER-HANDOVER.md).
+
+The package is closed. VAL-WEB-002 is ready for separately authorised planning/scope approval only. Carry residual dependency maintenance and GA4/account/privacy actions forward; establish copy/design acceptance criteria before commercial changes. No homepage changes have commenced.

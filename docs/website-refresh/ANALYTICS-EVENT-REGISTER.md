@@ -1,6 +1,6 @@
-﻿# Analytics event register
+# Analytics event register
 
-14 December 2026. Implemented candidate; live settings unchanged. Evidence: [browser scenarios](implementation-evidence/browser-results.json), [additional contexts/privacy](implementation-evidence/extra-browser.json), [enquiry tests](implementation-evidence/tests.txt).
+14 December 2026. Deployed production release; live account settings unchanged. [Production matrix](release-evidence/production-analytics.json) confirms event emission/privacy and [controlled enquiry](release-evidence/production-enquiry.json) confirms acceptance/replay. Test collection was intercepted; GA account results remain owner checks. Implementation evidence: [browser scenarios](implementation-evidence/browser-results.json), [additional contexts/privacy](implementation-evidence/extra-browser.json), [enquiry tests](implementation-evidence/tests.txt).
 
 | Event | Sole owner / trigger | Safe fields and status |
 |---|---|---|

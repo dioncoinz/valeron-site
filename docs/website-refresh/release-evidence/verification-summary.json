@@ -1,0 +1,21 @@
+{
+  "releaseCommit": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+  "productionDeployment": "dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+  "productionReadyUtc": "2026-12-14T05:56:13.956Z",
+  "packageStatus": "CLOSED",
+  "previewPages": 16,
+  "productionPages": 16,
+  "formCases": 14,
+  "allRecordedAssertionsPassed": true,
+  "ogMatchesAcceptedPreview": true,
+  "security": {
+    "info": 0,
+    "low": 0,
+    "moderate": 7,
+    "high": 10,
+    "critical": 0,
+    "total": 17
+  },
+  "gaAccountReporting": "unverified; owner follow-up",
+  "inboxReceipt": "not independently verified"
+}

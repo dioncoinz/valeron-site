@@ -1,0 +1,38 @@
+{
+  "deployment": {
+    "id": "dpl_2sEpTAov3USrGVU9ozprGZeZkMf2",
+    "name": "valeron-site",
+    "url": "valeron-site-otom6pwsn-dions-projects-820a4cef.vercel.app",
+    "type": "LAMBDAS",
+    "state": "READY",
+    "createdAt": 1797227240588,
+    "creator": {
+      "uid": "VoZamdUBec8wr84FDVqyAH4U",
+      "username": "dioncoinz-6532"
+    },
+    "project": {
+      "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+      "name": "valeron-site",
+      "framework": "nextjs"
+    },
+    "meta": {
+      "githubCommitRef": "work/val-web-001-controlled",
+      "githubCommitSha": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+      "githubCommitMessage": "Fix analytics privacy and enquiry integrity; patch critical dependencies",
+      "githubRepo": "valeron-site",
+      "githubOrg": "dioncoinz"
+    },
+    "alias": [
+      "valeron-site-git-work-val-web-00-bf2a2e-dions-projects-820a4cef.vercel.app"
+    ],
+    "target": null,
+    "regions": [
+      "iad1"
+    ],
+    "buildingAt": 1797227241660,
+    "ready": 1797227258066,
+    "readyState": "READY",
+    "source": "git",
+    "aliasError": null
+  }
+}

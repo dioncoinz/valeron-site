@@ -1,6 +1,6 @@
 # Website improvement register
 
-14 December 2026. One active package: **VAL-WEB-001**. Controlled implementation was subsequently approved; current candidate dispositions below supersede the historical proposals. Priority: P1 essential commercial/technical requirement; P2 valuable enhancement; P3 future. “Verified” refers to the finding, not approval or completed remediation. Owner: business owner for release/account decisions; controlled candidate implementation completed in this session. Original finding labels below do not override the current disposition table.
+14 December 2026. **VAL-WEB-001 CLOSED.** Production dispositions below supersede the historical proposals. P1 essential; P2 valuable; P3 future. Business owner retains account/privacy decisions. See [final release record](PRODUCTION-RELEASE.md) and [owner handover](GA4-OWNER-HANDOVER.md). VAL-WEB-002 has not commenced.
 
 ## Original audit summary (historical; current disposition follows)
 
@@ -25,23 +25,23 @@
 | VAL-017 | Future conversion features | P3 | Future resource/ROI package, unassigned | Proposed opportunity, features absent | Deferred; no implementation |
 | VAL-018 | Release evidence and controls | P1 | VAL-WEB-001 | Verified baseline / documentation delivered | Documentation complete; release approval pending |
 
-## Candidate disposition - 14 December 2026
+## Final production disposition - 14 December 2026
 
-| IDs | Candidate status / evidence |
+| IDs | Production status / evidence |
 |---|---|
 | VAL-001 | PASS: retained G-SW6LXY29P7; automatic tracking preserved; history range non-blocking |
-| VAL-002, VAL-011 | PASS: environment + origin analytics guards, nonproduction server delivery guard; preview/development browser evidence and route tests |
-| VAL-003, VAL-004 | PASS: accepted receipt contract, synchronous client lock, provider idempotency and receipt event dedupe; 14 desktop/mobile scenarios plus route concurrency/lost-response tests |
+| VAL-002, VAL-011 | PASS: environment + origin analytics guards, nonproduction server delivery guard; protected remote preview, development browser evidence and route tests |
+| VAL-003, VAL-004 | PASS: accepted receipt contract, synchronous client lock, provider idempotency and receipt event dedupe; 14 production desktop/mobile isolated scenarios, route concurrency/lost-response tests and real controlled provider acceptance/replay |
 | VAL-005 | PASS for tested paths: URL/referrer allowlists, unknown-path suppression, safe enhanced form metadata; historic investigation remains manual |
 | VAL-007 | PASS for existing triggers; outbound_product_click deliberately dormant; no competing form_start |
 | VAL-008 | PASS transport: examples preserves registered UTMs; processed GA attribution unverified |
 | VAL-010 | PASS critical remediation: Next 16.5.1 / cross-spawn 7.1.2; 17 residual findings documented |
 | VAL-015 | PARTIAL: validation/length limits/safe provider errors/idempotency added as part of integrity work; rate limiting remains backlog |
-| VAL-018 | Candidate review package prepared; production approval, remote deployment and post-release checks outstanding |
+| VAL-018 | CLOSED: conditional release approved; exact commit deployed after protected preview; all mandatory post-production checks passed; rollback and evidence recorded |
 | VAL-006, VAL-009 | Owner account/privacy review remains open; unconfirmed historical dates explicitly non-blocking |
 | VAL-012, VAL-013, VAL-014, VAL-016, VAL-017 | Backlog unchanged; no design/content/metadata feature implementation |
 
-[Implementation report](IMPLEMENTATION-REPORT.md) is the current acceptance record. The generated homepage OG image fingerprint and renderer difference is a release-review exception, not an approved SEO redesign.
+[Production release record](PRODUCTION-RELEASE.md) is the current acceptance record. The minor generated OG fingerprint/text-metric difference was reviewed and accepted; production matches the accepted preview. No SEO redesign occurred. The 17 residual security findings remain separately scoped maintenance work; GA reporting and privacy policy actions remain with the owner.
 
 ## Detailed records - original audit findings/proposals
 

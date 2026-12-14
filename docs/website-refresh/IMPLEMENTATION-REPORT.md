@@ -1,5 +1,13 @@
 # VAL-WEB-001 controlled implementation review
 
+**Final status: VAL-WEB-001 CLOSED, 14 December 2026.** Production commit cec51d9a2a37f734c20624b65d87dbc7648492a9, deployment dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi, READY at 13:56:13.956 AWST. Protected preview and mandatory production verification passed. See [final release record](PRODUCTION-RELEASE.md), [release register](RELEASE-REGISTER.md) and [GA4 owner actions](GA4-OWNER-HANDOVER.md).
+
+Both critical dependency findings are resolved in production. The minor OG rendering exception was accepted after remote comparison; 17 noncritical security findings remain a reviewed maintenance backlog. One controlled production enquiry was accepted and its exact-key replay deduplicated; GA collection was intercepted. Account reporting and inbox receipt remain unverified.
+
+## Historical implementation review — superseded release gate
+
+The following records the earlier local implementation stage. Its uncommitted, approval-pending and no-production-test statements were accurate then; the final release record above supersedes them.
+
 14 December 2026 / Australia/Perth. **Stopped at the production approval gate.** Candidate is on work/val-web-001-controlled, uncommitted and unpushed. No production deployment, live GA/GTM setting, environment setting, other application, infrastructure or historical-data change occurred. VAL-WEB-002 has not started.
 
 ## Stage results
