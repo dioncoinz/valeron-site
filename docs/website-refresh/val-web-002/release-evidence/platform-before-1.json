@@ -1,0 +1,40 @@
+{
+  "result": {
+    "deployment": {
+      "id": "dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS",
+      "name": "valeron-site",
+      "url": "valeron-site-luz01831m-dions-projects-820a4cef.vercel.app",
+      "type": "LAMBDAS",
+      "state": "READY",
+      "createdAt": 1797232124229,
+      "creator": {
+        "uid": "VoZamdUBec8wr84FDVqyAH4U",
+        "username": "dioncoinz-6532"
+      },
+      "project": {
+        "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+        "name": "valeron-site",
+        "framework": "nextjs"
+      },
+      "meta": {
+        "githubCommitRef": "work/val-web-002-homepage",
+        "githubCommitSha": "299090c6d2cda06b3fe572c5f310e3e3da55ec74",
+        "githubCommitMessage": "Remove public hero caption while retaining image provenance",
+        "githubRepo": "valeron-site",
+        "githubOrg": "dioncoinz"
+      },
+      "alias": [
+        "valeron-site-git-work-val-web-00-44984c-dions-projects-820a4cef.vercel.app"
+      ],
+      "target": null,
+      "regions": [
+        "iad1"
+      ],
+      "buildingAt": 1797232125010,
+      "ready": 1797232133575,
+      "readyState": "READY",
+      "source": "git",
+      "aliasError": null
+    }
+  }
+}

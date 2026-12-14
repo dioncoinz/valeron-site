@@ -1,5 +1,7 @@
 # Website improvement register
 
+**Current release blocker:** exact candidate 299090c fails lint on archived evidence scripts. Documentation-only correction 3b42373 preserves the approved application and restores lint without weakening rules. [Release gate](val-web-002/RELEASE-GATE.md). Owner approval of the replacement commit is pending; production unchanged, package open. Fresh audit remains 0 critical / 10 high / 7 moderate; residual maintenance and GA owner actions remain outstanding.
+
 14 December 2026. **VAL-WEB-001 CLOSED. VAL-WEB-002 implemented, at production approval gate.** Production dispositions below supersede the historical proposals. P1 essential; P2 valuable; P3 future. Business owner retains account/privacy decisions. See [VAL-WEB-001 release record](PRODUCTION-RELEASE.md), [owner handover](GA4-OWNER-HANDOVER.md) and [VAL-WEB-002 report](val-web-002/IMPLEMENTATION-REPORT.md).
 
 ## VAL-WEB-002 current dispositions

@@ -1,0 +1,70 @@
+{
+  "commit": "299090c6d2cda06b3fe572c5f310e3e3da55ec74",
+  "method": "Lint exact Git blobs using unchanged repository ESLint configuration and original paths",
+  "errorCount": 26,
+  "files": [
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/browser.cjs",
+      "errorCount": 3,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/capture.cjs",
+      "errorCount": 3,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/checks.cjs",
+      "errorCount": 2,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/cta-analytics.cjs",
+      "errorCount": 3,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/extra.cjs",
+      "errorCount": 3,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/homepage-qa.cjs",
+      "errorCount": 3,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/performance-report.cjs",
+      "errorCount": 1,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/performance.cjs",
+      "errorCount": 2,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    },
+    {
+      "file": "docs/website-refresh/val-web-002/evidence/harnesses/preview.cjs",
+      "errorCount": 6,
+      "rules": [
+        "@typescript-eslint/no-require-imports"
+      ]
+    }
+  ]
+}

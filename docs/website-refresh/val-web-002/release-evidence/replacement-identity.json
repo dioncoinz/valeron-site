@@ -1,0 +1,9 @@
+{
+  "approvedCommit": "299090c6d2cda06b3fe572c5f310e3e3da55ec74",
+  "replacementCommit": "3b423733e5931e36c57c394eec0ef249dab750ad",
+  "applicationDiff": [],
+  "applicationIdentical": true,
+  "correction": "Archived .cjs evidence renamed to .cjs.txt; README/manifests updated",
+  "productionDeployed": false,
+  "packageClosed": false
+}

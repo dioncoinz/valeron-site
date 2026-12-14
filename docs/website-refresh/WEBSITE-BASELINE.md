@@ -1,5 +1,7 @@
 # Website and environment baseline
 
+14 December 2026 VAL-WEB-002 release attempt: production baseline reconfirmed unchanged at **cec51d9a2a37f734c20624b65d87dbc7648492a9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi**. Deployment stopped before master push because exact candidate 299090c failed archived-script lint. Corrected documentation-only candidate 3b42373 awaits exact-SHA approval; see [gate record](val-web-002/RELEASE-GATE.md). No new production baseline or release time exists.
+
 **Historical baseline retained.** VAL-WEB-001 is now closed and production verified at cec51d9a2a37f734c20624b65d87dbc7648492a9. See [final release record](PRODUCTION-RELEASE.md) for the new production identity, unchanged-content/SEO verification and accepted cosmetic generated OG exception. The baseline evidence below remains unchanged.
 
 Frozen pre-implementation baseline. Current candidate changes and comparison exceptions are recorded in [IMPLEMENTATION-REPORT.md](IMPLEMENTATION-REPORT.md); this baseline is retained for audit history.

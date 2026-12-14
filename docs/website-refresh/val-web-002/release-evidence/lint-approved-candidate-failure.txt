@@ -1,0 +1,51 @@
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\caption-refinement\harness.cjs
+  1:18   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:104  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\browser.cjs
+  1:18   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:110  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\capture.cjs
+  1:18   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:110  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\checks.cjs
+  1:19  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:47  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\cta-analytics.cjs
+  1:18   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:104  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\extra.cjs
+  1:18   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:110  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\homepage-qa.cjs
+  1:18   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:104  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\performance-report.cjs
+  1:10  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\performance.cjs
+  1:18  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Dev\valeron-site\docs\website-refresh\val-web-002\evidence\harnesses\preview.cjs
+  1:18   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:83   error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:110  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  1:147  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:114  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  9:136  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+✖ 29 problems (29 errors, 0 warnings)

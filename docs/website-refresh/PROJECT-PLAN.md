@@ -1,5 +1,7 @@
 # Valeron website refresh
 
+Latest status: VAL-WEB-002 production release stopped at the mandatory lint gate. Documentation-only replacement **3b42373** is prepared; approval of its exact SHA is pending. Production remains unchanged and the package remains open. [Release gate](val-web-002/RELEASE-GATE.md). VAL-WEB-003 is not authorised or commenced.
+
 ## Current package: VAL-WEB-002
 
 Latest refinement: candidate **299090c**, protected preview **dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS**, removes the hero caption only. See [refinement record](val-web-002/CAPTION-REFINEMENT.md); it supersedes the original candidate identities below. Production remains unchanged.

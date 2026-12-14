@@ -1,5 +1,7 @@
 # VAL-WEB-002 implementation review
 
+Latest release status: **not deployed**. Exact approved 299090c fails lint on archived evidence scripts added after earlier validation. Documentation-only replacement **3b42373** fixes this with identical application files; it requires replacement-SHA approval. [Release gate and current evidence](RELEASE-GATE.md) supersede earlier final-lint/readiness claims for 299090c. Production remains unchanged; package open.
+
 Current candidate update, 14 December 2026: **299090c6d2cda06b3fe572c5f310e3e3da55ec74** removes only the public hero caption at the owner's request. The image and internal provenance remain. Preview: https://valeron-site-luz01831m-dions-projects-820a4cef.vercel.app, deployment **dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS**. [Refinement record and checks](CAPTION-REFINEMENT.md) supersede the caption/identity statements in the original implementation record below. Production approval is still required.
 
 Status: implementation complete; production approval gate. VAL-WEB-001 remains deployed and closed; VAL-WEB-003 has not commenced.

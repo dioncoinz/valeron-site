@@ -1,0 +1,78 @@
+{
+  "origin": "https://valeron-site-luz01831m-dions-projects-820a4cef.vercel.app",
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "heroCtas": [
+        {
+          "label": "Explore Shunter",
+          "bottom": 686.40625
+        },
+        {
+          "label": "Book a demo",
+          "bottom": 686.40625
+        }
+      ],
+      "accessibility": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "heroCtas": [
+        {
+          "label": "Explore Shunter",
+          "bottom": 489.421875
+        },
+        {
+          "label": "Book a demo",
+          "bottom": 489.421875
+        }
+      ],
+      "accessibility": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "heroCtas": [
+        {
+          "label": "Explore Shunter",
+          "bottom": 619.578125
+        },
+        {
+          "label": "Book a demo",
+          "bottom": 678.578125
+        }
+      ],
+      "accessibility": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "heroCtas": [
+        {
+          "label": "Explore Shunter",
+          "bottom": 506.171875
+        },
+        {
+          "label": "Book a demo",
+          "bottom": 506.171875
+        }
+      ],
+      "accessibility": []
+    }
+  ],
+  "errors": [],
+  "brokenImages": [],
+  "mobileNavigation": "pass",
+  "keyboardFocus": {
+    "focused": true,
+    "outline": "solid"
+  },
+  "keyboardNavigation": "pass",
+  "assertionsPassed": true
+}

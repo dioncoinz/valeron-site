@@ -1,0 +1,42 @@
+[
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/browser.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/browser.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/capture.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/capture.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/checks.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/checks.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/cta-analytics.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/cta-analytics.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/extra.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/extra.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/homepage-qa.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/homepage-qa.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/performance-report.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/performance-report.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/performance.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/performance.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/harnesses/preview.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/harnesses/preview.cjs.txt"
+  },
+  {
+    "from": "docs/website-refresh/val-web-002/evidence/caption-refinement/harness.cjs",
+    "to": "docs/website-refresh/val-web-002/evidence/caption-refinement/harness.cjs.txt"
+  }
+]

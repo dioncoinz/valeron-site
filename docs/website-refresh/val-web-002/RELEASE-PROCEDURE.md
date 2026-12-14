@@ -1,5 +1,7 @@
 # Proposed production release and rollback
 
+Release attempt stopped before deployment: approved 299090c fails archived-script lint. Replacement **3b423733e5931e36c57c394eec0ef249dab750ad** has identical application files and corrected documentation; its approval is pending. Do not deploy either commit until the replacement-SHA gate in [RELEASE-GATE.md](RELEASE-GATE.md) is resolved. After approval use the replacement exact SHA in the procedure below; rollback reference is unchanged.
+
 Status: proposal only. The owner's VAL-WEB-002 implementation brief explicitly says “Stop at the production approval gate.” No production deployment has been performed for this package.
 
 ## Exact candidate for review

@@ -1,0 +1,40 @@
+{
+  "result": {
+    "deployment": {
+      "id": "dpl_D5hi6dmrsrdyeXmS6Mnd8DFgRtTY",
+      "name": "valeron-site",
+      "url": "valeron-site-7sqygou1o-dions-projects-820a4cef.vercel.app",
+      "type": "LAMBDAS",
+      "state": "READY",
+      "createdAt": 1797233563520,
+      "creator": {
+        "uid": "VoZamdUBec8wr84FDVqyAH4U",
+        "username": "dioncoinz-6532"
+      },
+      "project": {
+        "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+        "name": "valeron-site",
+        "framework": "nextjs"
+      },
+      "meta": {
+        "githubCommitRef": "work/val-web-002-homepage",
+        "githubCommitSha": "3b423733e5931e36c57c394eec0ef249dab750ad",
+        "githubCommitMessage": "Keep archived validation scripts as documentation outside application lint",
+        "githubRepo": "valeron-site",
+        "githubOrg": "dioncoinz"
+      },
+      "alias": [
+        "valeron-site-git-work-val-web-00-44984c-dions-projects-820a4cef.vercel.app"
+      ],
+      "target": null,
+      "regions": [
+        "iad1"
+      ],
+      "buildingAt": 1797233564634,
+      "ready": 1797233573493,
+      "readyState": "READY",
+      "source": "git",
+      "aliasError": null
+    }
+  }
+}

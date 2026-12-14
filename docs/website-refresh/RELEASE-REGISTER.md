@@ -1,5 +1,7 @@
 # Release register
 
+**Latest release gate, 14 December 2026:** production release of approved **299090c** is stopped because archived verification scripts fail repository-wide lint. Documentation-only replacement **3b42373** is prepared; its application is identical and corrected build/lint/typecheck pass. Protected preview **dpl_D5hi6dmrsrdyeXmS6Mnd8DFgRtTY**. [Gate record and evidence](val-web-002/RELEASE-GATE.md). Approval of this replacement exact SHA is required before deployment. Production remains **cec51d9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi**; VAL-WEB-002 is not closed.
+
 Latest VAL-WEB-002 candidate, 14 December 2026: **299090c6d2cda06b3fe572c5f310e3e3da55ec74**, protected preview **dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS**, https://valeron-site-luz01831m-dions-projects-820a4cef.vercel.app, READY **15:08:53.575 AWST**. Only the public hero caption was removed at the owner's request; image/provenance retained. [Refinement verification](val-web-002/CAPTION-REFINEMENT.md). This supersedes the earlier candidate below; production and rollback reference remain unchanged. Package remains at the production approval gate.
 
 ## VAL-WEB-002 — implemented, production approval pending
