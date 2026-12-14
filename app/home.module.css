@@ -27,7 +27,7 @@
 .darkButton:hover { background: #243e4f; }
 .home a:focus-visible { outline: 3px solid #b34316; outline-offset: 5px; }
 .hero a:focus-visible, .conversion a:focus-visible { outline-color: #fff; }
-.heroVisual { max-width: 500px; justify-self: end; }
+.heroVisual { width: 100%; max-width: 500px; justify-self: end; }
 .heroVisual img { width: 100%; height: auto; border-radius: 3px; }
 .heroVisual figcaption { color: #bdcbd4; margin-top: 12px; font-size: .875rem; line-height: 1.5; }
 .heroAudience { border-top: 1px solid #405666; padding-top: 22px; margin-top: 48px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; color: #d1dbe0; font-size: .875rem; line-height: 1.6; }
