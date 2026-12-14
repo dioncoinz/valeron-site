@@ -1,0 +1,12 @@
+const {chromium}=require('C:/Dev/shunter/node_modules/@playwright/test');const fs=require('node:fs');
+(async()=>{const b=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});const result={method:'Fresh headless context; collection fulfilled locally with 204 before network; 8 second observation windows',steps:[],requests:[],errors:[]};try{
+ const c=await b.newContext();const p=await c.newPage();let step='initial';
+ await c.route('**/*',async r=>{const q=r.request(),u=new URL(q.url());if(u.hostname.endsWith('google-analytics.com')||u.pathname.includes('/collect')){for(const line of(q.postData()||'').split('\n')){const a=new URLSearchParams(u.search);for(const[k,v]of new URLSearchParams(line))a.set(k,v);result.requests.push({step,endpoint:u.origin+u.pathname,parameters:Object.fromEntries([...a].filter(([k])=>['tid','en','dl','dr','dt'].includes(k)))});}return r.fulfill({status:204,body:''});}if(u.pathname==='/api/contact')return r.abort();if(['valeron.com.au','www.googletagmanager.com'].includes(u.hostname))return r.continue();return r.abort();});
+ p.on('pageerror',e=>result.errors.push(e.message));
+ const snapshot=async()=>{await p.waitForTimeout(8000);result.steps.push({step,url:p.url(),scripts:await p.locator('script[src]').evaluateAll(a=>a.map(e=>e.src).filter(s=>s.includes('google'))),dataLayer:await p.evaluate(()=>window.dataLayer?.map(x=>Array.from(x)).filter(a=>['config','event','consent'].includes(a[0]))),requests:result.requests.filter(x=>x.step===step)});};
+ await p.goto('https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit',{waitUntil:'networkidle'});await snapshot();
+ step='client-navigation';await p.locator('nav[aria-label="Primary navigation"]').getByRole('link',{name:/Shunter/}).click();await p.waitForURL('**/shunter');await snapshot();
+ step='back';await p.goBack();await snapshot();
+ step='synthetic-query';await p.goto('https://valeron.com.au/book-demo?interest=mining-workforce-management&email=synthetic%40example.test&name=synthetic_audit&phone=0000000000',{waitUntil:'networkidle'});await snapshot();
+ result.cookies=(await c.cookies()).map(x=>({name:x.name,domain:x.domain}));
+ }finally{fs.writeFileSync('docs/website-refresh/evidence/analytics-browser-audit.json',JSON.stringify(result,null,2));await b.close();}console.log(JSON.stringify(result,null,2));})().catch(e=>{console.error(e);process.exitCode=1});

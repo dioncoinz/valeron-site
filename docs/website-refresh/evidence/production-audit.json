@@ -1,0 +1,2637 @@
+{
+  "date": "2026-12-14 Australia/Perth",
+  "method": "Headless Chrome; analytics collection intercepted; no live form submissions",
+  "pages": [
+    {
+      "url": "https://valeron.com.au/",
+      "title": "Operational Software Built Around Real Work",
+      "description": "Valeron builds operational software connecting assets, people and work across mining, maintenance and complex industrial environments in Australia.",
+      "canonical": [
+        "https://valeron.com.au/"
+      ],
+      "h1": [
+        "Operational software, built around the way work actually happens."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Valeron | Operational Software Australia",
+        "og:description": "Modern operational software connecting assets, people and work.",
+        "og:url": "https://valeron.com.au",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:image:type": "image/png",
+        "og:image": "https://valeron.com.au/opengraph-image?19908df5a82f6f6c",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/solutions/mining-shutdown-management",
+        "/solutions/mining-workforce-management",
+        "/solutions/digital-prestart-fleet-management",
+        "/solutions/contractor-mobilisation",
+        "/solutions/mining-timesheet-labour-capture",
+        "/solutions/tool-equipment-tracking",
+        "/contact",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 416,
+        "domContentLoaded": 1033.800000011921,
+        "lcp": 1120,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "311051",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:47:48 GMT",
+        "etag": "W/\"02cc26841479b77f787a68f601b2da25\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::sktmp-1797223668177-81f11d26a5b9"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".mt-9 > .button-primary[href$=\"shunter\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".tracking-\\[0\\.16em\\].uppercase.text-xs"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-8 > .button-primary[href$=\"shunter\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".text-white\\/65.eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.34 (foreground color: #f3c8b6, background color: #dd622d, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".text-white\\/85.text-lg.leading-8:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.99 (foreground color: #fae7e0, background color: #dd622d, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".text-white\\/85.text-lg.leading-8:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.99 (foreground color: #fae7e0, background color: #dd622d, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".button-primary[href$=\"book-demo\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/shunter",
+      "title": "Shunter Operational Management Platform | Valeron",
+      "description": "One connected platform for assets, maintenance, workforce, compliance, scheduling, documents, inventory and operational reporting.",
+      "canonical": [
+        "https://valeron.com.au/shunter"
+      ],
+      "h1": [
+        "One connected platform for operational work."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Shunter | One Connected Platform for Operational Work",
+        "og:description": "Connect assets, people and work in Valeron’s operational management platform.",
+        "og:url": "https://valeron.com.au/shunter"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "name": "Shunter",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "description": "An operational management platform connecting assets, people and work.",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd"
+          }
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "#platform",
+        "/solutions/mining-workforce-management",
+        "/solutions/mining-shutdown-management",
+        "/contact",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 102.40000000596046,
+        "domContentLoaded": 826.2999999970198,
+        "lcp": 904,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "299343",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:47:53 GMT",
+        "etag": "W/\"f4a82e41c00ff65618a79272f2189582\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/shunter",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::2ld9k-1797223673619-c0cf60252fbe"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".mt-9 > .button-primary[href$=\"book-demo\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".gap-12 > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "figure:nth-child(1) > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-14.md\\:grid-cols-2.gap-10 > figure:nth-child(2) > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "figure:nth-child(3) > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "figure:nth-child(4) > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "figure:nth-child(5) > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "figure:nth-child(6) > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "figure:nth-child(7) > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".border-white\\/15 > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.68 (foreground color: #747168, background color: #171714, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-8 > .button-primary[href$=\"book-demo\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/metricz",
+      "title": "SAP Maintenance Analytics | Metricz | Valeron",
+      "description": "Explore Metricz for maintenance data exported from SAP. Upload Excel/CSV files, investigate material returns and trace findings to source rows.",
+      "canonical": [
+        "https://valeron.com.au/metricz"
+      ],
+      "h1": [
+        "SAP maintenance analytics from Excel and CSV exports"
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "SAP Maintenance Analytics | Metricz | Valeron",
+        "og:description": "Explore Metricz for maintenance data exported from SAP. Upload Excel/CSV files, investigate material returns and trace findings to source rows.",
+        "og:url": "https://valeron.com.au/metricz",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://valeron.com.au/metricz#webpage",
+            "url": "https://valeron.com.au/metricz",
+            "name": "SAP Maintenance Analytics | Metricz | Valeron",
+            "description": "Explore Metricz for maintenance data exported from SAP. Upload Excel/CSV files, investigate material returns and trace findings to source rows.",
+            "mainEntity": {
+              "@id": "https://valeron.com.au/metricz#software"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "@id": "https://valeron.com.au/metricz#software",
+            "name": "Metricz",
+            "url": "https://valeron.com.au/metricz",
+            "applicationCategory": "BusinessApplication",
+            "description": "Upload-first maintenance material analysis with source-row evidence, local review actions and Excel reporting.",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Valeron Pty Ltd",
+              "url": "https://valeron.com.au"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Metricz",
+                "item": "https://valeron.com.au/metricz"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo?interest=sap-maintenance-analytics",
+        "#analysis-workflow",
+        "/images/metricz/analysis.webp",
+        "/images/metricz/mapping.webp",
+        "/images/metricz/evidence.webp",
+        "/images/metricz/reporting.webp",
+        "/images/metricz/validation.webp",
+        "/contact",
+        "/custom-solutions",
+        "/book-demo",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 98.29999999701977,
+        "domContentLoaded": 827.9000000059605,
+        "lcp": 1164,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "255444",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:47:59 GMT",
+        "etag": "W/\"0d8a2b9f7f4862d92629e64a449a797d\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/metricz",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::zzzxp-1797223678604-b50f3a344f64"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".gap-3 > .button-primary"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > div > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-10 > div > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".lg\\:py-20.py-16.w-full:nth-child(6) > .mt-9:nth-child(4) > div > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-9:nth-child(6) > div > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-wrap.gap-4.mt-8 > .button-primary"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/solutions",
+      "title": "Operational Software Solutions | Valeron",
+      "description": "Explore Shunter and focused Valeron software for shutdowns, workforce, maintenance analytics, fleet, mobilisation, labour capture, equipment tracking and complex operational workflows.",
+      "canonical": [
+        "https://valeron.com.au/solutions"
+      ],
+      "h1": [
+        "A connected platform when the operation needs one. Focused software when it does not."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Valeron | Operational Software Australia",
+        "og:description": "Modern operational software connecting assets, people and work.",
+        "og:url": "https://valeron.com.au/solutions",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/solutions/mining-shutdown-management",
+        "/solutions/mining-workforce-management",
+        "/solutions/digital-prestart-fleet-management",
+        "/solutions/contractor-mobilisation",
+        "/solutions/mining-timesheet-labour-capture",
+        "/solutions/tool-equipment-tracking",
+        "/custom-solutions",
+        "/contact",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 101,
+        "domContentLoaded": 420.8999999910593,
+        "lcp": 448,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "328353",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:03 GMT",
+        "etag": "W/\"e4a26425ab990dfb0d2fc203e714ea8a\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::whzns-1797223683872-bc0c2a00cb81"
+      }
+    },
+    {
+      "url": "https://valeron.com.au/industries",
+      "title": "Industries | Valeron",
+      "description": "Operational software for mining, heavy industry, field services, equipment operations, maintenance contractors and infrastructure.",
+      "canonical": [
+        "https://valeron.com.au/industries"
+      ],
+      "h1": [
+        "For organisations where assets, people and operational work are inseparable."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Valeron | Operational Software Australia",
+        "og:description": "Modern operational software connecting assets, people and work.",
+        "og:url": "https://valeron.com.au/industries",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/solutions/mining-shutdown-management",
+        "/solutions/mining-workforce-management",
+        "/contact",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 100.6000000089407,
+        "domContentLoaded": 617.1000000089407,
+        "lcp": 672,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "251824",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:06 GMT",
+        "etag": "W/\"21baab1356bcf38d48559b843fb896fb\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/industries",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::k46dq-1797223686637-1e76a9276d67"
+      }
+    },
+    {
+      "url": "https://valeron.com.au/custom-solutions",
+      "title": "Custom Operational Software | Valeron",
+      "description": "Purpose-built operational software for workflows that off-the-shelf systems cannot solve effectively.",
+      "canonical": [
+        "https://valeron.com.au/custom-solutions"
+      ],
+      "h1": [
+        "Operational problems do not always fit off-the-shelf software."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Valeron | Operational Software Australia",
+        "og:description": "Modern operational software connecting assets, people and work.",
+        "og:url": "https://valeron.com.au/custom-solutions",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/contact",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 95.5,
+        "domContentLoaded": 677.5,
+        "lcp": 708,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "341025",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:10 GMT",
+        "etag": "W/\"ebfdc792574b015a9c469cf9d70d985d\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/custom-solutions",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::tdzkf-1797223689941-fdafb95e1a02"
+      }
+    },
+    {
+      "url": "https://valeron.com.au/about",
+      "title": "About Valeron — Built from Industry Experience | Valeron",
+      "description": "Valeron is a Western Australian operational software company shaped by 20+ years across mining, shutdowns, maintenance and complex industrial operations.",
+      "canonical": [
+        "https://valeron.com.au/about"
+      ],
+      "h1": [
+        "Built from operations."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "About Valeron | Built from Operations",
+        "og:description": "Operational software shaped by more than two decades inside complex industrial environments.",
+        "og:url": "https://valeron.com.au/about"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/contact",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 147.20000000298023,
+        "domContentLoaded": 774,
+        "lcp": 852,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "360819",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:13 GMT",
+        "etag": "W/\"db7a80be1c468ae2a7680185c1c9505e\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/about",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::776jk-1797223693341-d0e98eea7e72"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".tracking-\\[0\\.17em\\].uppercase.text-\\[10px\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".text-white\\/65.eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.34 (foreground color: #f3c8b6, background color: #dd622d, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".text-white\\/80"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.83 (foreground color: #f8e0d5, background color: #dd622d, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(1) > .mt-8 > .button-secondary[href$=\"shunter\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(3)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(4)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(5)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(6)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(7)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(8)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".min-h-24.p-4.text-center:nth-child(9)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".button-primary"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/book-demo",
+      "title": "Book a Demo | Valeron",
+      "description": "Book a practical walkthrough of Shunter or another Valeron operational software solution.",
+      "canonical": [
+        "https://valeron.com.au/book-demo"
+      ],
+      "h1": [
+        "See the software in the context of your operation."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Valeron | Operational Software Australia",
+        "og:description": "Modern operational software connecting assets, people and work.",
+        "og:url": "https://valeron.com.au/book-demo",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/custom-solutions",
+        "/contact",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 125.40000000596046,
+        "domContentLoaded": 673.7000000029802,
+        "lcp": 1076,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "257846",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:18 GMT",
+        "etag": "W/\"08f47cd4f134abdeaca96fb8006562a5\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/book-demo",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::zn9kb-1797223697928-271ec574f816"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  "button"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/contact",
+      "title": "Talk to Valeron | Valeron",
+      "description": "Talk to Valeron about operational software, Shunter, focused products or a workflow unique to your organisation.",
+      "canonical": [
+        "https://valeron.com.au/contact"
+      ],
+      "h1": [
+        "Start with the operational problem."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Valeron | Operational Software Australia",
+        "og:description": "Modern operational software connecting assets, people and work.",
+        "og:url": "https://valeron.com.au/contact",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        }
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "mailto:solutions@valeron.com.au",
+        "/custom-solutions",
+        "/contact"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 87.69999998807907,
+        "domContentLoaded": 652.1999999880791,
+        "lcp": 680,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "267140",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:23 GMT",
+        "etag": "W/\"5c85812a5f3dd85ff474e87c55ebd118\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/contact",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::d9zng-1797223702973-686af45b5c3b"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  "button"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/solutions/mining-workforce-management",
+      "title": "Mining Workforce Management Software | Shunter | Valeron",
+      "description": "Coordinate mining workforce records, availability, qualifications, mobilisation and assignments with Shunter, Valeron’s operational management platform.",
+      "canonical": [
+        "https://valeron.com.au/solutions/mining-workforce-management"
+      ],
+      "h1": [
+        "Mining workforce management software"
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Mining Workforce Management Software | Shunter | Valeron",
+        "og:description": "Coordinate mining workforce records, availability, qualifications, mobilisation and assignments with Shunter, Valeron’s operational management platform.",
+        "og:url": "https://valeron.com.au/solutions/mining-workforce-management",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Mining Workforce Management Software | Shunter",
+            "description": "Coordinate mining workforce records, availability, qualifications, mobilisation and assignments with Shunter, Valeron’s operational management platform.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Valeron",
+              "url": "https://valeron.com.au"
+            },
+            "url": "https://valeron.com.au/solutions/mining-workforce-management"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://valeron.com.au/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Mining Workforce Management Software | Shunter",
+                "item": "https://valeron.com.au/solutions/mining-workforce-management"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo?interest=mining-workforce-management",
+        "#workflow",
+        "/images/shunter/workforce-request.webp",
+        "#requirement",
+        "#matching",
+        "#responses",
+        "#mobilisation",
+        "#assignments",
+        "#resources",
+        "#reporting",
+        "/images/shunter/workforce-assignments.webp",
+        "/solutions/mining-shutdown-management",
+        "/solutions/contractor-mobilisation",
+        "/solutions/mining-timesheet-labour-capture",
+        "/custom-solutions",
+        "/book-demo",
+        "/contact",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 99.70000000298023,
+        "domContentLoaded": 705.4000000059605,
+        "lcp": 1016,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "368435",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:27 GMT",
+        "etag": "W/\"4d91bd3b250dfb4d288cff64e81e0d70\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions/mining-workforce-management",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::k46dq-1797223707247-6bab89401004"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".gap-3 > .button-primary"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > div > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".max-w-2xl.mt-8.mx-auto > div > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".rounded-\\[2rem\\] > .mt-8 > .button-primary"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/solutions/mining-shutdown-management",
+      "title": "Mining Shutdown Management Software | Valeron",
+      "description": "Plan and coordinate mining shutdowns with Shunter by Valeron. Connect work scope, readiness, approvals, workforce and execution reporting.",
+      "canonical": [
+        "https://valeron.com.au/solutions/mining-shutdown-management"
+      ],
+      "h1": [
+        "Mining shutdown management software"
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Mining Shutdown Management Software | Valeron",
+        "og:description": "Plan and coordinate mining shutdowns with Shunter by Valeron. Connect work scope, readiness, approvals, workforce and execution reporting.",
+        "og:url": "https://valeron.com.au/solutions/mining-shutdown-management",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Mining Shutdown Management Software",
+            "description": "Plan and coordinate mining shutdowns with Shunter by Valeron. Connect work scope, readiness, approvals, workforce and execution reporting.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Valeron",
+              "url": "https://valeron.com.au"
+            },
+            "url": "https://valeron.com.au/solutions/mining-shutdown-management"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://valeron.com.au/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Mining Shutdown Management Software",
+                "item": "https://valeron.com.au/solutions/mining-shutdown-management"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo?interest=mining-shutdown-management",
+        "#capabilities",
+        "/images/shunter/maintenance.webp",
+        "#planning-readiness",
+        "#scope-control",
+        "#workforce",
+        "#scheduling",
+        "#execution",
+        "#reporting",
+        "/solutions/mining-workforce-management",
+        "/solutions/contractor-mobilisation",
+        "/images/shunter/scheduling.webp",
+        "/solutions/mining-timesheet-labour-capture",
+        "/custom-solutions",
+        "/book-demo",
+        "/contact",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 94.79999999701977,
+        "domContentLoaded": 434.09999999403954,
+        "lcp": 660,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "299381",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:32 GMT",
+        "etag": "W/\"76c008284010fcfe9916122dd9579c54\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions/mining-shutdown-management",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::dnt2n-1797223712353-1302b00decee"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".mt-8.flex-wrap.gap-3 > .button-primary"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-9 > figure > figcaption"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".gap-4 > .button-primary"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .text-\\[\\#747168\\].eyebrow"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".flex-col > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": []
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/solutions/digital-prestart-fleet-management",
+      "title": "Digital Pre-Start & Fleet Management Software | Inspectz | Valeron",
+      "description": "Digitise equipment pre-starts, defect reporting, compliance records, servicing and fleet visibility with Inspectz by Valeron.",
+      "canonical": [
+        "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+      ],
+      "h1": [
+        "One platform for pre-starts, defects, compliance and fleet visibility."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Digital Pre-Start & Fleet Management Software | Inspectz | Valeron",
+        "og:description": "Digitise equipment pre-starts, defect reporting, compliance records, servicing and fleet visibility with Inspectz by Valeron.",
+        "og:url": "https://valeron.com.au/solutions/digital-prestart-fleet-management",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Digital Pre-Start & Fleet Management Software | Inspectz",
+            "description": "Digitise equipment pre-starts, defect reporting, compliance records, servicing and fleet visibility with Inspectz by Valeron.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Valeron",
+              "url": "https://valeron.com.au"
+            },
+            "url": "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://valeron.com.au/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Digital Pre-Start & Fleet Management Software | Inspectz",
+                "item": "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/contact",
+        "/solutions/tool-equipment-tracking",
+        "/solutions/custom-mining-software",
+        "/solutions/mining-shutdown-management",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 96,
+        "domContentLoaded": 658.7999999970198,
+        "lcp": 1060,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "217641",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:37 GMT",
+        "etag": "W/\"e34eee067a8d0352af800ffdede8b414\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions/digital-prestart-fleet-management",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::776jk-1797223717202-c3cc6fc60887"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".hover\\:text-gray-900[href=\"/\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".hover\\:text-gray-900[href$=\"solutions\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".tracking-wide"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      },
+      "mobileOverflow": false
+    },
+    {
+      "url": "https://valeron.com.au/solutions/contractor-mobilisation",
+      "title": "Contractor Mobilisation and Workforce Request Software | Requestz | Valeron",
+      "description": "Manage workforce requests, vendor nominations, agreed rates, documentation and contractor mobilisation through one structured platform.",
+      "canonical": [
+        "https://valeron.com.au/solutions/contractor-mobilisation"
+      ],
+      "h1": [
+        "Coordinate workforce requests, vendor nominations and mobilisation in one place."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Contractor Mobilisation and Workforce Request Software | Requestz | Valeron",
+        "og:description": "Manage workforce requests, vendor nominations, agreed rates, documentation and contractor mobilisation through one structured platform.",
+        "og:url": "https://valeron.com.au/solutions/contractor-mobilisation",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Contractor Mobilisation and Workforce Request Software | Requestz",
+            "description": "Manage workforce requests, vendor nominations, agreed rates, documentation and contractor mobilisation through one structured platform.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Valeron",
+              "url": "https://valeron.com.au"
+            },
+            "url": "https://valeron.com.au/solutions/contractor-mobilisation"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://valeron.com.au/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Contractor Mobilisation and Workforce Request Software | Requestz",
+                "item": "https://valeron.com.au/solutions/contractor-mobilisation"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/contact",
+        "/solutions/mining-workforce-management",
+        "/solutions/mining-timesheet-labour-capture",
+        "/solutions/mining-shutdown-management",
+        "/solutions/custom-mining-software",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 93.70000000298023,
+        "domContentLoaded": 844.7000000029802,
+        "lcp": 872,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "104238",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:41 GMT",
+        "etag": "W/\"3b8cd038bea6782242964e56fc7c86e5\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions/contractor-mobilisation",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::hvrkr-1797223721516-63cbb24f85f7"
+      }
+    },
+    {
+      "url": "https://valeron.com.au/solutions/mining-timesheet-labour-capture",
+      "title": "Mining Timesheet and Labour Capture Software | Timesheetz | Valeron",
+      "description": "Capture contractor hours against work orders and generate clean, SAP-ready labour data with Timesheetz by Valeron.",
+      "canonical": [
+        "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+      ],
+      "h1": [
+        "Capture labour hours accurately at the source."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Mining Timesheet and Labour Capture Software | Timesheetz | Valeron",
+        "og:description": "Capture contractor hours against work orders and generate clean, SAP-ready labour data with Timesheetz by Valeron.",
+        "og:url": "https://valeron.com.au/solutions/mining-timesheet-labour-capture",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Mining Timesheet and Labour Capture Software | Timesheetz",
+            "description": "Capture contractor hours against work orders and generate clean, SAP-ready labour data with Timesheetz by Valeron.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Valeron",
+              "url": "https://valeron.com.au"
+            },
+            "url": "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://valeron.com.au/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Mining Timesheet and Labour Capture Software | Timesheetz",
+                "item": "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/contact",
+        "/solutions/contractor-mobilisation",
+        "/solutions/mining-shutdown-management",
+        "/solutions/custom-mining-software",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 87.40000000596046,
+        "domContentLoaded": 660.4000000059605,
+        "lcp": 776,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "231457",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:45 GMT",
+        "etag": "W/\"26ebba583e9116723c94ed6ca64364f2\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions/mining-timesheet-labour-capture",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::r5qqg-1797223724687-1bc5932cde8f"
+      }
+    },
+    {
+      "url": "https://valeron.com.au/solutions/tool-equipment-tracking",
+      "title": "Tool and Equipment Tracking Software | Logz | Valeron",
+      "description": "Track tools and equipment across employees, vehicles, locations and projects with digital issue, return, inspection and audit records.",
+      "canonical": [
+        "https://valeron.com.au/solutions/tool-equipment-tracking"
+      ],
+      "h1": [
+        "Know where your tools are, who has them and what condition they’re in."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Tool and Equipment Tracking Software | Logz | Valeron",
+        "og:description": "Track tools and equipment across employees, vehicles, locations and projects with digital issue, return, inspection and audit records.",
+        "og:url": "https://valeron.com.au/solutions/tool-equipment-tracking",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Tool and Equipment Tracking Software | Logz",
+            "description": "Track tools and equipment across employees, vehicles, locations and projects with digital issue, return, inspection and audit records.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Valeron",
+              "url": "https://valeron.com.au"
+            },
+            "url": "https://valeron.com.au/solutions/tool-equipment-tracking"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://valeron.com.au/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Tool and Equipment Tracking Software | Logz",
+                "item": "https://valeron.com.au/solutions/tool-equipment-tracking"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/contact",
+        "/solutions/digital-prestart-fleet-management",
+        "/solutions/custom-mining-software",
+        "/solutions/mining-shutdown-management",
+        "/custom-solutions",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 100.40000000596046,
+        "domContentLoaded": 728.2000000029802,
+        "lcp": 884,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "323427",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:48 GMT",
+        "etag": "W/\"f38c57d993639a4d912ade34c583b09e\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions/tool-equipment-tracking",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::whzns-1797223727987-c9249e1231f1"
+      }
+    },
+    {
+      "url": "https://valeron.com.au/solutions/custom-mining-software",
+      "title": "Custom Mining Work Management Software | Valeron",
+      "description": "Custom operational software for mining approvals, maintenance, compliance, workforce management, reporting and complex site workflows.",
+      "canonical": [
+        "https://valeron.com.au/solutions/custom-mining-software"
+      ],
+      "h1": [
+        "Custom software built around how your operation actually works."
+      ],
+      "robots": null,
+      "og": {
+        "og:title": "Custom Mining Work Management Software | Valeron",
+        "og:description": "Custom operational software for mining approvals, maintenance, compliance, workforce management, reporting and complex site workflows.",
+        "og:url": "https://valeron.com.au/solutions/custom-mining-software",
+        "og:site_name": "Valeron",
+        "og:locale": "en_AU",
+        "og:image": "https://valeron.com.au/opengraph-image",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Valeron — operational software built around real work",
+        "og:type": "website"
+      },
+      "schema": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Valeron Pty Ltd",
+          "url": "https://valeron.com.au",
+          "logo": "https://valeron.com.au/brand/valeron-logo.png",
+          "description": "An Australian operational software company building software for complex operational environments.",
+          "areaServed": "AU"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Custom Mining Work Management Software",
+            "description": "Custom operational software for mining approvals, maintenance, compliance, workforce management, reporting and complex site workflows.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Valeron",
+              "url": "https://valeron.com.au"
+            },
+            "url": "https://valeron.com.au/solutions/custom-mining-software"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://valeron.com.au"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Solutions",
+                "item": "https://valeron.com.au/solutions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Custom Mining Work Management Software",
+                "item": "https://valeron.com.au/solutions/custom-mining-software"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": [
+        "/",
+        "/shunter",
+        "/metricz",
+        "/solutions",
+        "/industries",
+        "/about",
+        "/book-demo",
+        "/custom-solutions",
+        "/solutions/mining-shutdown-management",
+        "/solutions/contractor-mobilisation",
+        "/solutions/digital-prestart-fleet-management",
+        "/contact",
+        "mailto:solutions@valeron.com.au"
+      ],
+      "scripts": [
+        "\n          window.dataLayer = window.dataLayer || [];\n          function gtag(){dataLayer.push(arguments);}\n          gtag('js', new Date());\n          gtag('config', 'G-SW6LXY29P7');\n        ",
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "overflow": false,
+      "images": [],
+      "timing": {
+        "ttfb": 103,
+        "domContentLoaded": 749.2000000029802,
+        "lcp": 780,
+        "cls": 0
+      },
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "212643",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-disposition": "inline",
+        "content-encoding": "br",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 14 Dec 2026 04:48:51 GMT",
+        "etag": "W/\"19004246ba1dd6a0433261428a653c57\"",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000",
+        "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+        "x-matched-path": "/solutions/custom-mining-software",
+        "x-nextjs-prerender": "1",
+        "x-nextjs-stale-time": "300",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "syd1::5s2nb-1797223731364-eec756ea3e8b"
+      },
+      "accessibility": {
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "nodes": [
+              {
+                "target": [
+                  ".hover\\:text-gray-900[href=\"/\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".hover\\:text-gray-900[href$=\"solutions\"]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".tracking-wide"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(2) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "div:nth-child(3) > .eyebrow.text-\\[\\#747168\\]"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(1)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".mt-12 > p:nth-child(2)"
+                ],
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.99 (foreground color: #747168, background color: #eee8dc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      },
+      "mobileOverflow": false
+    }
+  ],
+  "redirects": [
+    [
+      {
+        "url": "http://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 308,
+        "location": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit"
+      },
+      {
+        "url": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 200,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "http://www.valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 308,
+        "location": "https://www.valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit"
+      },
+      {
+        "url": "https://www.valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 308,
+        "location": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit"
+      },
+      {
+        "url": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 200,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "https://www.valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 308,
+        "location": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit"
+      },
+      {
+        "url": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 200,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/shutdown-suite?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 308,
+        "location": "/solutions/mining-shutdown-management?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit"
+      },
+      {
+        "url": "https://valeron.com.au/solutions/mining-shutdown-management?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 200,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/examples?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "status": 307,
+        "location": "/solutions"
+      },
+      {
+        "url": "https://valeron.com.au/solutions",
+        "status": 200,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/solutions/sap-maintenance-analytics",
+        "status": 404,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/privacy",
+        "status": 404,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/privacy-policy",
+        "status": 404,
+        "location": null
+      }
+    ]
+  ],
+  "analytics": [
+    {
+      "page": "https://valeron.com.au/",
+      "endpoint": "https://www.google-analytics.com/g/collect",
+      "params": {
+        "tid": "G-SW6LXY29P7",
+        "dl": "https://valeron.com.au/",
+        "dt": "Operational Software Built Around Real Work",
+        "en": "page_view"
+      }
+    },
+    {
+      "page": "https://valeron.com.au/solutions/custom-mining-software",
+      "endpoint": "https://www.google-analytics.com/g/collect",
+      "params": {
+        "tid": "G-SW6LXY29P7",
+        "dl": "https://valeron.com.au/solutions/custom-mining-software",
+        "dt": "Custom Mining Work Management Software | Valeron",
+        "en": "page_view"
+      }
+    },
+    {
+      "page": "https://valeron.com.au/shunter",
+      "endpoint": "https://www.google-analytics.com/g/collect",
+      "params": {
+        "tid": "G-SW6LXY29P7",
+        "dl": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+        "dt": "Operational Software Built Around Real Work",
+        "en": "page_view"
+      }
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "httpErrors": [],
+  "linkChecks": [
+    {
+      "link": "/",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/shunter",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/metricz",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/industries",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/about",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/book-demo",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions/mining-shutdown-management",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions/mining-workforce-management",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions/digital-prestart-fleet-management",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions/contractor-mobilisation",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions/mining-timesheet-labour-capture",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions/tool-equipment-tracking",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/contact",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/custom-solutions",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/book-demo?interest=sap-maintenance-analytics",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/metricz/analysis.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/metricz/mapping.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/metricz/evidence.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/metricz/reporting.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/metricz/validation.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/book-demo?interest=mining-workforce-management",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/shunter/workforce-request.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/shunter/workforce-assignments.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/book-demo?interest=mining-shutdown-management",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/shunter/maintenance.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/images/shunter/scheduling.webp",
+      "status": 200,
+      "location": null
+    },
+    {
+      "link": "/solutions/custom-mining-software",
+      "status": 200,
+      "location": null
+    }
+  ],
+  "navigation": {
+    "finalUrl": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+    "events": [
+      {
+        "page": "https://valeron.com.au/shunter",
+        "endpoint": "https://www.google-analytics.com/g/collect",
+        "params": {
+          "tid": "G-SW6LXY29P7",
+          "dl": "https://valeron.com.au/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit",
+          "dt": "Operational Software Built Around Real Work",
+          "en": "page_view"
+        }
+      }
+    ]
+  },
+  "mobileMenu": {
+    "opened": true,
+    "destination": "https://valeron.com.au/metricz",
+    "remainsOpen": true
+  },
+  "syntheticQueryProbe": [],
+  "cookies": [
+    {
+      "name": "_ga",
+      "domain": ".valeron.com.au",
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_SW6LXY29P7",
+      "domain": ".valeron.com.au",
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ]
+}

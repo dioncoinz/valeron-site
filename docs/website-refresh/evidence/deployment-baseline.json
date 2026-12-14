@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-14 Australia/Perth",
+  "project": [
+    {
+      "result": {
+        "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+        "name": "valeron-site",
+        "framework": "nextjs",
+        "accountId": "team_7hT5ujcaNeaF9sdcjQj2IqXb",
+        "createdAt": 1770708979679,
+        "updatedAt": 1791287529265,
+        "nodeVersion": "24.x",
+        "live": false,
+        "latestDeployment": {
+          "id": "dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL",
+          "url": "valeron-site-g5v2bdbsr-dions-projects-820a4cef.vercel.app",
+          "createdAt": 1791287511359,
+          "readyState": "READY",
+          "target": "production"
+        },
+        "domains": [
+          "valeron.com.au",
+          "valeron-site-xi.vercel.app",
+          "www.valeron.com.au",
+          "valeron-site-dions-projects-820a4cef.vercel.app",
+          "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+        ],
+        "passwordProtection": {
+          "enabled": false,
+          "deploymentType": null
+        },
+        "ssoProtection": {
+          "enabled": true,
+          "deploymentType": "all_except_custom_domains"
+        },
+        "trustedIps": {
+          "enabled": false,
+          "deploymentType": null,
+          "addresses": [],
+          "protectionMode": null
+        }
+      }
+    }
+  ],
+  "production": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"result\": {\n    \"deployment\": {\n      \"id\": \"dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL\",\n      \"name\": \"valeron-site\",\n      \"url\": \"valeron-site-g5v2bdbsr-dions-projects-820a4cef.vercel.app\",\n      \"type\": \"LAMBDAS\",\n      \"state\": \"READY\",\n      \"createdAt\": 1791287511359,\n      \"creator\": {\n        \"uid\": \"VoZamdUBec8wr84FDVqyAH4U\",\n        \"username\": \"dioncoinz-6532\"\n      },\n      \"project\": {\n        \"id\": \"prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ\",\n        \"name\": \"valeron-site\",\n        \"framework\": \"nextjs\"\n      },\n      \"meta\": {\n        \"githubCommitRef\": \"master\",\n        \"githubCommitSha\": \"ff66c7eaa9741d7119a380b143904f40b1ede801\",\n        \"githubCommitMessage\": \"Align About portrait with founder name\",\n        \"githubRepo\": \"valeron-site\",\n        \"githubOrg\": \"dioncoinz\"\n      },\n      \"alias\": [\n        \"valeron.com.au\",\n        \"valeron-site-xi.vercel.app\",\n        \"www.valeron.com.au\",\n        \"valeron-site-dions-projects-820a4cef.vercel.app\",\n        \"valeron-site-git-master-dions-projects-820a4cef.vercel.app\"\n      ],\n      \"target\": \"production\",\n      \"regions\": [\n        \"iad1\"\n      ],\n      \"buildingAt\": 1791287512597,\n      \"ready\": 1791287528859,\n      \"readyState\": \"READY\",\n      \"source\": \"git\",\n      \"aliasError\": null\n    }\n  }\n}"
+      }
+    ],
+    "isError": false
+  },
+  "domains": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"result\": {\n    \"domains\": [\n      {\n        \"name\": \"valeron.com.au\",\n        \"apexName\": \"valeron.com.au\",\n        \"projectId\": \"prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ\",\n        \"redirect\": null,\n        \"redirectStatusCode\": null,\n        \"gitBranch\": null,\n        \"customEnvironmentId\": null,\n        \"updatedAt\": 1791884273360,\n        \"createdAt\": 1770709276398,\n        \"verified\": true\n      },\n      {\n        \"name\": \"www.valeron.com.au\",\n        \"apexName\": \"valeron.com.au\",\n        \"projectId\": \"prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ\",\n        \"redirect\": \"valeron.com.au\",\n        \"redirectStatusCode\": 308,\n        \"gitBranch\": null,\n        \"customEnvironmentId\": null,\n        \"updatedAt\": 1791274889243,\n        \"createdAt\": 1770709275229,\n        \"verified\": true\n      },\n      {\n        \"name\": \"valeron-site-xi.vercel.app\",\n        \"apexName\": \"vercel.app\",\n        \"projectId\": \"prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ\",\n        \"redirect\": null,\n        \"gitBranch\": null,\n        \"customEnvironmentId\": null,\n        \"updatedAt\": 1770708979622,\n        \"createdAt\": 1770708979622,\n        \"verified\": true\n      }\n    ],\n    \"pagination\": {\n      \"count\": 3,\n      \"next\": null,\n      \"prev\": 1770709276398\n    }\n  }\n}"
+      }
+    ],
+    "isError": false
+  },
+  "recentDeployments": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"result\": {\n    \"deployments\": {\n      \"pagination\": {\n        \"count\": 5,\n        \"next\": 1791283180315,\n        \"prev\": 1791287511359\n      },\n      \"deployments\": [\n        {\n          \"id\": \"dpl_4uQVxjG2ry6iVeeLpTrZg7Tn6UWL\",\n          \"name\": \"valeron-site\",\n          \"url\": \"valeron-site-g5v2bdbsr-dions-projects-820a4cef.vercel.app\",\n          \"created\": 1791287511359,\n          \"state\": \"READY\",\n          \"target\": \"production\",\n          \"creator\": {\n            \"uid\": \"VoZamdUBec8wr84FDVqyAH4U\",\n            \"username\": \"dioncoinz-6532\"\n          },\n          \"meta\": {\n            \"githubCommitRef\": \"master\",\n            \"githubCommitSha\": \"ff66c7eaa9741d7119a380b143904f40b1ede801\",\n            \"githubCommitMessage\": \"Align About portrait with founder name\",\n            \"githubRepo\": \"valeron-site\",\n            \"githubOrg\": \"dioncoinz\"\n          },\n          \"inspectorUrl\": \"https://vercel.com/dions-projects-820a4cef/valeron-site/4uQVxjG2ry6iVeeLpTrZg7Tn6UWL\",\n          \"isRollbackCandidate\": true\n        },\n        {\n          \"id\": \"dpl_Bf5c2Uz3oFMuDHwbm3HGv7JfN8Ew\",\n          \"name\": \"valeron-site\",\n          \"url\": \"valeron-site-87z8m1fok-dions-projects-820a4cef.vercel.app\",\n          \"created\": 1791287274076,\n          \"state\": \"READY\",\n          \"target\": \"production\",\n          \"creator\": {\n            \"uid\": \"VoZamdUBec8wr84FDVqyAH4U\",\n            \"username\": \"dioncoinz-6532\"\n          },\n          \"meta\": {\n            \"githubCommitRef\": \"master\",\n            \"githubCommitSha\": \"ef0746ff4b546c2170be8a66e772d5407dca3eb1\",\n            \"githubCommitMessage\": \"Reduce About portrait and remove MBA study sentence\",\n            \"githubRepo\": \"valeron-site\",\n            \"githubOrg\": \"dioncoinz\"\n          },\n          \"inspectorUrl\": \"https://vercel.com/dions-projects-820a4cef/valeron-site/Bf5c2Uz3oFMuDHwbm3HGv7JfN8Ew\",\n          \"isRollbackCandidate\": true\n        },\n        {\n          \"id\": \"dpl_G2HQ2ptv87iE2yaXt2UL9wZ8fYLJ\",\n          \"name\": \"valeron-site\",\n          \"url\": \"valeron-site-evqa7bwtd-dions-projects-820a4cef.vercel.app\",\n          \"created\": 1791286277491,\n          \"state\": \"READY\",\n          \"target\": \"production\",\n          \"creator\": {\n            \"uid\": \"VoZamdUBec8wr84FDVqyAH4U\",\n            \"username\": \"dioncoinz-6532\"\n          },\n          \"meta\": {\n            \"githubCommitRef\": \"master\",\n            \"githubCommitSha\": \"0b0791f41bdbc05d62ba46a4462ddd342decb58b\",\n            \"githubCommitMessage\": \"Add validated workforce and Metricz landing pages\",\n            \"githubRepo\": \"valeron-site\",\n            \"githubOrg\": \"dioncoinz\"\n          },\n          \"inspectorUrl\": \"https://vercel.com/dions-projects-820a4cef/valeron-site/G2HQ2ptv87iE2yaXt2UL9wZ8fYLJ\",\n          \"isRollbackCandidate\": true\n        },\n        {\n          \"id\": \"dpl_AMoWQe92VGPogA33hcRGG6nHLAjb\",\n          \"name\": \"valeron-site\",\n          \"url\": \"valeron-site-eog67bfji-dions-projects-820a4cef.vercel.app\",\n          \"created\": 1791284380154,\n          \"state\": \"READY\",\n          \"target\": \"production\",\n          \"creator\": {\n            \"uid\": \"VoZamdUBec8wr84FDVqyAH4U\",\n            \"username\": \"dioncoinz-6532\"\n          },\n          \"meta\": {\n            \"githubCommitRef\": \"master\",\n            \"githubCommitSha\": \"18ee801fff6713dfa126f1ac2dc4a6c82d292d88\",\n            \"githubCommitMessage\": \"Use Valeron brand icon as the site favicon\",\n            \"githubRepo\": \"valeron-site\",\n            \"githubOrg\": \"dioncoinz\"\n          },\n          \"inspectorUrl\": \"https://vercel.com/dions-projects-820a4cef/valeron-site/AMoWQe92VGPogA33hcRGG6nHLAjb\",\n          \"isRollbackCandidate\": true\n        },\n        {\n          \"id\": \"dpl_Hfj1pTRqracPgDK8YkZpQicfuFbY\",\n          \"name\": \"valeron-site\",\n          \"url\": \"valeron-site-fucmgw5se-dions-projects-820a4cef.vercel.app\",\n          \"created\": 1791283180315,\n          \"state\": \"READY\",\n          \"target\": \"production\",\n          \"creator\": {\n            \"uid\": \"VoZamdUBec8wr84FDVqyAH4U\",\n            \"username\": \"dioncoinz-6532\"\n          },\n          \"meta\": {\n            \"githubCommitRef\": \"master\",\n            \"githubCommitSha\": \"6b3611a23379d89d97f0e20ad749a96524e3496f\",\n            \"githubCommitMessage\": \"Position mining shutdown management as a Shunter solution\",\n            \"githubRepo\": \"valeron-site\",\n            \"githubOrg\": \"dioncoinz\"\n          },\n          \"inspectorUrl\": \"https://vercel.com/dions-projects-820a4cef/valeron-site/Hfj1pTRqracPgDK8YkZpQicfuFbY\",\n          \"isRollbackCandidate\": true\n        }\n      ]\n    }\n  }\n}"
+      }
+    ],
+    "isError": false
+  },
+  "environment": [
+    {
+      "result": {
+        "envs": [
+          {
+            "type": "encrypted",
+            "key": "RESEND_API_KEY",
+            "value": "[withheld]",
+            "target": [
+              "production",
+              "preview",
+              "development"
+            ],
+            "configurationId": null,
+            "createdAt": 1770708979067,
+            "updatedAt": 1770708979067,
+            "createdBy": "VoZamdUBec8wr84FDVqyAH4U",
+            "updatedBy": null,
+            "id": "B1uzIBOv28qRxyow",
+            "decrypted": false,
+            "lastEditedByDisplayName": "dioncoinz-6532",
+            "lastEditedByPrincipal": {
+              "type": "user",
+              "id": "VoZamdUBec8wr84FDVqyAH4U",
+              "username": "dioncoinz-6532"
+            },
+            "securityIssues": [
+              "readable-secret"
+            ]
+          },
+          {
+            "type": "encrypted",
+            "key": "CONTACT_TO_EMAIL",
+            "value": "[withheld]",
+            "target": [
+              "production",
+              "preview",
+              "development"
+            ],
+            "configurationId": null,
+            "createdAt": 1770708979067,
+            "updatedAt": 1770708979067,
+            "createdBy": "VoZamdUBec8wr84FDVqyAH4U",
+            "updatedBy": null,
+            "id": "DGU3vo2cxgrfYxNv",
+            "decrypted": false,
+            "lastEditedByDisplayName": "dioncoinz-6532",
+            "lastEditedByPrincipal": {
+              "type": "user",
+              "id": "VoZamdUBec8wr84FDVqyAH4U",
+              "username": "dioncoinz-6532"
+            },
+            "securityIssues": []
+          },
+          {
+            "type": "encrypted",
+            "key": "CONTACT_FROM_EMAIL",
+            "value": "[withheld]",
+            "target": [
+              "production",
+              "preview",
+              "development"
+            ],
+            "configurationId": null,
+            "createdAt": 1770708979067,
+            "updatedAt": 1770708979067,
+            "createdBy": "VoZamdUBec8wr84FDVqyAH4U",
+            "updatedBy": null,
+            "id": "x0FaLBnwXdeYX7se",
+            "decrypted": false,
+            "lastEditedByDisplayName": "dioncoinz-6532",
+            "lastEditedByPrincipal": {
+              "type": "user",
+              "id": "VoZamdUBec8wr84FDVqyAH4U",
+              "username": "dioncoinz-6532"
+            },
+            "securityIssues": []
+          }
+        ],
+        "hiddenProductionEnvCount": 0
+      }
+    }
+  ]
+}

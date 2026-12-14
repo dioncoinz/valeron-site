@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "branch": "work/val-web-001-controlled",
+  "baseCommit": "ff66c7eaa9741d7119a380b143904f40b1ede801",
+  "productionBuild": {
+    "exitCode": 0,
+    "environment": "production"
+  },
+  "previewBuild": {
+    "exitCode": 0,
+    "environment": "preview"
+  },
+  "lint": {
+    "exitCode": 0
+  },
+  "typecheck": {
+    "exitCode": 0
+  },
+  "tests": {
+    "exitCode": 0,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0
+  },
+  "reactReview": [
+    "Analytics initialises after hydration once per document",
+    "Synchronous ref guards precede async work",
+    "Provider credentials remain server-only",
+    "No new layout/style changes",
+    "Existing labels and aria-live feedback retained",
+    "Versioned receipt-only storage; no form data persistence"
+  ],
+  "limitations": [
+    "Mocked provider and intercepted GA collection; no inbox/GA ingestion test",
+    "Local preview simulation; remote Vercel preview pending",
+    "Generated OG fingerprint and rendering exception requires owner review",
+    "Historical reporting dates unconfirmed and non-blocking"
+  ],
+  "productionDeployment": "not performed",
+  "liveAccountChanges": "none"
+}

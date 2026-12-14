@@ -1,0 +1,145 @@
+{
+  "method": "Local production build; all API responses mocked; all external requests blocked; no email delivered",
+  "results": [
+    {
+      "path": "/contact",
+      "mode": "success",
+      "posts": 1,
+      "localGoogleConfig": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "events": [
+        [
+          "event",
+          "generate_lead",
+          {
+            "form_name": "contact_enquiry"
+          }
+        ]
+      ],
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "path": "/book-demo?interest=mining-workforce-management",
+      "mode": "success",
+      "posts": 1,
+      "localGoogleConfig": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "events": [
+        [
+          "event",
+          "generate_lead",
+          {
+            "form_name": "demo_request",
+            "solution_interest": "mining-workforce-management"
+          }
+        ]
+      ],
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "path": "/book-demo?interest=sap-maintenance-analytics",
+      "mode": "success",
+      "posts": 1,
+      "localGoogleConfig": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "events": [
+        [
+          "event",
+          "generate_lead",
+          {
+            "form_name": "demo_request",
+            "solution_interest": "sap-maintenance-analytics"
+          }
+        ]
+      ],
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "path": "/contact",
+      "mode": "failure",
+      "posts": 1,
+      "localGoogleConfig": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "events": [],
+      "feedback": "Synthetic provider failure"
+    },
+    {
+      "path": "/contact",
+      "mode": "network",
+      "posts": 1,
+      "localGoogleConfig": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "events": [],
+      "feedback": "Network error. Please try again."
+    },
+    {
+      "path": "/contact",
+      "mode": "honeypot",
+      "posts": 1,
+      "localGoogleConfig": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "events": [
+        [
+          "event",
+          "generate_lead",
+          {
+            "form_name": "contact_enquiry"
+          }
+        ]
+      ],
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "path": "/contact",
+      "mode": "double",
+      "posts": 2,
+      "localGoogleConfig": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "events": [
+        [
+          "event",
+          "generate_lead",
+          {
+            "form_name": "contact_enquiry"
+          }
+        ],
+        [
+          "event",
+          "generate_lead",
+          {
+            "form_name": "contact_enquiry"
+          }
+        ]
+      ],
+      "feedback": "Thanks—we’ve received your enquiry."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "differences": [
+        {
+          "key": "og",
+          "before": {
+            "og:title": "Valeron | Operational Software Australia",
+            "og:description": "Modern operational software connecting assets, people and work.",
+            "og:url": "https://valeron.com.au",
+            "og:site_name": "Valeron",
+            "og:locale": "en_AU",
+            "og:image:alt": "Valeron — operational software built around real work",
+            "og:image:type": "image/png",
+            "og:image": "https://valeron.com.au/opengraph-image?19908df5a82f6f6c",
+            "og:image:width": "1200",
+            "og:image:height": "630",
+            "og:type": "website"
+          },
+          "after": {
+            "og:title": "Valeron | Operational Software Australia",
+            "og:description": "Modern operational software connecting assets, people and work.",
+            "og:url": "https://valeron.com.au",
+            "og:site_name": "Valeron",
+            "og:locale": "en_AU",
+            "og:image": "https://valeron.com.au/opengraph-image?5347864517078e08",
+            "og:image:type": "image/png",
+            "og:image:width": "1200",
+            "og:image:height": "630",
+            "og:image:alt": "Valeron — operational software built around real work",
+            "og:type": "website"
+          }
+        }
+      ],
+      "googleScripts": 0
+    },
+    {
+      "path": "/shunter",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/metricz",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/industries",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/custom-solutions",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/about",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/book-demo",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/contact",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions/contractor-mobilisation",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions/mining-timesheet-labour-capture",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions/tool-equipment-tracking",
+      "differences": [],
+      "googleScripts": 0
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "differences": [],
+      "googleScripts": 0
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "home",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "home",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "shunter",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "shunter",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "metricz",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "metricz",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "about",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "about",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "book-demo",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "book-demo",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "contact",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "contact",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-mining-workforce-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-mining-workforce-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-mining-shutdown-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-mining-shutdown-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-digital-prestart-fleet-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-digital-prestart-fleet-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-custom-mining-software",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "name": "solutions-custom-mining-software",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/examples?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=assets_overview_v1&name=Forbidden",
+      "status": 307,
+      "location": "/solutions?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=assets_overview_v1"
+    },
+    {
+      "path": "/shutdown-suite?utm_source=linkedin&utm_medium=profile&utm_campaign=shunter_platform&utm_content=platform_overview_v1",
+      "status": 308,
+      "location": "/solutions/mining-shutdown-management?utm_source=linkedin&utm_medium=profile&utm_campaign=shunter_platform&utm_content=platform_overview_v1"
+    }
+  ],
+  "robotsUnchanged": true,
+  "sitemapUnchanged": true
+}

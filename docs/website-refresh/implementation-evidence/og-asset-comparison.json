@@ -1,0 +1,28 @@
+{
+  "urls": [
+    "https://valeron.com.au/opengraph-image?19908df5a82f6f6c",
+    "http://127.0.0.1:3102/opengraph-image?5347864517078e08"
+  ],
+  "before": {
+    "format": "raw",
+    "width": 1200,
+    "height": 630,
+    "channels": 4,
+    "depth": "uchar",
+    "premultiplied": false,
+    "hasAlpha": true,
+    "size": 3024000
+  },
+  "after": {
+    "format": "raw",
+    "width": 1200,
+    "height": 630,
+    "channels": 4,
+    "depth": "uchar",
+    "premultiplied": false,
+    "hasAlpha": true,
+    "size": 3024000
+  },
+  "identicalPixels": false,
+  "differingPixelPercent": 4.54074074074074
+}

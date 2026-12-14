@@ -14,6 +14,6 @@ export default function DemoContactForm() {
       <p className="mt-2 font-semibold">{interest.label}</p>
       <p className="mt-2 text-sm leading-6 text-[#66635b]">{interest.description}</p>
     </div>}
-    <ContactForm key={interest?.key ?? "general"} submitLabel="Request a demo" interest={interest?.key} />
+    <ContactForm key={interest?.key ?? "general"} submitLabel="Request a demo" interest={interest?.key} formName="demo_request" />
   </>;
 }

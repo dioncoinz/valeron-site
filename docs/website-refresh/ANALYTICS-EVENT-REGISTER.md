@@ -1,0 +1,19 @@
+﻿# Analytics event register
+
+14 December 2026. Implemented candidate; live settings unchanged. Evidence: [browser scenarios](implementation-evidence/browser-results.json), [additional contexts/privacy](implementation-evidence/extra-browser.json), [enquiry tests](implementation-evidence/tests.txt).
+
+| Event | Sole owner / trigger | Safe fields and status |
+|---|---|---|
+| page_view | Existing Google automatic initial/history measurement | Sanitised location/referrer; one initial/client/Back/Forward view; no custom duplicate |
+| generate_lead | Client after confirmed provider receipt, deduplicated | form_name, page_path, product, optional solution_interest; no receipt sent; invalid/bot/failure/malformed emit none |
+| demo_cta_click | Delegated native link activation targeting internal /book-demo | cta_id=book_demo, placement, product, page_path, destination_path; includes nav CTA |
+| product_cta_click | Internal product exploration outside nav/footer; excludes demo | cta_id=explore_product, placement/product/page_path/destination_path |
+| form_start | Existing enhanced measurement only | Stable form ID/name/action and field metadata, no typed values; observed once per form document; no custom duplicate |
+| form_submit | Existing enhanced measurement only | Interaction only; never commercial acceptance |
+| outbound_product_click | Dormant approved-origin map, currently empty | Future cta_id=open_product, destination_host, page_path, placement, product; no current link exists to trigger or validate |
+| file_download | Future approved commercial resource; not implemented | Choose one owner; resource_id/product/page_path, no customer-specific URL; screenshots are not commercial resources |
+| roi_calculator_used | Future valid completed calculation; not implemented | calculator_id/product/page_path; separate privacy review of inputs/results |
+
+Form names remain demo_request/contact_enquiry. Interests remain mining-workforce-management, mining-shutdown-management, sap-maintenance-analytics. Products: shunter, metricz, inspectz, requestz, timesheetz, logz, custom, valeron. Placements: header, mobile_nav, body, footer. Source policy is authoritative. Native keyboard activation generates a click. No names, emails, phone, company, message, click text, errors, raw query/referrer or user identity enter custom events.
+
+[Enhanced measurement](https://support.google.com/analytics/answer/9216061) remains automatic owner. Future features must recheck automatic click/download metadata and avoid competing custom events. Delivery limitations and acceptance contract: [configuration](ANALYTICS-CONFIGURATION.md).

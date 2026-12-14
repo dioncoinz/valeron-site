@@ -1,0 +1,37 @@
+
+> valeron-site@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ privacy retains registered marketing and demo context but excludes arbitrary values (4.2636ms)
+✔ provider idempotency covers simultaneous requests, retries and separate server instances (665.834ms)
+✔ failure then retry keeps the same provider key and only confirmed receipt qualifies (58.058ms)
+✔ honeypot, invalid requests, expired keys and nonproduction never deliver (120.2594ms)
+✔ lost provider response can be retried without a second delivery (41.7684ms)
+✔ lead event is safe and deduplicated by receipt; disabled tracking emits nothing (39.4457ms)
+✔ only known demo interests resolve to enquiry context (3.3257ms)
+✔ mining-workforce-management: optional message, trusted email context and retained visitor details (566.359ms)
+✔ mining-workforce-management: identity validation, honeypot and delivery errors (109.5456ms)
+✔ sap-maintenance-analytics: optional message, trusted email context and retained visitor details (33.1059ms)
+✔ sap-maintenance-analytics: identity validation, honeypot and delivery errors (98.9863ms)
+✔ shutdown demo needs no extra message and includes the solution and source in email (33.7626ms)
+✔ shutdown demo preserves the visitor's additional message and optional company (19.9334ms)
+✔ general enquiries still require a message (21.1457ms)
+✔ unknown interest cannot bypass message validation or enter the email (20.7154ms)
+✔ name and valid email remain mandatory for a shutdown demo (13.9113ms)
+✔ general enquiry delivery remains unchanged (18.0366ms)
+✔ honeypot requests never send an email (22.9198ms)
+✔ missing configuration and email failure return errors (35.1888ms)
+▶ production HTTP: SEO metadata, sitemap, links, schema and redirects
+  ✔ /solutions/mining-workforce-management (1097.4838ms)
+  ✔ /metricz (135.0633ms)
+  ✔ discovery links and canonical sitemap (894.2658ms)
+  ✔ legacy redirect terminates without a loop and favicon remains available (52.6845ms)
+✔ production HTTP: SEO metadata, sitemap, links, schema and redirects (2186.6136ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3317.8994

@@ -1,0 +1,59 @@
+const fs = require('node:fs');
+const {chromium} = require('C:/Dev/shunter/node_modules/@playwright/test');
+const out='docs/website-refresh/evidence';
+const base='https://valeron.com.au';
+const pause=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ const result={date:'2026-12-14 Australia/Perth',method:'Headless Chrome; analytics collection intercepted; no live form submissions',pages:[],redirects:[],analytics:[],errors:[],failed:[],httpErrors:[]};
+ try {
+  const context=await browser.newContext({viewport:{width:1440,height:1000}});
+  await context.route('**/*',async route=>{
+   const req=route.request(),u=new URL(req.url());
+   if(u.hostname.endsWith('google-analytics.com') || /\/g\/collect|\/collect/.test(u.pathname)) {
+    const params=new URLSearchParams(u.search); const body=req.postData(); if(body)for(const [k,v]of new URLSearchParams(body))params.set(k,v);
+    result.analytics.push({page:req.frame().url(),endpoint:u.origin+u.pathname,params:Object.fromEntries([...params].filter(([k])=>['tid','en','dl','dr','dt','ep.form_name','ep.solution_interest'].includes(k)))});
+    return route.fulfill({status:204,body:''});
+   }
+   if(u.pathname==='/api/contact')return route.abort('blockedbyclient');
+   if([base,'https://www.valeron.com.au','http://valeron.com.au','http://www.valeron.com.au','https://www.googletagmanager.com'].includes(u.origin))return route.continue();
+   return route.abort('blockedbyclient');
+  });
+  const page=await context.newPage();
+  page.on('pageerror',e=>result.errors.push({url:page.url(),message:e.message}));
+  page.on('requestfailed',r=>result.failed.push({url:r.url(),error:r.failure()?.errorText}));
+  page.on('response',r=>{if(r.status()>=400)result.httpErrors.push({url:r.url(),status:r.status()})});
+  const sitemap=await(await context.request.get(base+'/sitemap.xml')).text();
+  const robots=await(await context.request.get(base+'/robots.txt')).text();
+  fs.writeFileSync(out+'/sitemap.xml',sitemap);fs.writeFileSync(out+'/robots.txt',robots);
+  const urls=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+  const screenshotPaths=['/','/shunter','/metricz','/solutions/mining-workforce-management','/solutions/mining-shutdown-management','/solutions/digital-prestart-fleet-management','/solutions/custom-mining-software','/about','/book-demo','/contact'];
+  await page.addInitScript(()=>{window.__auditVitals={lcp:0,cls:0};new PerformanceObserver(l=>{for(const e of l.getEntries())window.__auditVitals.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(l=>{for(const e of l.getEntries())if(!e.hadRecentInput)window.__auditVitals.cls+=e.value}).observe({type:'layout-shift',buffered:true})});
+  for(const url of urls){
+   await page.setViewportSize({width:1440,height:1000});const response=await page.goto(url,{waitUntil:'networkidle'});await pause(400);
+   const row=await page.evaluate(()=>({url:location.href,title:document.title,description:document.querySelector('meta[name=description]')?.content,canonical:[...document.querySelectorAll('link[rel=canonical]')].map(e=>e.href),h1:[...document.querySelectorAll('h1')].map(e=>e.textContent),robots:document.querySelector('meta[name=robots]')?.content||null,og:Object.fromEntries([...document.querySelectorAll('meta[property^="og:"]')].map(e=>[e.getAttribute('property'),e.content])),schema:[...document.querySelectorAll('script[type="application/ld+json"]')].map(e=>JSON.parse(e.textContent)),links:[...new Set([...document.querySelectorAll('a[href]')].map(e=>e.getAttribute('href')))],scripts:[...document.scripts].map(e=>e.src||e.textContent).filter(s=>/gtag|googletag|GTM-/.test(s)),overflow:document.documentElement.scrollWidth>innerWidth,images:[...document.images].filter(e=>e.loading!=='lazy'&&(!e.complete||e.naturalWidth===0)).map(e=>e.src),timing:{ttfb:performance.getEntriesByType('navigation')[0].responseStart,domContentLoaded:performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd,...window.__auditVitals}}));
+   row.status=response.status();row.headers=response.headers();
+   if(screenshotPaths.includes(new URL(url).pathname)){
+    const name=new URL(url).pathname.replaceAll('/','-').replace(/^-|-$ /g,'')||'home';
+    await page.screenshot({path:out+'/'+name+'-1440.png',fullPage:false});
+    await page.addScriptTag({path:require.resolve('axe-core')});
+    row.accessibility=await page.evaluate(async()=>{const a=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return {violations:a.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})),incomplete:a.incomplete.map(v=>v.id)}});
+    await page.setViewportSize({width:390,height:844});await pause(150);row.mobileOverflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);await page.screenshot({path:out+'/'+name+'-390.png',fullPage:false});
+   }
+   result.pages.push(row);console.log(row.url,row.status,'H1',row.h1.length,'axe',row.accessibility?.violations.length??'not sampled');
+  }
+  const query='?utm_source=linkedin&utm_medium=organic_social&utm_campaign=shunter_workforce&utm_content=baseline_audit';
+  for(const url of ['http://valeron.com.au/'+query,'http://www.valeron.com.au/'+query,'https://www.valeron.com.au/'+query,base+'/shutdown-suite'+query,base+'/examples'+query,base+'/solutions/sap-maintenance-analytics',base+'/privacy',base+'/privacy-policy']){
+   let next=url;const hops=[];for(let i=0;i<5;i++){const r=await context.request.get(next,{maxRedirects:0});const loc=r.headers().location;hops.push({url:next,status:r.status(),location:loc||null});if(!loc)break;next=new URL(loc,next).href;}result.redirects.push(hops);
+  }
+  const linkSet=new Set(result.pages.flatMap(p=>p.links).filter(l=>l.startsWith('/')&&!l.startsWith('//')).map(l=>l.split('#')[0]));result.linkChecks=[];
+  for(const link of linkSet){const r=await context.request.get(base+link,{maxRedirects:0});result.linkChecks.push({link,status:r.status(),location:r.headers().location||null});}
+  await page.setViewportSize({width:1440,height:1000});let start=result.analytics.length;
+  await page.goto(base+'/'+query,{waitUntil:'networkidle'});await pause(1200);
+  await page.locator('nav[aria-label="Primary navigation"]').getByRole('link',{name:/Shunter/}).click();await page.waitForURL('**/shunter');await pause(1800);
+  await page.goBack();await pause(1800);result.navigation={finalUrl:page.url(),events:result.analytics.slice(start)};
+  await page.setViewportSize({width:390,height:844});await page.goto(base,{waitUntil:'networkidle'});await page.getByLabel('Open navigation').focus();await page.keyboard.press('Enter');result.mobileMenu={opened:await page.locator('header details').getAttribute('open')!==null};await page.locator('nav[aria-label="Mobile navigation"]').getByRole('link',{name:/Metricz/}).click();await page.waitForURL('**/metricz');result.mobileMenu.destination=page.url();result.mobileMenu.remainsOpen=await page.locator('header details').getAttribute('open')!==null;
+  await page.goto(base+'/book-demo?interest=mining-workforce-management&email=synthetic%40example.test',{waitUntil:'networkidle'});await pause(1800);result.syntheticQueryProbe=result.analytics.filter(x=>x.params.dl?.includes('synthetic'));
+  result.cookies=(await context.cookies()).map(c=>({name:c.name,domain:c.domain,secure:c.secure,sameSite:c.sameSite}));
+ }finally{fs.writeFileSync(out+'/production-audit.json',JSON.stringify(result,null,2));await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1});

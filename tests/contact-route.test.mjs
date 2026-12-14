@@ -4,6 +4,7 @@ import { createRequire } from "node:module";
 import { test } from "node:test";
 import { runInNewContext } from "node:vm";
 import ts from "typescript";
+import { randomUUID } from "node:crypto";
 
 const require = createRequire(import.meta.url);
 
@@ -19,6 +20,7 @@ function loadModule(path, dependencies, env = {}) {
 }
 
 const interests = loadModule("../lib/demo-interest.ts", {});
+const contract = loadModule("../lib/enquiry-contract.ts", {});
 
 function routeFixture({ configured = true, sendError = null } = {}) {
   const sent = [];
@@ -26,20 +28,22 @@ function routeFixture({ configured = true, sendError = null } = {}) {
     emails = {
       send: async (payload) => {
         sent.push(payload);
-        return { error: sendError };
+        return { error: sendError, data: sendError ? null : { id: randomUUID() } };
       },
     };
   }
   const route = loadModule("../app/api/contact/route.ts", {
     "resend": { Resend },
     "@/lib/demo-interest": interests,
+    "@/lib/enquiry-contract": contract,
   }, configured ? {
     RESEND_API_KEY: "test-only-not-a-real-key",
     CONTACT_TO_EMAIL: "sales@example.test",
     CONTACT_FROM_EMAIL: "website@example.test",
-  } : {});
+    VERCEL_ENV: "production",
+  } : { VERCEL_ENV: "production" });
   const post = (body) => route.POST(new Request("http://localhost/api/contact", {
-    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ submissionKey: `${Date.now()}.${randomUUID()}`, ...body }),
   }));
   return { post, sent };
 }
@@ -79,7 +83,7 @@ for (const [key, label, sourcePath] of [
     assert.equal((await post({ ...identity, interest: key, website: "bot" })).status, 200);
     assert.equal(sent.length, 0);
     assert.equal((await routeFixture({ configured: false }).post({ ...identity, interest: key })).status, 500);
-    assert.equal((await routeFixture({ sendError: { message: "Mock failure" } }).post({ ...identity, interest: key })).status, 500);
+    assert.equal((await routeFixture({ sendError: { message: "Mock failure" } }).post({ ...identity, interest: key })).status, 503);
   });
 }
 
@@ -143,6 +147,6 @@ test("missing configuration and email failure return errors", async () => {
   assert.equal(unconfigured.sent.length, 0);
   const failing = routeFixture({ sendError: { message: "Test delivery failure" } });
   const response = await failing.post({ ...identity, interest: "mining-shutdown-management" });
-  assert.equal(response.status, 500);
+  assert.equal(response.status, 503);
   assert.equal((await response.json()).ok, false);
 });

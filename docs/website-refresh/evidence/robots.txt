@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://valeron.com.au
+Sitemap: https://valeron.com.au/sitemap.xml

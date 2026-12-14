@@ -1,0 +1,6 @@
+14 December 2026, Australia/Perth
+Read-only GET https://valeron.com.au, raw HTML canonical extraction:
+<link rel="canonical" href="https://valeron.com.au"/>
+
+Browser HTMLLinkElement.href normalises this to https://valeron.com.au/.
+Preserve the raw attribute above when comparing source/rendered HTML.

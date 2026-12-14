@@ -1,0 +1,19 @@
+{
+  "mode": "development",
+  "requests": [],
+  "pages": [
+    {
+      "path": "/",
+      "scripts": 0,
+      "ready": false,
+      "gtag": "undefined"
+    },
+    {
+      "path": "/contact",
+      "scripts": 0,
+      "ready": false,
+      "gtag": "undefined"
+    }
+  ],
+  "assertionsPassed": true
+}

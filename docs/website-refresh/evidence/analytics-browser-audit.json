@@ -1,0 +1,162 @@
+{
+  "method": "Fresh headless context; collection fulfilled locally with 204 before network; 8 second observation windows",
+  "steps": [
+    {
+      "step": "initial",
+      "url": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+      "scripts": [
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "dataLayer": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "requests": [
+        {
+          "step": "initial",
+          "endpoint": "https://www.google-analytics.com/g/collect",
+          "parameters": {
+            "tid": "G-SW6LXY29P7",
+            "dl": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+            "dt": "Operational Software Built Around Real Work",
+            "en": "page_view"
+          }
+        }
+      ]
+    },
+    {
+      "step": "client-navigation",
+      "url": "https://valeron.com.au/shunter",
+      "scripts": [
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "dataLayer": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "requests": [
+        {
+          "step": "client-navigation",
+          "endpoint": "https://www.google-analytics.com/g/collect",
+          "parameters": {
+            "tid": "G-SW6LXY29P7",
+            "dl": "https://valeron.com.au/shunter",
+            "dr": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+            "dt": "Shunter Operational Management Platform | Valeron",
+            "en": "page_view"
+          }
+        }
+      ]
+    },
+    {
+      "step": "back",
+      "url": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+      "scripts": [
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "dataLayer": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "requests": [
+        {
+          "step": "back",
+          "endpoint": "https://www.google-analytics.com/g/collect",
+          "parameters": {
+            "tid": "G-SW6LXY29P7",
+            "dl": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+            "dr": "https://valeron.com.au/shunter",
+            "dt": "Operational Software Built Around Real Work",
+            "en": "page_view"
+          }
+        }
+      ]
+    },
+    {
+      "step": "synthetic-query",
+      "url": "https://valeron.com.au/book-demo?interest=mining-workforce-management&email=synthetic%40example.test&name=synthetic_audit&phone=0000000000",
+      "scripts": [
+        "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
+      ],
+      "dataLayer": [
+        [
+          "config",
+          "G-SW6LXY29P7"
+        ]
+      ],
+      "requests": [
+        {
+          "step": "synthetic-query",
+          "endpoint": "https://www.google-analytics.com/g/collect",
+          "parameters": {
+            "tid": "G-SW6LXY29P7",
+            "dl": "https://valeron.com.au/book-demo?interest=mining-workforce-management&email=(redacted)&name=synthetic_audit&phone=0000000000",
+            "dt": "Book a Demo | Valeron",
+            "en": "page_view"
+          }
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "step": "initial",
+      "endpoint": "https://www.google-analytics.com/g/collect",
+      "parameters": {
+        "tid": "G-SW6LXY29P7",
+        "dl": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+        "dt": "Operational Software Built Around Real Work",
+        "en": "page_view"
+      }
+    },
+    {
+      "step": "client-navigation",
+      "endpoint": "https://www.google-analytics.com/g/collect",
+      "parameters": {
+        "tid": "G-SW6LXY29P7",
+        "dl": "https://valeron.com.au/shunter",
+        "dr": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+        "dt": "Shunter Operational Management Platform | Valeron",
+        "en": "page_view"
+      }
+    },
+    {
+      "step": "back",
+      "endpoint": "https://www.google-analytics.com/g/collect",
+      "parameters": {
+        "tid": "G-SW6LXY29P7",
+        "dl": "https://valeron.com.au/?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=baseline_audit",
+        "dr": "https://valeron.com.au/shunter",
+        "dt": "Operational Software Built Around Real Work",
+        "en": "page_view"
+      }
+    },
+    {
+      "step": "synthetic-query",
+      "endpoint": "https://www.google-analytics.com/g/collect",
+      "parameters": {
+        "tid": "G-SW6LXY29P7",
+        "dl": "https://valeron.com.au/book-demo?interest=mining-workforce-management&email=(redacted)&name=synthetic_audit&phone=0000000000",
+        "dt": "Book a Demo | Valeron",
+        "en": "page_view"
+      }
+    }
+  ],
+  "errors": [],
+  "cookies": [
+    {
+      "name": "_ga",
+      "domain": ".valeron.com.au"
+    },
+    {
+      "name": "_ga_SW6LXY29P7",
+      "domain": ".valeron.com.au"
+    }
+  ]
+}

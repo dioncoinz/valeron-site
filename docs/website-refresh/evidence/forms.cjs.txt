@@ -1,0 +1,22 @@
+const {chromium}=require('C:/Dev/shunter/node_modules/@playwright/test');
+const fs=require('node:fs');
+(async()=>{
+const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});const results=[];
+try{
+const context=await browser.newContext();let mode='success',posts=0;
+await context.route('**/*',async r=>{
+const u=new URL(r.request().url());if(u.pathname==='/api/contact'){posts++;if(mode==='network')return r.abort();return r.fulfill({status:mode==='failure'?500:200,contentType:'application/json',body:JSON.stringify(mode==='failure'?{ok:false,error:'Synthetic provider failure'}:{ok:true})});}
+if(u.hostname!=='127.0.0.1')return r.abort();return r.continue();});
+const p=await context.newPage();
+for(const spec of [{path:'/contact',mode:'success'},{path:'/book-demo?interest=mining-workforce-management',mode:'success'},{path:'/book-demo?interest=sap-maintenance-analytics',mode:'success'},{path:'/contact',mode:'failure'},{path:'/contact',mode:'network'},{path:'/contact',mode:'honeypot'},{path:'/contact',mode:'double'}]){
+mode=spec.mode;posts=0;await p.goto('http://127.0.0.1:3100'+spec.path,{waitUntil:'networkidle'});
+const config=await p.evaluate(()=>window.dataLayer?.map(x=>Array.from(x)).filter(x=>x[0]==='config'));
+await p.evaluate(()=>{window.__events=[];window.gtag=(...args)=>window.__events.push(args)});
+await p.locator('#name').fill('Synthetic audit');await p.locator('#email').fill('audit@example.test');await p.locator('#message').fill('Synthetic verification only.');
+if(mode==='honeypot')await p.locator('#website').evaluate(e=>e.value='synthetic-bot');
+if(mode==='double')await p.locator('form').evaluate(f=>{f.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));f.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));});else await p.locator('button[type=submit]').click();
+await p.waitForTimeout(500);results.push({...spec,posts,localGoogleConfig:config,events:await p.evaluate(()=>window.__events),feedback:await p.locator('form [aria-live]').innerText()});
+}
+fs.writeFileSync('docs/website-refresh/evidence/form-browser-audit.json',JSON.stringify({method:'Local production build; all API responses mocked; all external requests blocked; no email delivered',results},null,2));console.log(JSON.stringify(results,null,2));
+}finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1});

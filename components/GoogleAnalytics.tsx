@@ -1,20 +1,7 @@
-import Script from "next/script";
+import AnalyticsRuntime from "@/components/AnalyticsRuntime";
 
 export default function GoogleAnalytics() {
-  return (
-    <>
-      <Script id="google-analytics" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-SW6LXY29P7');
-        `}
-      </Script>
-      <Script
-        src="https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7"
-        strategy="afterInteractive"
-      />
-    </>
-  );
+  // Production-mode builds also run on previews; NODE_ENV is insufficient.
+  if (process.env.VERCEL_ENV !== "production") return null;
+  return <AnalyticsRuntime />;
 }
