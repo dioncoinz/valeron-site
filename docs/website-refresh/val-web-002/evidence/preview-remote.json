@@ -1,0 +1,339 @@
+{
+  "mode": "preview",
+  "origin": "https://valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/shunter",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/metricz",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/industries",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/custom-solutions",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/book-demo",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions/contractor-mobilisation",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions/mining-timesheet-labour-capture",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions/tool-equipment-tracking",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 0,
+      "ready": false
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/shunter",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/shunter",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/metricz",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/metricz",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/about",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/about",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/book-demo",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/book-demo",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/contact",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/contact",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "overflow": false
+    }
+  ],
+  "forms": [
+    {
+      "width": 1440,
+      "navigation": "metricz-pass"
+    },
+    {
+      "width": 1440,
+      "flow": "success",
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 1440,
+      "flow": "failure",
+      "feedback": "Isolated delivery failure"
+    },
+    {
+      "width": 1440,
+      "flow": "network",
+      "feedback": "Network error. Please try again."
+    },
+    {
+      "width": 1440,
+      "flow": "honeypot",
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 390,
+      "navigation": "metricz-pass"
+    },
+    {
+      "width": 390,
+      "flow": "success",
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 390,
+      "flow": "failure",
+      "feedback": "Isolated delivery failure"
+    },
+    {
+      "width": 390,
+      "flow": "network",
+      "feedback": "Network error. Please try again."
+    },
+    {
+      "width": 390,
+      "flow": "honeypot",
+      "feedback": "Thanks—we’ve received your enquiry."
+    }
+  ],
+  "analyticsRequests": [],
+  "pageErrors": [],
+  "apiChecks": [
+    {
+      "name": "invalid",
+      "status": 400,
+      "response": {
+        "ok": false,
+        "error": "Missing required fields."
+      }
+    },
+    {
+      "name": "honeypot",
+      "status": 200,
+      "response": {
+        "ok": true,
+        "accepted": false
+      }
+    },
+    {
+      "name": "preview-disabled",
+      "status": 503,
+      "response": {
+        "ok": false,
+        "error": "Enquiry delivery is disabled in this environment."
+      }
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/examples?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=assets_overview_v1",
+      "status": 307,
+      "location": "/solutions?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=assets_overview_v1"
+    },
+    {
+      "path": "/shutdown-suite?utm_source=linkedin&utm_medium=profile&utm_campaign=shunter_platform&utm_content=platform_overview_v1",
+      "status": 308,
+      "location": "/solutions/mining-shutdown-management?utm_source=linkedin&utm_medium=profile&utm_campaign=shunter_platform&utm_content=platform_overview_v1"
+    }
+  ],
+  "og": {
+    "status": 200,
+    "width": 1200,
+    "height": 630
+  },
+  "homeLinksChecked": [
+    "/shunter",
+    "/book-demo",
+    "/solutions/digital-prestart-fleet-management",
+    "/solutions/mining-shutdown-management",
+    "/solutions/mining-workforce-management",
+    "/industries",
+    "/about",
+    "/metricz",
+    "/solutions/contractor-mobilisation",
+    "/solutions/mining-timesheet-labour-capture",
+    "/solutions/tool-equipment-tracking",
+    "/custom-solutions"
+  ],
+  "homeStyleCleared": true,
+  "assertionsPassed": true
+}

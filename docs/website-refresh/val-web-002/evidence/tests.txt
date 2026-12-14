@@ -2,33 +2,33 @@
 > valeron-site@0.1.0 test
 > node --test tests/*.test.mjs
 
-✔ homepage CTA placement only admits registered nonpersonal values on the homepage (3.9832ms)
-✔ privacy retains registered marketing and demo context but excludes arbitrary values (6.051ms)
-✔ provider idempotency covers simultaneous requests, retries and separate server instances (752.1583ms)
-✔ failure then retry keeps the same provider key and only confirmed receipt qualifies (91.994ms)
-✔ honeypot, invalid requests, expired keys and nonproduction never deliver (184.9038ms)
-✔ lost provider response can be retried without a second delivery (34.8903ms)
-✔ lead event is safe and deduplicated by receipt; disabled tracking emits nothing (26.3159ms)
-✔ only known demo interests resolve to enquiry context (5.205ms)
-✔ mining-workforce-management: optional message, trusted email context and retained visitor details (528.0734ms)
-✔ mining-workforce-management: identity validation, honeypot and delivery errors (248.2359ms)
-✔ sap-maintenance-analytics: optional message, trusted email context and retained visitor details (50.1985ms)
-✔ sap-maintenance-analytics: identity validation, honeypot and delivery errors (117.3165ms)
-✔ shutdown demo needs no extra message and includes the solution and source in email (42.9544ms)
-✔ shutdown demo preserves the visitor's additional message and optional company (39.7712ms)
-✔ general enquiries still require a message (41.551ms)
-✔ unknown interest cannot bypass message validation or enter the email (52.2494ms)
-✔ name and valid email remain mandatory for a shutdown demo (53.1465ms)
-✔ general enquiry delivery remains unchanged (27.9894ms)
-✔ honeypot requests never send an email (30.6587ms)
-✔ missing configuration and email failure return errors (64.0838ms)
+✔ homepage CTA placement only admits registered nonpersonal values on the homepage (4.1605ms)
+✔ privacy retains registered marketing and demo context but excludes arbitrary values (3.4371ms)
+✔ provider idempotency covers simultaneous requests, retries and separate server instances (1473.664ms)
+✔ failure then retry keeps the same provider key and only confirmed receipt qualifies (100.5375ms)
+✔ honeypot, invalid requests, expired keys and nonproduction never deliver (229.7978ms)
+✔ lost provider response can be retried without a second delivery (43.3675ms)
+✔ lead event is safe and deduplicated by receipt; disabled tracking emits nothing (57.4292ms)
+✔ only known demo interests resolve to enquiry context (3.0214ms)
+✔ mining-workforce-management: optional message, trusted email context and retained visitor details (1514.0387ms)
+✔ mining-workforce-management: identity validation, honeypot and delivery errors (179.935ms)
+✔ sap-maintenance-analytics: optional message, trusted email context and retained visitor details (47.6387ms)
+✔ sap-maintenance-analytics: identity validation, honeypot and delivery errors (149.9782ms)
+✔ shutdown demo needs no extra message and includes the solution and source in email (41.0605ms)
+✔ shutdown demo preserves the visitor's additional message and optional company (49.0155ms)
+✔ general enquiries still require a message (29.5102ms)
+✔ unknown interest cannot bypass message validation or enter the email (44.0134ms)
+✔ name and valid email remain mandatory for a shutdown demo (34.8716ms)
+✔ general enquiry delivery remains unchanged (63.4585ms)
+✔ honeypot requests never send an email (43.6155ms)
+✔ missing configuration and email failure return errors (98.3392ms)
 ▶ production HTTP: SEO metadata, sitemap, links, schema and redirects
-  ✔ commercial homepage preserves discovery and a single canonical (358.3505ms)
-  ✔ /solutions/mining-workforce-management (740.6709ms)
-  ✔ /metricz (136.724ms)
-  ✔ discovery links and canonical sitemap (994.0859ms)
-  ✔ legacy redirect terminates without a loop and favicon remains available (53.3815ms)
-✔ production HTTP: SEO metadata, sitemap, links, schema and redirects (2289.9342ms)
+  ✔ commercial homepage preserves discovery and a single canonical (261.2396ms)
+  ✔ /solutions/mining-workforce-management (765.2541ms)
+  ✔ /metricz (188.0007ms)
+  ✔ discovery links and canonical sitemap (2083.674ms)
+  ✔ legacy redirect terminates without a loop and favicon remains available (85.6268ms)
+✔ production HTTP: SEO metadata, sitemap, links, schema and redirects (3388.9823ms)
 ℹ tests 26
 ℹ suites 0
 ℹ pass 26
@@ -36,4 +36,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 3498.8584
+ℹ duration_ms 4964.9455

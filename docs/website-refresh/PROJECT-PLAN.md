@@ -1,4 +1,12 @@
-# Valeron website refresh — VAL-WEB-001
+# Valeron website refresh
+
+## Current package: VAL-WEB-002
+
+14 December 2026: the owner authorised the commercial homepage implementation and subsequently requested generated industrial imagery. Implementation is complete; release review is against application commit 62970ffa14a62e819f09a97add8964d70e058467 and protected preview dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY. See [VAL-WEB-002 report](val-web-002/IMPLEMENTATION-REPORT.md), [approved brief](val-web-002/APPROVED-BRIEF.md), [screenshots](val-web-002/SCREENSHOTS.md) and [proposed release procedure](val-web-002/RELEASE-PROCEDURE.md).
+
+The package stops at the explicit production approval gate. Production remains VAL-WEB-001; VAL-WEB-003 has not commenced. The historical VAL-WEB-001 scope and closure record below remain unchanged and do not limit the subsequently authorised homepage work.
+
+## VAL-WEB-001 historical plan and closure
 
 Closure date: 14 December 2026, Australia/Perth. Status: **VAL-WEB-001 CLOSED; mandatory release criteria satisfied**.
 

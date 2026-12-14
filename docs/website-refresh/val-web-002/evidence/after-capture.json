@@ -1,0 +1,83 @@
+{
+  "origin": "https://valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app",
+  "label": "after",
+  "screens": [
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "performance": [
+    {
+      "width": 1440,
+      "run": 0,
+      "lcp": 1064,
+      "cls": 0,
+      "ttfb": 237.09999999403954,
+      "domContentLoaded": 604,
+      "transferBytes": 1125746,
+      "requests": 31,
+      "images": 1
+    },
+    {
+      "width": 1440,
+      "run": 1,
+      "lcp": 872,
+      "cls": 0,
+      "ttfb": 244.40000000596046,
+      "domContentLoaded": 792.7000000029802,
+      "transferBytes": 1125746,
+      "requests": 31,
+      "images": 1
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "lcp": 988,
+      "cls": 0,
+      "ttfb": 234.3999999910593,
+      "domContentLoaded": 494.29999999701977,
+      "transferBytes": 1125746,
+      "requests": 31,
+      "images": 1
+    },
+    {
+      "width": 390,
+      "run": 0,
+      "lcp": 2456,
+      "cls": 0,
+      "ttfb": 259.20000000298023,
+      "domContentLoaded": 1048,
+      "transferBytes": 1073114,
+      "requests": 22,
+      "images": 0
+    },
+    {
+      "width": 390,
+      "run": 1,
+      "lcp": 3492,
+      "cls": 0,
+      "ttfb": 259,
+      "domContentLoaded": 780.5,
+      "transferBytes": 313971,
+      "requests": 17,
+      "images": 0
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "lcp": 3456,
+      "cls": 0,
+      "ttfb": 272.1000000089407,
+      "domContentLoaded": 1194.800000011921,
+      "transferBytes": 331467,
+      "requests": 20,
+      "images": 0
+    }
+  ],
+  "errors": []
+}

@@ -1,6 +1,8 @@
 # VAL-WEB-002 implementation review
 
-Status: implementation complete; final build and protected-preview verification in progress. Stop at the production approval gate. VAL-WEB-001 remains deployed and closed; VAL-WEB-003 has not commenced.
+Status: implementation complete; production approval gate. VAL-WEB-001 remains deployed and closed; VAL-WEB-003 has not commenced.
+
+Application candidate **62970ffa14a62e819f09a97add8964d70e058467**, branch **work/val-web-002-homepage**. Protected preview **dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY**, READY at **14 December 2026, 14:53:31.210 AWST**: https://valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app. Use existing Vercel access. Protection remains enabled; no publicly accessible share link was created.
 
 ## Scope and decisions
 
@@ -37,6 +39,31 @@ Homepage URL, canonicals, discovery files, structured data and OG implementation
 
 ## Verification and handover
 
-Final results, preview identity, screenshot index and performance comparison will be appended after verification. Production remains commit cec51d9a2a37f734c20624b65d87dbc7648492a9, deployment dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi. Production deployment is not authorised by this implementation brief.
+Production remains commit cec51d9a2a37f734c20624b65d87dbc7648492a9, deployment dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi. Production deployment is not authorised by this implementation brief. The final candidate supersedes 56886fc after performance diagnostics found an intrinsic-width image expansion. Explicit width reserves the final image space; no finished-layout redesign was needed.
+
+| Check | Result and evidence |
+|---|---|
+| Build / lint / TypeScript | All exit 0; [exit record](evidence/check-exits.json) and matching logs. Existing stale Browserslist-data warning retained; no unrelated dependency update |
+| Automated tests | 26 passed, zero failed/skipped, including new placement privacy and homepage discovery cases; [log](evidence/tests.txt) |
+| Desktop/mobile/accessibility | 1440, 768, 390 and 320px; no overflow, broken images, page errors or axe WCAG A/AA/2.1 AA findings; both hero CTAs visible; keyboard focus/activation and mobile nav pass; [results](evidence/homepage-qa.json) |
+| Existing pages | All 16 established public routes return 200; metadata/schema/URLs preserved, 18 non-home screenshots pass comparison; homepage links return 200; homepage-only header styles clear on navigation; [preview results](evidence/preview-remote.json) |
+| Enquiries | Production-mode isolated browser matrix covers desktop/mobile success, failure, network, honeypot, malformed acceptance, double submission and retry; other form contexts pass. Preview additionally passes eight mocked form flows and real no-delivery invalid/honeypot/disabled probes. No commercial email sent |
+| Analytics | Exactly one initial/client/Back/Forward page view; CTA events once; accepted leads deduplicate; safe attribution retained; identifying URLs/values excluded. New homepage placements verified. Preview has no Google loader, readiness or collection requests. [Browser](evidence/browser-results.json), [extra](evidence/extra-browser.json), [CTA](evidence/homepage-analytics.json) |
+| SEO / OG | Baseline metadata/canonicals/schema preserved, sitemap and robots byte-identical, legacy campaign redirects intact, OG 200 PNG at 1200×630. Approved H1 and new commercial copy are intended changes |
+| Images | Hero WebP 305,552 bytes, 1122×1402 source; responsive Next Image; existing product/founder images retained and lazy-loaded; caption and alt text present |
+
+The full analytics/enquiry browser matrix ran before the final CSS-only width fix; none of its application code changed. Protected preview layout, routes, enquiries, screenshots and performance were rechecked against the corrected SHA. A harness-only hidden desktop-navigation selector was corrected to restore a desktop viewport before that check; no application navigation defect was found.
+
+Accessibility checks are automated plus focused keyboard review, not a comprehensive assistive-technology certification. Browser performance is synthetic; live GA reporting, real inbox receipt and search indexing/rankings are not established by these checks.
+
+Owner review materials: [before/after screenshot index](SCREENSHOTS.md), [final rendered homepage wording](HOMEPAGE-WORDING.md), [optional metadata proposal](SEO-REVIEW.md), [image and full generation prompt provenance](IMAGE-PROVENANCE.md), [proposed deployment/rollback procedure](RELEASE-PROCEDURE.md), [release register](../RELEASE-REGISTER.md) and [improvement register](../IMPROVEMENT-REGISTER.md).
+
+No blocking imagery or copy requirement remains. A genuine commissioned industrial photo can be considered later, but the owner requested this generated alternative. The visible AI caption, scoped header/footer colours, unavailable-resource replacement with a real demo CTA, and retained metadata are the material design decisions. There are no invented testimonials, customer counts, prices, savings statistics or unavailable downloads.
 
 The previous 17 noncritical security findings and outstanding GA4/account/privacy actions remain in the VAL-WEB-001 register. No dependency upgrade or security-scope expansion occurred in this package.
+
+## Final performance and readiness
+
+Five sequential paired samples per viewport give median LCP **0.82 → 0.95 seconds desktop** and **2.43 → 2.79 seconds mobile** (4× CPU, 1.6 Mbps, 100 ms latency). Final candidate CLS is **0 in every sample**, including the separate screenshot runs. The industrial photo is mobile's LCP element, replacing baseline text; its additional loading cost is explicit. [Full methodology, ranges and limitations](PERFORMANCE.md).
+
+Ready for owner review and production approval of the exact candidate, including the labelled generated image and retained metadata. Implementation and protected-preview criteria are satisfied. This is not a production release or package closure: the brief explicitly requires the production approval gate. After approval, follow the proposed release procedure and mandatory production verification before closing VAL-WEB-002. VAL-WEB-003 remains unstarted.

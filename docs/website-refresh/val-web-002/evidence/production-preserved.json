@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-12-14T07:00:52.913Z",
+  "project": {
+    "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+    "name": "valeron-site",
+    "framework": "nextjs",
+    "accountId": "team_7hT5ujcaNeaF9sdcjQj2IqXb",
+    "createdAt": 1770708979679,
+    "updatedAt": 1797227776392,
+    "nodeVersion": "24.x",
+    "live": false,
+    "latestDeployment": {
+      "id": "dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY",
+      "url": "valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app",
+      "createdAt": 1797231201078,
+      "readyState": "READY",
+      "target": null
+    },
+    "domains": [
+      "valeron.com.au",
+      "valeron-site-xi.vercel.app",
+      "www.valeron.com.au",
+      "valeron-site-dions-projects-820a4cef.vercel.app",
+      "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+    ],
+    "passwordProtection": {
+      "enabled": false,
+      "deploymentType": null
+    },
+    "ssoProtection": {
+      "enabled": true,
+      "deploymentType": "all_except_custom_domains"
+    },
+    "trustedIps": {
+      "enabled": false,
+      "deploymentType": null,
+      "addresses": [],
+      "protectionMode": null
+    }
+  },
+  "production": {
+    "id": "dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+    "name": "valeron-site",
+    "url": "valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app",
+    "created": 1797227750331,
+    "state": "READY",
+    "target": "production",
+    "creator": {
+      "uid": "VoZamdUBec8wr84FDVqyAH4U",
+      "username": "dioncoinz-6532"
+    },
+    "meta": {
+      "githubCommitRef": "master",
+      "githubCommitSha": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+      "githubCommitMessage": "Fix analytics privacy and enquiry integrity; patch critical dependencies",
+      "githubRepo": "valeron-site",
+      "githubOrg": "dioncoinz"
+    },
+    "inspectorUrl": "https://vercel.com/dions-projects-820a4cef/valeron-site/5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+    "isRollbackCandidate": true
+  }
+}

@@ -1,5 +1,13 @@
 # Analytics event register
 
+## VAL-WEB-002 preview addendum
+
+The verified homepage candidate extends only the existing `placement` parameter with `homepage_hero`, `homepage_product`, `homepage_value`, `homepage_products` and `homepage_final`. Values are an explicit allowlist, accepted only on `/`; header/mobile_nav/footer precedence is preserved and unknown values fall back to body. The same delegated listener owns CTA events. Event names, products, automatic page views, accepted-enquiry receipt deduplication and G-SW6LXY29P7 are unchanged. Homepage product demo links remain product=valeron under existing path classification; placement distinguishes section context.
+
+[CTA evidence](val-web-002/evidence/homepage-analytics.json) verifies seven section links emit once and arbitrary personal-looking placement values are rejected. [Browser regression](val-web-002/evidence/browser-results.json) covers page views, navigation and enquiry success/failure/deduplication; [extra contexts](val-web-002/evidence/extra-browser.json) covers other forms and privacy paths. Preview suppresses Google scripts and collection; test hits in local production mode are intercepted. These additions are not yet deployed to production and do not verify live GA reporting.
+
+## VAL-WEB-001 deployed contract
+
 14 December 2026. Deployed production release; live account settings unchanged. [Production matrix](release-evidence/production-analytics.json) confirms event emission/privacy and [controlled enquiry](release-evidence/production-enquiry.json) confirms acceptance/replay. Test collection was intercepted; GA account results remain owner checks. Implementation evidence: [browser scenarios](implementation-evidence/browser-results.json), [additional contexts/privacy](implementation-evidence/extra-browser.json), [enquiry tests](implementation-evidence/tests.txt).
 
 | Event | Sole owner / trigger | Safe fields and status |

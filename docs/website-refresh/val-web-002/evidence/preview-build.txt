@@ -1,0 +1,93 @@
+npx.cmd : 2026-12-14T06:53:21.706Z  Running build in Washington, D.C., USA (East) – iad1
+At line:2 char:1
++ npx.cmd --yes vercel@69.1.0 inspect dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-14T06:5...A (East) – iad1:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+2026-12-14T06:53:21.707Z  Build machine configuration: 30 cores, 60 GB (Turbo Build Machine)
+2026-12-14T06:53:21.747Z  Cloning github.com/dioncoinz/valeron-site (Branch: work/val-web-002-homepage, Commit:
+62970ff)
+2026-12-14T06:53:22.589Z  Cloning completed: 840.000ms
+2026-12-14T06:53:22.723Z  Restored build cache from previous deployment (Hmw2Zs9BJasUUwAJkUdcAVFqCpFt)
+2026-12-14T06:53:23.233Z  Running "vercel build"
+2026-12-14T06:53:23.242Z  Vercel CLI 68.9.0
+2026-12-14T06:53:23.545Z  Installing dependencies...
+2026-12-14T06:53:24.015Z  npm warn Unknown env config "cache-dir". This will stop working in the next major version of
+npm. See `npm help npmrc` for supported config options.
+2026-12-14T06:53:24.461Z
+2026-12-14T06:53:24.461Z  up to date in 778ms
+2026-12-14T06:53:24.461Z
+2026-12-14T06:53:24.461Z  162 packages are looking for funding
+2026-12-14T06:53:24.461Z  run `npm fund` for details
+2026-12-14T06:53:24.462Z  npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+2026-12-14T06:53:24.462Z  npm warn install-scripts   unrs-resolver@1.11.1 (postinstall: napi-postinstall unrs-resolver
+1.11.1 check)
+2026-12-14T06:53:24.462Z  npm warn install-scripts
+2026-12-14T06:53:24.462Z  npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts
+approve <pkg>` to allow.
+2026-12-14T06:53:24.473Z  Detected Next.js version: 16.5.1
+2026-12-14T06:53:24.486Z  Running "npm run build"
+2026-12-14T06:53:24.601Z  npm warn Unknown env config "cache-dir". This will stop working in the next major version of
+npm. See `npm help npmrc` for supported config options.
+2026-12-14T06:53:24.622Z
+2026-12-14T06:53:24.622Z  > valeron-site@0.1.0 build
+2026-12-14T06:53:24.622Z  > next build
+2026-12-14T06:53:24.622Z
+2026-12-14T06:53:25.006Z  ▲ Next.js 16.5.1 (Turbopack)
+2026-12-14T06:53:25.234Z  Applying modifyConfig from Vercel
+2026-12-14T06:53:25.240Z  ✓ Running next.config.ts took 234ms
+2026-12-14T06:53:25.277Z
+2026-12-14T06:53:25.335Z  Creating an optimized production build ...
+2026-12-14T06:53:25.919Z  Browserslist: browsers data (caniuse-lite) is 11 months old. Please run:
+2026-12-14T06:53:25.919Z  npx update-browserslist-db@latest
+2026-12-14T06:53:25.919Z  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+2026-12-14T06:53:26.157Z  ✓ Compiled successfully in 819ms
+2026-12-14T06:53:26.161Z  Running TypeScript ...
+2026-12-14T06:53:27.665Z  Finished TypeScript in 1501ms ...
+2026-12-14T06:53:27.668Z  Collecting page data using 20 workers ...
+2026-12-14T06:53:28.190Z  Generating static pages using 20 workers (0/25) ...
+2026-12-14T06:53:28.519Z  Generating static pages using 20 workers (6/25)
+2026-12-14T06:53:28.820Z  Generating static pages using 20 workers (12/25)
+2026-12-14T06:53:29.001Z  Generating static pages using 20 workers (18/25)
+2026-12-14T06:53:29.017Z  ✓ Generating static pages using 20 workers (25/25) in 830ms
+2026-12-14T06:53:29.023Z  Finalizing page optimization ...
+2026-12-14T06:53:29.085Z  Running onBuildComplete from Vercel
+2026-12-14T06:53:29.158Z
+2026-12-14T06:53:29.160Z  Route (app)
+2026-12-14T06:53:29.160Z  ┌ ○ /
+2026-12-14T06:53:29.160Z  ├ ○ /_not-found
+2026-12-14T06:53:29.160Z  ├ ○ /about
+2026-12-14T06:53:29.160Z  ├ ƒ /api/contact
+2026-12-14T06:53:29.160Z  ├ ○ /book-demo
+2026-12-14T06:53:29.160Z  ├ ○ /contact
+2026-12-14T06:53:29.160Z  ├ ○ /custom-solutions
+2026-12-14T06:53:29.160Z  ├ ƒ /examples
+2026-12-14T06:53:29.160Z  ├ ○ /icon.png
+2026-12-14T06:53:29.160Z  ├ ○ /industries
+2026-12-14T06:53:29.160Z  ├ ○ /metricz
+2026-12-14T06:53:29.160Z  ├ ○ /opengraph-image
+2026-12-14T06:53:29.160Z  ├ ○ /robots.txt
+2026-12-14T06:53:29.160Z  ├ ○ /shunter
+2026-12-14T06:53:29.160Z  ├ ○ /shutdown-suite
+2026-12-14T06:53:29.160Z  ├ ○ /sitemap.xml
+2026-12-14T06:53:29.160Z  ├ ○ /solutions
+2026-12-14T06:53:29.160Z  └   /solutions/[slug]
+2026-12-14T06:53:29.160Z  ├ ● /solutions/mining-workforce-management
+2026-12-14T06:53:29.160Z  ├ ● /solutions/mining-shutdown-management
+2026-12-14T06:53:29.160Z  ├ ● /solutions/digital-prestart-fleet-management
+2026-12-14T06:53:29.160Z  └ ● [+4 more paths]
+2026-12-14T06:53:29.160Z
+2026-12-14T06:53:29.160Z
+2026-12-14T06:53:29.160Z  ○  (Static)   prerendered as static content
+2026-12-14T06:53:29.160Z  ●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+2026-12-14T06:53:29.160Z  ƒ  (Dynamic)  server-rendered on demand
+2026-12-14T06:53:29.160Z
+2026-12-14T06:53:29.216Z  Build Completed in /vercel/output [6s]
+2026-12-14T06:53:29.238Z  Deploying outputs...
+2026-12-14T06:53:31.294Z  Deployment completed
+2026-12-14T06:53:31.297Z  Creating build cache...
+2026-12-14T06:53:36.231Z  Created build cache: 5s
+2026-12-14T06:53:36.231Z  Uploading build cache [189.23 MB]
+2026-12-14T06:53:40.292Z  Build cache uploaded: 4.061s
+status	● Ready

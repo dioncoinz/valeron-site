@@ -1,0 +1,14 @@
+[
+  {
+    "name": "build",
+    "exit": 0
+  },
+  {
+    "name": "lint",
+    "exit": 0
+  },
+  {
+    "name": "typecheck",
+    "exit": 0
+  }
+]

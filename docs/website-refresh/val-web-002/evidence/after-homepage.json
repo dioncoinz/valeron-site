@@ -1,0 +1,93 @@
+{
+  "title": "Operational Software Built Around Real Work",
+  "description": "Valeron builds operational software connecting assets, people and work across mining, maintenance and complex industrial environments in Australia.",
+  "canonical": "https://valeron.com.au",
+  "h1": [
+    "Enterprise capability.\nWithout enterprise complexity."
+  ],
+  "headings": [
+    "Less administration. More time for the work that matters.",
+    "Your assets.\nYour people.\nYour work.",
+    "What is administration costing your business?",
+    "Built for businesses like yours.",
+    "Industry experience. Not just software experience.",
+    "Specialised software.\nIndependent solutions.",
+    "Let's simplify\nthe way you work."
+  ],
+  "links": [
+    "/",
+    "/shunter",
+    "/metricz",
+    "/solutions",
+    "/industries",
+    "/about",
+    "/book-demo",
+    "/solutions/digital-prestart-fleet-management",
+    "/solutions/mining-shutdown-management",
+    "/solutions/mining-workforce-management",
+    "/solutions/contractor-mobilisation",
+    "/solutions/mining-timesheet-labour-capture",
+    "/solutions/tool-equipment-tracking",
+    "/custom-solutions",
+    "/contact",
+    "mailto:solutions@valeron.com.au"
+  ],
+  "text": "AUSTRALIAN INDUSTRIAL SOFTWARE\n\nEnterprise capability.\nWithout enterprise complexity.\n\nBuilt by industry. Designed for industry.\n\nPractical software that helps industrial businesses manage their assets, people and work — with less administration and greater control.\n\nExplore Shunter\nBook a demo\nAI-generated industrial scene.\n\nFor contractors, mining services, labour hire and fleet operators.\nStart small. Grow with your business.\n\nMORE CONTROL. LESS COMPLEXITY.\n\nLess administration. More time for the work that matters.\nSave time\n\nReduce manual administration and time spent maintaining spreadsheets, duplicating information and chasing updates.\n\nGain visibility\n\nUnderstand what is happening across your operations without manually consolidating information.\n\nSimplify work\n\nReplace disconnected processes with practical software designed around industrial workflows.\n\nScale confidently\n\nStart with what your business needs and expand as your requirements grow.\n\nSHUNTER / OUR FLAGSHIP PRODUCT\n\nYour assets.\nYour people.\nYour work.\n\nOne modular industrial work management platform, designed around the way your business operates.\n\nAssets\nMaintenance\nWorkforce\nOperations\nInventory\n\nStart with what you need.\nExpand when you're ready.\n\nExplore Shunter\nBook a demo\nWorkforce coordination in Shunter. Genuine product capture with synthetic demonstration records; people and figures shown are not customer results.\n\nMAKE THE BUSINESS CASE\n\nWhat is administration costing your business?\n\nDiscover how reducing manual processes could deliver measurable business value.\n\nStart with the work your team repeats: updating spreadsheets, chasing information and reconciling records. Talk through where simpler processes could make a difference in your business.\n\nDiscuss your business needs\n\nPRACTICAL SOFTWARE. REAL OPERATIONS.\n\nBuilt for businesses like yours.\n\nFrom small teams to larger operations, keep the work moving without adding unnecessary administration.\n\nCivil and equipment contractors\n\nKeep equipment, maintenance and field work in view as teams move between jobs.\n\nExplore equipment and fleet solutions\nMining and maintenance services\n\nBring people, readiness and work together across demanding maintenance and shutdown schedules.\n\nExplore mining shutdown management\nLabour hire businesses\n\nKeep workforce availability, qualifications and mobilisation information together.\n\nExplore mining workforce management\nFleet operators\n\nMake prestarts, defects and maintenance history easier to follow across your fleet.\n\nExplore digital prestarts and fleet management\nExplore all industries\nDion Georgel\nFounder, Valeron\n\nBUILT BY INDUSTRY\n\nIndustry experience. Not just software experience.\n\nValeron was founded on firsthand experience of the challenges faced by industrial businesses.\n\nAfter years working across mining, maintenance, shutdowns and industrial operations, I have seen how much valuable time is lost managing information rather than managing the work itself.\n\nI founded Valeron to change that.\n\nOur software is built around the realities of industrial businesses — practical, straightforward and designed to deliver real operational value without unnecessary complexity.\n\nAbout Valeron\n\nTHE VALERON PRODUCT FAMILY\n\nSpecialised software.\nIndependent solutions.\nMetricz\n\nTurn maintenance data into actionable insights.\n\nExplore maintenance data from Excel and CSV exports, investigate material movements and trace findings to source evidence.\n\nExplore Metricz\nInspectz\n\nDigital prestarts and fleet visibility\n\nExplore Inspectz\nRequestz\n\nWorkforce requests and mobilisation\n\nExplore Requestz\nTimesheetz\n\nStructured labour capture\n\nExplore Timesheetz\nLogz\n\nTools and equipment tracking\n\nExplore Logz\n\nIndependent products for specific operational needs. Explore custom solutions\n\nLET'S TALK ABOUT YOUR BUSINESS\n\nLet's simplify\nthe way you work.\n\nTalk directly with the people who build the software.\n\nBook a demo",
+  "og": [
+    {
+      "property": "og:title",
+      "content": "Valeron | Operational Software Australia"
+    },
+    {
+      "property": "og:description",
+      "content": "Modern operational software connecting assets, people and work."
+    },
+    {
+      "property": "og:url",
+      "content": "https://valeron.com.au"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Valeron"
+    },
+    {
+      "property": "og:locale",
+      "content": "en_AU"
+    },
+    {
+      "property": "og:image",
+      "content": "https://valeron-site-git-work-val-web-00-44984c-dions-projects-820a4cef.vercel.app/opengraph-image?8d3d652d171bfd47"
+    },
+    {
+      "property": "og:image:type",
+      "content": "image/png"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "Valeron — operational software built around real work"
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    }
+  ],
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Valeron Pty Ltd",
+      "url": "https://valeron.com.au",
+      "logo": "https://valeron.com.au/brand/valeron-logo.png",
+      "description": "An Australian operational software company building software for complex operational environments.",
+      "areaServed": "AU"
+    }
+  ]
+}

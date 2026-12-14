@@ -1,6 +1,23 @@
 # Website improvement register
 
-14 December 2026. **VAL-WEB-001 CLOSED.** Production dispositions below supersede the historical proposals. P1 essential; P2 valuable; P3 future. Business owner retains account/privacy decisions. See [final release record](PRODUCTION-RELEASE.md) and [owner handover](GA4-OWNER-HANDOVER.md). VAL-WEB-002 has not commenced.
+14 December 2026. **VAL-WEB-001 CLOSED. VAL-WEB-002 implemented, at production approval gate.** Production dispositions below supersede the historical proposals. P1 essential; P2 valuable; P3 future. Business owner retains account/privacy decisions. See [VAL-WEB-001 release record](PRODUCTION-RELEASE.md), [owner handover](GA4-OWNER-HANDOVER.md) and [VAL-WEB-002 report](val-web-002/IMPLEMENTATION-REPORT.md).
+
+## VAL-WEB-002 current dispositions
+
+| Item | State / evidence | Next action |
+|---|---|---|
+| Approved commercial homepage | Eight sections implemented on protected preview; Shunter flagship, independent Metricz/products, founder and industry discovery preserved | Owner review and production approval; package stays open |
+| CTA section measurement | Existing events gain five fixed homepage placement values; duplicate/privacy regressions pass | Preserve GA owner actions; no live reporting claim |
+| Industrial imagery | Owner-requested generated scene, labelled illustrative; genuine product screenshot/founder retained | No blocking asset requirement; genuine commissioned photography optional later |
+| Hero loading shift | Observed during validation; image container given explicit width | Final controlled performance comparison in package evidence |
+| VAL-016 performance/accessibility | Four viewport accessibility checks and controlled before/after timings added | Field CWV/INP and broader assistive-technology checks remain future work |
+| Homepage metadata | Existing values retained; optional title/description proposal documented | Owner may retain reviewed candidate or request reverified metadata change |
+| Security maintenance | Dependencies unchanged; VAL-WEB-001 review remains 0 critical / 10 high / 7 moderate | Retain scoped maintenance backlog; re-audit before production if stale |
+| GA account/privacy follow-up | Stream/reporting, key event, attribution, GSC and historical privacy checks remain outstanding | Business owner actions in GA4-OWNER-HANDOVER.md |
+| VAL-WEB-003 | Not commenced | Separate approval required |
+| VAL-WEB-004 commercial resources | Existing demo CTA used; no unavailable resources advertised | Define pack/calculator and event contract when separately authorised |
+
+No application, dedicated product page, infrastructure, dependency or live GA configuration changes were introduced in VAL-WEB-002. Historical proposals below retain their audit context.
 
 ## Original audit summary (historical; current disposition follows)
 

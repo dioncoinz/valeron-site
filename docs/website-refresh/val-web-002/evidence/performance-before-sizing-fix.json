@@ -1,0 +1,3168 @@
+[
+  {
+    "label": "baseline",
+    "width": 1440,
+    "run": 0,
+    "lcp": 1436,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 726.9000000059605,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 778
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 193.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 313.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=1200&q=75",
+        "bytes": 28814,
+        "duration": 318.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 313.70000000298023
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 315.09999999403954
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 697.8999999910593
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 773.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 452.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 698.2000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 703
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 775.6999999880791
+      },
+      {
+        "name": "https://valeron.com.au/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 1309.1000000089407
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 6.200000002980232
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 1278.7999999970198
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 1279
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 1278
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 1276.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 183.30000001192093
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 249.1000000089407
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 211.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 199.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 180.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9588,
+        "duration": 183.80000001192093
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5202,
+        "duration": 184.90000000596046
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4865,
+        "duration": 185
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6810,
+        "duration": 180.1000000089407
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 193.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 210.40000000596046
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 1440,
+    "run": 0,
+    "lcp": 1452,
+    "cls": 0.15777750292365936,
+    "shifts": [
+      {
+        "time": 1414.6000000089407,
+        "value": 0.15777750292365936,
+        "sources": [
+          {
+            "element": "<section class=\"txgM7a_section\" aria-labelledby=\"benefits-heading\"><div class=\"txgM7a_container\"><p class=\"txgM7a_eyebrow\">More control. Less complexity.</p><h2 id=\"benefits-heading\" class=\"txgM7a_sectionTitle\">Less administration. More time for the work that matters.</h2><div class=\"txgM7a_benefits\"><article><div class=\"txgM7a_icon\"><svg viewBox=\"",
+            "previous": {
+              "x": 0,
+              "y": 720.203125,
+              "width": 1440,
+              "height": 279.796875,
+              "top": 720.203125,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            },
+            "current": {
+              "x": 0,
+              "y": 928.390625,
+              "width": 1440,
+              "height": 71.609375,
+              "top": 928.390625,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            }
+          },
+          {
+            "element": "<div class=\"txgM7a_heroCopy\"><p class=\"txgM7a_eyebrow\">Australian industrial software</p><h1 id=\"home-heading\">Enterprise capability.<br><span>Without enterprise complexity.</span></h1><p class=\"txgM7a_heroStatement\">Built by industry. Designed for industry.</p><p class=\"txgM7a_heroDescription\">Practical software that helps industrial businesses ma",
+            "previous": {
+              "x": 119,
+              "y": 149,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 149,
+              "right": 736.796875,
+              "bottom": 598.8125,
+              "left": 119
+            },
+            "current": {
+              "x": 119,
+              "y": 253.09375,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 253.09375,
+              "right": 736.796875,
+              "bottom": 702.90625,
+              "left": 119
+            }
+          },
+          {
+            "element": "<figure class=\"txgM7a_heroVisual\"><img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2",
+            "previous": {
+              "x": 1134.90625,
+              "y": 242.390625,
+              "width": 186,
+              "height": 263.015625,
+              "top": 242.390625,
+              "right": 1320.90625,
+              "bottom": 505.40625,
+              "left": 1134.90625
+            },
+            "current": {
+              "x": 818.984375,
+              "y": 149,
+              "width": 501,
+              "height": 658,
+              "top": 149,
+              "right": 1319.984375,
+              "bottom": 807,
+              "left": 818.984375
+            }
+          },
+          {
+            "element": "<p class=\"txgM7a_heroAudience\">For contractors, mining services, labour hire and fleet operators.<span>Start small. Grow with your business.</span></p>",
+            "previous": {
+              "x": 120,
+              "y": 646.8125,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 646.8125,
+              "right": 1320,
+              "bottom": 692.203125,
+              "left": 120
+            },
+            "current": {
+              "x": 120,
+              "y": 855,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 855,
+              "right": 1320,
+              "bottom": 900.390625,
+              "left": 120
+            }
+          }
+        ]
+      }
+    ],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 529.7000000029802,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 176.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 273.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 287.40000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 536.3999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 531.9000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 283.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 288.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 299.30000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 395.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 391.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 533.9000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 522.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 533.3999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75",
+        "bytes": 23118,
+        "duration": 494
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 128.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 252.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 1301.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 252.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 905.0999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 2674.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 2426.9000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 2424.199999988079
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 1781
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 1417.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 183.19999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9626,
+        "duration": 319.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5189,
+        "duration": 184.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4826,
+        "duration": 317.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6784,
+        "duration": 269.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 265.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 191.20000000298023
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 1440,
+    "run": 1,
+    "lcp": 1560,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 482.30000001192093,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 221.8999999910593
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 551.7999999970198
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 945.2000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=1200&q=75",
+        "bytes": 28814,
+        "duration": 942.3999999910593
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 838.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 842.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 633.3000000119209
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 840.3999999910593
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 839.6000000089407
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 944.0999999940395
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 946.2999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 947.8999999910593
+      },
+      {
+        "name": "https://valeron.com.au/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 3670
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 5.799999997019768
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 3626.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 3624.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 3625.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 3626.2999999970198
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 201
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 199.6000000089407
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 202.69999998807907
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 297.09999999403954
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 269.90000000596046
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9588,
+        "duration": 169.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5202,
+        "duration": 206
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4865,
+        "duration": 170
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6810,
+        "duration": 158.59999999403954
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 159.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 170.5
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 1440,
+    "run": 1,
+    "lcp": 1212,
+    "cls": 0.15777750292365936,
+    "shifts": [
+      {
+        "time": 1157,
+        "value": 0.15777750292365936,
+        "sources": [
+          {
+            "element": "<section class=\"txgM7a_section\" aria-labelledby=\"benefits-heading\"><div class=\"txgM7a_container\"><p class=\"txgM7a_eyebrow\">More control. Less complexity.</p><h2 id=\"benefits-heading\" class=\"txgM7a_sectionTitle\">Less administration. More time for the work that matters.</h2><div class=\"txgM7a_benefits\"><article><div class=\"txgM7a_icon\"><svg viewBox=\"",
+            "previous": {
+              "x": 0,
+              "y": 720.203125,
+              "width": 1440,
+              "height": 279.796875,
+              "top": 720.203125,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            },
+            "current": {
+              "x": 0,
+              "y": 928.390625,
+              "width": 1440,
+              "height": 71.609375,
+              "top": 928.390625,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            }
+          },
+          {
+            "element": "<div class=\"txgM7a_heroCopy\"><p class=\"txgM7a_eyebrow\">Australian industrial software</p><h1 id=\"home-heading\">Enterprise capability.<br><span>Without enterprise complexity.</span></h1><p class=\"txgM7a_heroStatement\">Built by industry. Designed for industry.</p><p class=\"txgM7a_heroDescription\">Practical software that helps industrial businesses ma",
+            "previous": {
+              "x": 119,
+              "y": 149,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 149,
+              "right": 736.796875,
+              "bottom": 598.8125,
+              "left": 119
+            },
+            "current": {
+              "x": 119,
+              "y": 253.09375,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 253.09375,
+              "right": 736.796875,
+              "bottom": 702.90625,
+              "left": 119
+            }
+          },
+          {
+            "element": "<figure class=\"txgM7a_heroVisual\"><img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2",
+            "previous": {
+              "x": 1134.90625,
+              "y": 242.390625,
+              "width": 186,
+              "height": 263.015625,
+              "top": 242.390625,
+              "right": 1320.90625,
+              "bottom": 505.40625,
+              "left": 1134.90625
+            },
+            "current": {
+              "x": 818.984375,
+              "y": 149,
+              "width": 501,
+              "height": 658,
+              "top": 149,
+              "right": 1319.984375,
+              "bottom": 807,
+              "left": 818.984375
+            }
+          },
+          {
+            "element": "<p class=\"txgM7a_heroAudience\">For contractors, mining services, labour hire and fleet operators.<span>Start small. Grow with your business.</span></p>",
+            "previous": {
+              "x": 120,
+              "y": 646.8125,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 646.8125,
+              "right": 1320,
+              "bottom": 692.203125,
+              "left": 120
+            },
+            "current": {
+              "x": 120,
+              "y": 855,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 855,
+              "right": 1320,
+              "bottom": 900.390625,
+              "left": 120
+            }
+          }
+        ]
+      }
+    ],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 495.40000000596046,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 191.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 312.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 315.19999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 557.7000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 313.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 436.59999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 317.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 314.69999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 434.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 562.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 436.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 564
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 432
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75",
+        "bytes": 23118,
+        "duration": 184.1000000089407
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 86
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 183.19999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 184.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 189.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 191.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 682.7999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 502.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 497.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 495.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 490.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 155.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9626,
+        "duration": 155.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5189,
+        "duration": 278.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4826,
+        "duration": 275.80000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6784,
+        "duration": 230.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 227.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 155
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 1440,
+    "run": 2,
+    "lcp": 1404,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 508.79999999701977,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 554.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 256.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 1166.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=1200&q=75",
+        "bytes": 28814,
+        "duration": 1162.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 557.4000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 966.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 555.7999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 854.6999999880791
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 1062.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 841.7999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 664.7999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 665.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 2683.4000000059605
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 8.599999994039536
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 2610.2000000029802
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 2608.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 2606.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 2607.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 159.3999999910593
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 192
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 163.09999999403954
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 166.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 149.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9588,
+        "duration": 171.6000000089407
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5202,
+        "duration": 158.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4865,
+        "duration": 163.19999998807907
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6810,
+        "duration": 166
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 170.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 152
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 1440,
+    "run": 2,
+    "lcp": 1204,
+    "cls": 0.15777750292365936,
+    "shifts": [
+      {
+        "time": 1162.5999999940395,
+        "value": 0.15777750292365936,
+        "sources": [
+          {
+            "element": "<section class=\"txgM7a_section\" aria-labelledby=\"benefits-heading\"><div class=\"txgM7a_container\"><p class=\"txgM7a_eyebrow\">More control. Less complexity.</p><h2 id=\"benefits-heading\" class=\"txgM7a_sectionTitle\">Less administration. More time for the work that matters.</h2><div class=\"txgM7a_benefits\"><article><div class=\"txgM7a_icon\"><svg viewBox=\"",
+            "previous": {
+              "x": 0,
+              "y": 720.203125,
+              "width": 1440,
+              "height": 279.796875,
+              "top": 720.203125,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            },
+            "current": {
+              "x": 0,
+              "y": 928.390625,
+              "width": 1440,
+              "height": 71.609375,
+              "top": 928.390625,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            }
+          },
+          {
+            "element": "<div class=\"txgM7a_heroCopy\"><p class=\"txgM7a_eyebrow\">Australian industrial software</p><h1 id=\"home-heading\">Enterprise capability.<br><span>Without enterprise complexity.</span></h1><p class=\"txgM7a_heroStatement\">Built by industry. Designed for industry.</p><p class=\"txgM7a_heroDescription\">Practical software that helps industrial businesses ma",
+            "previous": {
+              "x": 119,
+              "y": 149,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 149,
+              "right": 736.796875,
+              "bottom": 598.8125,
+              "left": 119
+            },
+            "current": {
+              "x": 119,
+              "y": 253.09375,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 253.09375,
+              "right": 736.796875,
+              "bottom": 702.90625,
+              "left": 119
+            }
+          },
+          {
+            "element": "<figure class=\"txgM7a_heroVisual\"><img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2",
+            "previous": {
+              "x": 1134.90625,
+              "y": 242.390625,
+              "width": 186,
+              "height": 263.015625,
+              "top": 242.390625,
+              "right": 1320.90625,
+              "bottom": 505.40625,
+              "left": 1134.90625
+            },
+            "current": {
+              "x": 818.984375,
+              "y": 149,
+              "width": 501,
+              "height": 658,
+              "top": 149,
+              "right": 1319.984375,
+              "bottom": 807,
+              "left": 818.984375
+            }
+          },
+          {
+            "element": "<p class=\"txgM7a_heroAudience\">For contractors, mining services, labour hire and fleet operators.<span>Start small. Grow with your business.</span></p>",
+            "previous": {
+              "x": 120,
+              "y": 646.8125,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 646.8125,
+              "right": 1320,
+              "bottom": 692.203125,
+              "left": 120
+            },
+            "current": {
+              "x": 120,
+              "y": 855,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 855,
+              "right": 1320,
+              "bottom": 900.390625,
+              "left": 120
+            }
+          }
+        ]
+      }
+    ],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 421.09999999403954,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 194.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 282.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 666.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 394.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 283.80000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 212.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 666.4000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 395.80000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 391.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 487.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 484.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 661.0999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 662.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75",
+        "bytes": 23118,
+        "duration": 154.70000000298023
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 133.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 194.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 196.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 1575.7999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 210.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 1560.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 1376.5999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 1373.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 1360.7000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 271.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 144
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9626,
+        "duration": 146.19999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5189,
+        "duration": 152.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4826,
+        "duration": 143.19999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6784,
+        "duration": 180.19999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 133.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 124.1000000089407
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 1440,
+    "run": 3,
+    "lcp": 876,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 289.40000000596046,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 172
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 518
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 245.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=1200&q=75",
+        "bytes": 28814,
+        "duration": 515.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 173.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 174.6000000089407
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 449.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 247.90000000596046
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 446.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 445.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 334.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 337.5
+      },
+      {
+        "name": "https://valeron.com.au/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 619.1000000089407
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 4
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 581
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 580.0999999940395
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 580.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 580.4000000059605
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 122.5
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 129.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 123
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 122.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 108.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9588,
+        "duration": 116.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5202,
+        "duration": 108.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4865,
+        "duration": 110.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6810,
+        "duration": 126.09999999403954
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 134
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 112.40000000596046
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 1440,
+    "run": 3,
+    "lcp": 992,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 289.79999999701977,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 183.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 238.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 240
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 363.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 248
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 298.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 365.3999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 250.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 294.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 299.80000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 367.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 366.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 366.30000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75",
+        "bytes": 23118,
+        "duration": 127.3999999910593
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 157.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 143.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 142.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 295.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 142.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 469.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 332.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 331.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 329.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 187.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 198.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9626,
+        "duration": 188.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5189,
+        "duration": 189.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4826,
+        "duration": 186.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6784,
+        "duration": 192.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 190.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 156.79999999701977
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 1440,
+    "run": 4,
+    "lcp": 844,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 278.30000001192093,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 128.59999999403954
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 165.5
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 167.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=1200&q=75",
+        "bytes": 28814,
+        "duration": 268.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 169
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 271.3999999910593
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 270
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 265
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 208.69999998807907
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 210.80000001192093
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 270
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 269.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 487.09999999403954
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 11.299999997019768
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 426.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 425.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 425.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 423.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 91.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 91.3999999910593
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 114.5
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 110
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 100.90000000596046
+      },
+      {
+        "name": "https://valeron.com.au/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9588,
+        "duration": 126.90000000596046
+      },
+      {
+        "name": "https://valeron.com.au/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5202,
+        "duration": 99.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4865,
+        "duration": 90.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6810,
+        "duration": 99
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 104.70000000298023
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 91.1000000089407
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 1440,
+    "run": 4,
+    "lcp": 744,
+    "cls": 0.15777750292365936,
+    "shifts": [
+      {
+        "time": 702.8999999910593,
+        "value": 0.15777750292365936,
+        "sources": [
+          {
+            "element": "<section class=\"txgM7a_section\" aria-labelledby=\"benefits-heading\"><div class=\"txgM7a_container\"><p class=\"txgM7a_eyebrow\">More control. Less complexity.</p><h2 id=\"benefits-heading\" class=\"txgM7a_sectionTitle\">Less administration. More time for the work that matters.</h2><div class=\"txgM7a_benefits\"><article><div class=\"txgM7a_icon\"><svg viewBox=\"",
+            "previous": {
+              "x": 0,
+              "y": 720.203125,
+              "width": 1440,
+              "height": 279.796875,
+              "top": 720.203125,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            },
+            "current": {
+              "x": 0,
+              "y": 928.390625,
+              "width": 1440,
+              "height": 71.609375,
+              "top": 928.390625,
+              "right": 1440,
+              "bottom": 1000,
+              "left": 0
+            }
+          },
+          {
+            "element": "<div class=\"txgM7a_heroCopy\"><p class=\"txgM7a_eyebrow\">Australian industrial software</p><h1 id=\"home-heading\">Enterprise capability.<br><span>Without enterprise complexity.</span></h1><p class=\"txgM7a_heroStatement\">Built by industry. Designed for industry.</p><p class=\"txgM7a_heroDescription\">Practical software that helps industrial businesses ma",
+            "previous": {
+              "x": 119,
+              "y": 149,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 149,
+              "right": 736.796875,
+              "bottom": 598.8125,
+              "left": 119
+            },
+            "current": {
+              "x": 119,
+              "y": 253.09375,
+              "width": 617.796875,
+              "height": 449.8125,
+              "top": 253.09375,
+              "right": 736.796875,
+              "bottom": 702.90625,
+              "left": 119
+            }
+          },
+          {
+            "element": "<figure class=\"txgM7a_heroVisual\"><img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2",
+            "previous": {
+              "x": 1134.90625,
+              "y": 242.390625,
+              "width": 186,
+              "height": 263.015625,
+              "top": 242.390625,
+              "right": 1320.90625,
+              "bottom": 505.40625,
+              "left": 1134.90625
+            },
+            "current": {
+              "x": 818.984375,
+              "y": 149,
+              "width": 501,
+              "height": 658,
+              "top": 149,
+              "right": 1319.984375,
+              "bottom": 807,
+              "left": 818.984375
+            }
+          },
+          {
+            "element": "<p class=\"txgM7a_heroAudience\">For contractors, mining services, labour hire and fleet operators.<span>Start small. Grow with your business.</span></p>",
+            "previous": {
+              "x": 120,
+              "y": 646.8125,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 646.8125,
+              "right": 1320,
+              "bottom": 692.203125,
+              "left": 120
+            },
+            "current": {
+              "x": 120,
+              "y": 855,
+              "width": 1200,
+              "height": 45.390625,
+              "top": 855,
+              "right": 1320,
+              "bottom": 900.390625,
+              "left": 120
+            }
+          }
+        ]
+      }
+    ],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 236.79999999701977,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 120.30000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 158.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 277.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 272.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 161.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 161.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 207.3999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 274.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 203.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 205.19999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 272.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 273.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 274.40000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75",
+        "bytes": 23118,
+        "duration": 92.3999999910593
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 87.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 191
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 98.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 462
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 108.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 440
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=5CB68i4pnAekjehf",
+        "bytes": 775,
+        "duration": 355.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=5CB68i4pnAekjehf",
+        "bytes": 770,
+        "duration": 349.59999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 270.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 105.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 117.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/metricz?_rsc=U0_v4pDpN2k_uHk-",
+        "bytes": 9626,
+        "duration": 102.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/solutions?_rsc=2_pOWQ43mnujY7ei",
+        "bytes": 5189,
+        "duration": 112.40000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/industries?_rsc=7pieEBEQZVOu_ztB",
+        "bytes": 4826,
+        "duration": 125.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/about?_rsc=hzcUC6YqarYE9pKE",
+        "bytes": 6784,
+        "duration": 123.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 113.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 88.1000000089407
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 390,
+    "run": 0,
+    "lcp": 2168,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 266.79999999701977,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 909.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1018.8999999910593
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 415.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=640&q=75",
+        "bytes": 10886,
+        "duration": 663.2999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 492.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 445.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 643.4000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1242.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 1380
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 548.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 781.2000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 471.90000000596046
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 49.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 524.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 538.5
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 524.4000000059605
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 222.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 190.6000000089407
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 215.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 161.40000000596046
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 390,
+    "run": 0,
+    "lcp": 3108,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 255.70000000298023,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 910.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1064.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 532.4000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 1763.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 593.3000000119209
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 312.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 453.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 674.7999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1440.7000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 1729.800000011921
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 652.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 883
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 572.1000000089407
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 925.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 138.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 150.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 133.69999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 254.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 203.80000001192093
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 248.90000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 161
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 390,
+    "run": 1,
+    "lcp": 2852,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 378.20000000298023,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 908.2999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1019.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 341.19999998807907
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=640&q=75",
+        "bytes": 10886,
+        "duration": 645
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 417.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 370.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 582.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1229.7999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 1366.2999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 598.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 799
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 536.6999999880791
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 18.700000002980232
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 169
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 144
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 161.70000000298023
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 235
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 187.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 219.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 145.29999999701977
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 390,
+    "run": 1,
+    "lcp": 2468,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 278.40000000596046,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 983.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1106.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 349.29999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 1773.7000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 441.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 241.69999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 487
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 641.2000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1461.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 1726.2000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 611
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 842.2000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 532.7000000029802
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 1044.9000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 140
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 144.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 135.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 230.3999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 205.40000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 239.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 170.1000000089407
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 390,
+    "run": 2,
+    "lcp": 2148,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 270.29999999701977,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 940.7000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1046.8999999910593
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 522.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=640&q=75",
+        "bytes": 10886,
+        "duration": 707.3000000119209
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 430.09999999403954
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 353
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 661.3000000119209
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1244.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 1397.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 629.5
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 844.7999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 567.2000000029802
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 25.599999994039536
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 150.09999999403954
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 162.90000000596046
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 142.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 237.30000001192093
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 266.3999999910593
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 267.40000000596046
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 165.90000000596046
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 390,
+    "run": 2,
+    "lcp": 3352,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 261.20000000298023,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 1023.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1114.7999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 373.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 1800.4000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 475
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 381
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 470.59999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 681.0999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1452.5999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 1740.2000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 615
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 859.0999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 550.2999999970198
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 1162
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 139.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 122.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 148.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 210.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 253.40000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 191.3999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 157.59999999403954
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 390,
+    "run": 3,
+    "lcp": 2344,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 284.79999999701977,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 942.2999999970198
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1034
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 448.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=640&q=75",
+        "bytes": 10886,
+        "duration": 787.6999999880791
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 447.70000000298023
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 371.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 647.2000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1232.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 1372
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 477.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 785.8999999910593
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 553.5
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 26.200000002980232
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 135.59999999403954
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 130.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 128.8999999910593
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 230.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 194.5
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 234.3999999910593
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 151.59999999403954
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 390,
+    "run": 3,
+    "lcp": 3360,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 284.70000000298023,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 1127.0999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1080.0999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 269.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 1807.300000011921
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 636.7999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 299.59999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 486.20000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 728.1999999880791
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1466.4000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 1760.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 675.7000000029802
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 909.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 589.3000000119209
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 488.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/icon.png?icon.1adkf9wo8v9uv.png",
+        "bytes": 739035,
+        "duration": 3943
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 132.40000000596046
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 141.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 139.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 252.79999999701977
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 238.1000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 207
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 167.09999999403954
+      }
+    ]
+  },
+  {
+    "label": "baseline",
+    "width": 390,
+    "run": 4,
+    "lcp": 2640,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<h1 class=\"mt-5 max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5.35rem]\">Operational software, built around the way work actually happens.</h1>",
+    "ttfb": 268.8999999910593,
+    "resources": [
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 997.4000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1043.5
+      },
+      {
+        "name": "https://valeron.com.au/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 306.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fdashboard.webp&w=640&q=75",
+        "bytes": 10886,
+        "duration": 856.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3sgebt4eqp71f.css",
+        "bytes": 7501,
+        "duration": 488.30000001192093
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 382.20000000298023
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 471.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1274.5999999940395
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/0njbkg_dx57_4.js",
+        "bytes": 73999,
+        "duration": 1412.1000000089407
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 579.2000000029802
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/32gwo4f2yvxbu.js",
+        "bytes": 12802,
+        "duration": 916.9000000059605
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 670.0999999940395
+      },
+      {
+        "name": "https://www.googletagmanager.com/gtag/js?id=G-SW6LXY29P7",
+        "bytes": 0,
+        "duration": 54.19999998807907
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 722,
+        "duration": 181.79999999701977
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 179
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 191.6000000089407
+      },
+      {
+        "name": "https://valeron.com.au/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 7392,
+        "duration": 301.19999998807907
+      },
+      {
+        "name": "https://valeron.com.au/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7328,
+        "duration": 281
+      },
+      {
+        "name": "https://valeron.com.au/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3713,
+        "duration": 206.29999999701977
+      },
+      {
+        "name": "https://valeron.com.au/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 163.5
+      }
+    ]
+  },
+  {
+    "label": "candidate",
+    "width": 390,
+    "run": 4,
+    "lcp": 2492,
+    "cls": 0,
+    "shifts": [],
+    "lcpElement": "<img alt=\"Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop\" width=\"1122\" height=\"1402\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" sizes=\"(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw\" srcset=\"/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.",
+    "ttfb": 260.79999999701977,
+    "resources": [
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+        "bytes": 23408,
+        "duration": 1035.5999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+        "bytes": 29588,
+        "duration": 1065.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/brand/valeron-logo.svg",
+        "bytes": 5310,
+        "duration": 249.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "bytes": 87764,
+        "duration": 1754.9000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0xw0_frkzrhx-.css",
+        "bytes": 7504,
+        "duration": 431.8999999910593
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1zt-xwi42-f60.css",
+        "bytes": 2766,
+        "duration": 322.70000000298023
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/220yihr713_el.js",
+        "bytes": 4202,
+        "duration": 416.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0-wvlbv3f1gam.js",
+        "bytes": 7784,
+        "duration": 632.4000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3ux1gsz0vbic7.js",
+        "bytes": 47443,
+        "duration": 1430.0999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/1ny9ar7uvnjfb.js",
+        "bytes": 73919,
+        "duration": 1707.4000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/turbopack-2wermtckgezei.js",
+        "bytes": 5124,
+        "duration": 615.5999999940395
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/36myozxih_714.js",
+        "bytes": 3955,
+        "duration": 537.3000000119209
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/0wx20v4pjzvtn.js",
+        "bytes": 12879,
+        "duration": 846.1000000089407
+      },
+      {
+        "name": "https://vercel.live/_next-live/feedback/feedback.js",
+        "bytes": 0,
+        "duration": 692.2999999970198
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=5CB68i4pnAekjehf",
+        "bytes": 786,
+        "duration": 129.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=5CB68i4pnAekjehf",
+        "bytes": 772,
+        "duration": 145.6000000089407
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=5CB68i4pnAekjehf",
+        "bytes": 774,
+        "duration": 143.69999998807907
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/?_rsc=8nTjltbQWvg6NcbE",
+        "bytes": 6518,
+        "duration": 537.5
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/shunter?_rsc=B2pSF0Ua68hRUuCT",
+        "bytes": 7281,
+        "duration": 518.9000000059605
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/book-demo?_rsc=B4A0dj3yWjjv7-Kc",
+        "bytes": 3696,
+        "duration": 456.09999999403954
+      },
+      {
+        "name": "https://valeron-site-7l18rp2d0-dions-projects-820a4cef.vercel.app/_next/static/immutable/chunks/3hmf1jv_tdlom.js",
+        "bytes": 2612,
+        "duration": 160.20000000298023
+      }
+    ]
+  }
+]

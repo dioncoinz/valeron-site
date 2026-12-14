@@ -1,5 +1,28 @@
 # Release register
 
+## VAL-WEB-002 — implemented, production approval pending
+
+| Field | Record |
+|---|---|
+| Date | 14 December 2026, Australia/Perth |
+| Source candidate | 62970ffa14a62e819f09a97add8964d70e058467, work/val-web-002-homepage |
+| Protected preview | dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY; READY 14:53:31.210 AWST |
+| URL | https://valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app |
+| Previous candidate | 56886fc8ebef329f3e57d323d539430819a0b984 / dpl_Hmw2Zs9BJasUUwAJkUdcAVFqCpFt; superseded by bounded hero-width fix |
+| Production | Unchanged: cec51d9a2a37f734c20624b65d87dbc7648492a9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi |
+| Scope | Commercial homepage, scoped CSS, fixed CTA placement allowlist and regression tests |
+| Imagery decision | Owner requested generated industrial scene; labelled AI-generated; genuine Shunter screenshot and founder portrait retained |
+| Metadata | Existing production values retained; optional proposal awaits review |
+| Verification | Build/lint/typecheck exit 0; 26 tests pass; protected 16-route, enquiry, SEO, accessibility and navigation checks pass; performance comparison in package report |
+| Analytics | Existing G-SW6LXY29P7 architecture; collection intercepted in production-mode tests; preview collection/delivery disabled; no live GA reporting claim |
+| Security | Dependency manifests unchanged; retained VAL-WEB-001 backlog 0 critical / 10 high / 7 moderate; no new security audit claimed |
+| Protection | Vercel SSO protection retained, all_except_custom_domains; ephemeral authorised OIDC used; no public share link |
+| Release gate | Owner approval required by VAL-WEB-002 brief; no master push or production promotion performed |
+| Rollback for proposed release | Current VAL-WEB-001 production dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi; reconfirm retention before execution |
+| Package status | Open at production approval gate; VAL-WEB-003 not commenced |
+
+[Implementation handover](val-web-002/IMPLEMENTATION-REPORT.md), [screenshots](val-web-002/SCREENSHOTS.md), [final copy](val-web-002/HOMEPAGE-WORDING.md), [SEO review](val-web-002/SEO-REVIEW.md), [release/rollback proposal](val-web-002/RELEASE-PROCEDURE.md). Documentation follow-up is versioned separately from the verified application candidate.
+
 ## VAL-WEB-001 — closed
 
 | Field | Record |

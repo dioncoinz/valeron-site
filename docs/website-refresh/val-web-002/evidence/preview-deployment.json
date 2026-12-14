@@ -1,0 +1,36 @@
+{
+  "id": "dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY",
+  "name": "valeron-site",
+  "url": "valeron-site-cu6jw2cby-dions-projects-820a4cef.vercel.app",
+  "type": "LAMBDAS",
+  "state": "READY",
+  "createdAt": 1797231201078,
+  "creator": {
+    "uid": "VoZamdUBec8wr84FDVqyAH4U",
+    "username": "dioncoinz-6532"
+  },
+  "project": {
+    "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+    "name": "valeron-site",
+    "framework": "nextjs"
+  },
+  "meta": {
+    "githubCommitRef": "work/val-web-002-homepage",
+    "githubCommitSha": "62970ffa14a62e819f09a97add8964d70e058467",
+    "githubCommitMessage": "Reserve hero image width to prevent layout shift",
+    "githubRepo": "valeron-site",
+    "githubOrg": "dioncoinz"
+  },
+  "alias": [
+    "valeron-site-git-work-val-web-00-44984c-dions-projects-820a4cef.vercel.app"
+  ],
+  "target": null,
+  "regions": [
+    "iad1"
+  ],
+  "buildingAt": 1797231202099,
+  "ready": 1797231211210,
+  "readyState": "READY",
+  "source": "git",
+  "aliasError": null
+}

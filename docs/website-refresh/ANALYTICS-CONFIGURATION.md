@@ -39,3 +39,6 @@ Manual owner checks, not performed:
 - Following this completed rollout, verify actual ingestion and processed session attribution, and obtain dated GSC exports. Local and production interception cannot prove account reports.
 
 Historical supplied figures: 53 active/new users, 47-second average engagement, 271 events, 60 sessions (40 direct, 13 Google organic), seven Book a Demo users. Reporting range is **unconfirmed and non-blocking**. Missing LinkedIn/key-event display does not establish zero activity.
+## VAL-WEB-002 preview status
+
+The commercial homepage candidate retains the production-only architecture and G-SW6LXY29P7. Only five fixed homepage CTA placement values are added; see [event register](ANALYTICS-EVENT-REGISTER.md). Local production-mode regression uses intercepted collection and isolated enquiry responses; authenticated preview confirms the tag and real delivery remain disabled. No live GA setting was changed, and account reporting checks remain with the owner. The deployed VAL-WEB-001 configuration above remains the production baseline until separately approved release.
