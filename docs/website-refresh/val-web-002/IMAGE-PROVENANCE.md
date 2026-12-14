@@ -1,5 +1,7 @@
 # Homepage image provenance
 
+14 December 2026 refinement: at the owner's explicit request, the visible hero caption “AI-generated industrial scene.” has been removed without replacement. The generated image, alt text and internal provenance/prompt below are retained unchanged. The original-caption description below records the earlier candidate, not the current public presentation.
+
 The owner explicitly requested generation on 14 December 2026 after confirming that no stored industrial photographs were available. The built-in image_gen tool generated the selected fictional scene; no CLI/API fallback was used.
 
 Final project asset: public/images/home/industrial-yard-generated.webp. Source output: exec-191f8eb6-7ad4-439b-b192-56688494bd8a.png. The original remains in the tool's generated-images directory; a working copy is in ignored .validation/val-web-002. Only WebP compression (quality 82) was applied for web delivery; no objects or content were retouched. Next Image supplies responsive optimised sizes.

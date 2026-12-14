@@ -58,7 +58,6 @@ export default function HomePage() {
           </div>
           <figure className={styles.heroVisual}>
             <Image src="/images/home/industrial-yard-generated.webp" alt="Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop" width={1122} height={1402} sizes="(min-width: 1200px) 500px, (min-width: 900px) 40vw, (min-width: 600px) 560px, 100vw" priority />
-            <figcaption>AI-generated industrial scene.</figcaption>
           </figure>
         </div>
         <p className={styles.heroAudience}>For contractors, mining services, labour hire and fleet operators.<span>Start small. Grow with your business.</span></p>
