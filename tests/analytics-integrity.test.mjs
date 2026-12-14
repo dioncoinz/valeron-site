@@ -27,6 +27,17 @@ function handler(provider, environment = env) {
 }
 const request = body => new Request("https://valeron.com.au/api/contact", { method: "POST", body: JSON.stringify(body) });
 
+test("homepage CTA placement only admits registered nonpersonal values on the homepage", () => {
+  for (const placement of ["homepage_hero", "homepage_product", "homepage_value", "homepage_products", "homepage_final"]) {
+    assert.equal(policy.safeHomepagePlacement(placement, "/"), placement);
+    assert.equal(policy.safeHomepagePlacement(placement, "/shunter"), undefined);
+    assert.equal(policy.safeHomepagePlacement(placement, "/private-person"), undefined);
+  }
+  for (const value of [null, "", "PrivateName", "private@example.test", "https://valeron.com.au/?phone=0412345678", "homepage_hero PrivateName", "HOMEpage_hero"]) {
+    assert.equal(policy.safeHomepagePlacement(value, "/"), undefined);
+  }
+});
+
 test("privacy retains registered marketing and demo context but excludes arbitrary values", () => {
   const input = "https://valeron.com.au/book-demo?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=assets_overview_v1&interest=mining-workforce-management&name=PrivateName&phone=0412345678&email=private%40example.test#private-person";
   const safe = policy.safeNavigationUrl(input);

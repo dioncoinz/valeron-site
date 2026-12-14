@@ -1,0 +1,83 @@
+{
+  "origin": "https://valeron.com.au",
+  "label": "before",
+  "screens": [
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "performance": [
+    {
+      "width": 1440,
+      "run": 0,
+      "lcp": 1320,
+      "cls": 0,
+      "ttfb": 426.3999999910593,
+      "domContentLoaded": 708.3999999910593,
+      "transferBytes": 1041834,
+      "requests": 29,
+      "images": 0
+    },
+    {
+      "width": 1440,
+      "run": 1,
+      "lcp": 804,
+      "cls": 0,
+      "ttfb": 260.19999998807907,
+      "domContentLoaded": 464.3999999910593,
+      "transferBytes": 1041834,
+      "requests": 29,
+      "images": 0
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "lcp": 1036,
+      "cls": 0,
+      "ttfb": 249.20000000298023,
+      "domContentLoaded": 676.5,
+      "transferBytes": 1041834,
+      "requests": 29,
+      "images": 0
+    },
+    {
+      "width": 390,
+      "run": 0,
+      "lcp": 2940,
+      "cls": 0,
+      "ttfb": 266.79999999701977,
+      "domContentLoaded": 1260.5999999940395,
+      "transferBytes": 994350,
+      "requests": 21,
+      "images": 0
+    },
+    {
+      "width": 390,
+      "run": 1,
+      "lcp": 2624,
+      "cls": 0,
+      "ttfb": 264,
+      "domContentLoaded": 908.7000000029802,
+      "transferBytes": 252703,
+      "requests": 19,
+      "images": 0
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "lcp": 2664,
+      "cls": 0,
+      "ttfb": 262.20000000298023,
+      "domContentLoaded": 1009.6000000089407,
+      "transferBytes": 994350,
+      "requests": 21,
+      "images": 0
+    }
+  ],
+  "errors": []
+}

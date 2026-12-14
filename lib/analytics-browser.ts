@@ -1,4 +1,4 @@
-import { measurementId, outboundProducts, productForPath, publicPaths, safeNavigationUrl, safeReferrer, siteOrigin } from "./analytics-policy";
+import { measurementId, outboundProducts, productForPath, publicPaths, safeHomepagePlacement, safeNavigationUrl, safeReferrer, siteOrigin } from "./analytics-policy";
 
 declare global {
   interface Window {
@@ -73,8 +73,9 @@ export function installAnalytics() {
     const link = event.target.closest<HTMLAnchorElement>("a[href]");
     if (!link) return;
     const destination = new URL(link.href, location.href);
-    const placement = link.closest("header") ? (link.closest("details") ? "mobile_nav" : "header") : link.closest("footer") ? "footer" : "body";
     const page_path = location.pathname;
+    const homepagePlacement = safeHomepagePlacement(link.closest("[data-analytics-placement]")?.getAttribute("data-analytics-placement") ?? null, page_path);
+    const placement = link.closest("header") ? (link.closest("details") ? "mobile_nav" : "header") : link.closest("footer") ? "footer" : homepagePlacement ?? "body";
     if (destination.origin === siteOrigin && destination.pathname === "/book-demo") {
       const interest = safeNavigationUrl(destination.href).searchParams.get("interest");
       const product = interest === "sap-maintenance-analytics" ? "metricz" : interest ? "shunter" : productForPath(page_path);

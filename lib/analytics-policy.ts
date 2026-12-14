@@ -1,5 +1,10 @@
 export const measurementId = "G-SW6LXY29P7";
 export const siteOrigin = "https://valeron.com.au";
+const homepagePlacements = ["homepage_hero", "homepage_product", "homepage_value", "homepage_products", "homepage_final"] as const;
+
+export function safeHomepagePlacement(value: string | null, path: string): string | undefined {
+  return path === "/" && homepagePlacements.some(placement => placement === value) ? value! : undefined;
+}
 export const publicPaths = ["/", "/shunter", "/metricz", "/solutions", "/industries", "/custom-solutions", "/about", "/book-demo", "/contact", "/solutions/mining-workforce-management", "/solutions/mining-shutdown-management", "/solutions/digital-prestart-fleet-management", "/solutions/contractor-mobilisation", "/solutions/mining-timesheet-labour-capture", "/solutions/tool-equipment-tracking", "/solutions/custom-mining-software"];
 export const interests = ["mining-workforce-management", "mining-shutdown-management", "sap-maintenance-analytics"];
 export const campaignValues: Record<string, readonly string[]> = {

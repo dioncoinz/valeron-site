@@ -17,6 +17,16 @@ test("production HTTP: SEO metadata, sitemap, links, schema and redirects", { sk
   assert.ok(["127.0.0.1", "localhost"].includes(new URL(base).hostname), "Run against local production build only");
   const get = path => fetch(new URL(path, base), { redirect: "manual" });
   const rendered = new Map();
+  await t.test("commercial homepage preserves discovery and a single canonical", async () => {
+    const response = await get("/"); assert.equal(response.status, 200);
+    const html = await response.text();
+    assert.deepEqual(canonicals(html), [domain]);
+    assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
+    for (const href of ["/shunter", "/metricz", "/about", "/book-demo", "/industries", "/solutions/mining-workforce-management", "/solutions/mining-shutdown-management", "/solutions/digital-prestart-fleet-management", "/solutions/contractor-mobilisation", "/solutions/mining-timesheet-labour-capture", "/solutions/tool-equipment-tracking"]) {
+      assert.ok(html.includes(`href="${href}"`), `Missing homepage pathway ${href}`);
+    }
+    assert.doesNotMatch(html, /href="#"|href="[^"]*(?:roi-calculator|business-justification-pack)"/);
+  });
   for (const page of pages) await t.test(page.path, async () => {
     const response = await get(page.path); assert.equal(response.status, 200);
     const html = await response.text(); rendered.set(page.path, html);

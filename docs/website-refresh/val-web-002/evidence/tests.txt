@@ -1,0 +1,39 @@
+
+> valeron-site@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ homepage CTA placement only admits registered nonpersonal values on the homepage (3.9832ms)
+✔ privacy retains registered marketing and demo context but excludes arbitrary values (6.051ms)
+✔ provider idempotency covers simultaneous requests, retries and separate server instances (752.1583ms)
+✔ failure then retry keeps the same provider key and only confirmed receipt qualifies (91.994ms)
+✔ honeypot, invalid requests, expired keys and nonproduction never deliver (184.9038ms)
+✔ lost provider response can be retried without a second delivery (34.8903ms)
+✔ lead event is safe and deduplicated by receipt; disabled tracking emits nothing (26.3159ms)
+✔ only known demo interests resolve to enquiry context (5.205ms)
+✔ mining-workforce-management: optional message, trusted email context and retained visitor details (528.0734ms)
+✔ mining-workforce-management: identity validation, honeypot and delivery errors (248.2359ms)
+✔ sap-maintenance-analytics: optional message, trusted email context and retained visitor details (50.1985ms)
+✔ sap-maintenance-analytics: identity validation, honeypot and delivery errors (117.3165ms)
+✔ shutdown demo needs no extra message and includes the solution and source in email (42.9544ms)
+✔ shutdown demo preserves the visitor's additional message and optional company (39.7712ms)
+✔ general enquiries still require a message (41.551ms)
+✔ unknown interest cannot bypass message validation or enter the email (52.2494ms)
+✔ name and valid email remain mandatory for a shutdown demo (53.1465ms)
+✔ general enquiry delivery remains unchanged (27.9894ms)
+✔ honeypot requests never send an email (30.6587ms)
+✔ missing configuration and email failure return errors (64.0838ms)
+▶ production HTTP: SEO metadata, sitemap, links, schema and redirects
+  ✔ commercial homepage preserves discovery and a single canonical (358.3505ms)
+  ✔ /solutions/mining-workforce-management (740.6709ms)
+  ✔ /metricz (136.724ms)
+  ✔ discovery links and canonical sitemap (994.0859ms)
+  ✔ legacy redirect terminates without a loop and favicon remains available (53.3815ms)
+✔ production HTTP: SEO metadata, sitemap, links, schema and redirects (2289.9342ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3498.8584

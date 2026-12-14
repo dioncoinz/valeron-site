@@ -1,0 +1,13 @@
+# Homepage image provenance
+
+The owner explicitly requested generation on 14 December 2026 after confirming that no stored industrial photographs were available. The built-in image_gen tool generated the selected fictional scene; no CLI/API fallback was used.
+
+Final project asset: public/images/home/industrial-yard-generated.webp. Source output: exec-191f8eb6-7ad4-439b-b192-56688494bd8a.png. The original remains in the tool's generated-images directory; a working copy is in ignored .validation/val-web-002. Only WebP compression (quality 82) was applied for web delivery; no objects or content were retouched. Next Image supplies responsive optimised sizes.
+
+The scene contains no client logo, identifiable customer premises, software screen or claimed customer evidence. Visible page caption: “AI-generated industrial scene.” The two depicted workers and industrial setting are illustrative. This is the owner's authorised alternative to unavailable genuine industrial photography.
+
+The Shunter flagship screenshot is the unchanged workforce-request.webp capture with documented synthetic data in ../../landing-page-evidence.md. The founder image is the existing dion-georgel.webp used on About Valeron. Neither was generated or modified for this package.
+
+## Final generation prompt
+
+Use case: photorealistic-natural. Asset type: illustrative hero photograph for Valeron, an Australian industrial software website. Create a premium, restrained documentary-style industrial scene, portrait 4:5 composition, suitable for the right half of a dark navy website hero with separate copy on the left. A small-to-medium Australian civil equipment and maintenance yard in warm early-morning light: one unbranded yellow wheel loader parked safely on red gravel beside a practical corrugated-steel service workshop, a plain white utility vehicle farther back, two adult industrial workers seen from behind at a safe distance from parked machinery, wearing clean orange high-visibility workwear, navy trousers and proper hard hats, calmly discussing the work. Natural Western Australian dry landscape context, realistic scale, believable equipment geometry, subtle dust and honest material texture, high-end editorial photography, deep navy shadows and warm earthy orange accents, muted natural colours, clear focal subject, no dramatic action, no excessive cinematic haze. Keep important subjects within the central 75 percent to allow responsive cropping. This is a fictional illustrative scene, not a real customer site or endorsement. No readable words, no logos, no customer branding, no watermarks, no software UI, no visible screens, no statistics, no invented signage, no text overlays.
