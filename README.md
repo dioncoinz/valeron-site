@@ -28,6 +28,13 @@ After deployment, use Google's **Test installation** and GA4 Realtime to verify 
 
 ## Landing page validation
 
+Every new or modified page and every website release must meet the permanent
+[Valeron SEO standard](docs/website-refresh/SEO-STANDARD.md). Record the audience,
+search intent, primary and secondary terms, on-page and technical review, and
+measurable performance in the package evidence before release. Report material
+SEO deficiencies before deployment. Follow the current
+[project plan and acceptance criteria](docs/website-refresh/PROJECT-PLAN.md).
+
 Run `npm run lint`, `npx tsc --noEmit`, `npm test` and `npm run build`.
 Contact regression tests replace Resend with an in-memory mock; they never deliver email.
 

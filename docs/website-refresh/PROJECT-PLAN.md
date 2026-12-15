@@ -1,5 +1,9 @@
 # Valeron website refresh
 
+## Standing release requirement
+
+The [Standing SEO Requirements](SEO-STANDARD.md) apply to every release and every new or modified page. Include keyword intent, on-page and technical optimisation, content credibility and measurable performance in each package. The release acceptance gate requires a recorded review against this standard and disclosure of outstanding material deficiencies before deployment. Account-only Search Console and GA4 evidence must be distinguished from verified website behaviour.
+
 15 December current status: exact candidate **3b42373** is approved; documentation lint blocker resolved. Fresh release checks pass. Standing SEO requirements have been requested to complete the owner's new pre-deployment condition. Production deployment and package closure await that review. [Current gate](val-web-002/STANDING-SEO-REVIEW.md).
 
 Latest status: VAL-WEB-002 production release stopped at the mandatory lint gate. Documentation-only replacement **3b42373** is prepared; approval of its exact SHA is pending. Production remains unchanged and the package remains open. [Release gate](val-web-002/RELEASE-GATE.md). VAL-WEB-003 is not authorised or commenced.
