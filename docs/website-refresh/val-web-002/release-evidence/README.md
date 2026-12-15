@@ -1,5 +1,7 @@
 # Pre-release evidence and blocked release
 
+15 December update: 3b42373 is explicitly approved; the prior exact-SHA approval blocker is resolved. Current build/lint/typecheck logs, tests.txt, security-audit.json, preview-remote.json and replacement-preview results were refreshed and pass. preflight-2026-12-15.json confirms exact identity and unchanged source. The outstanding condition is the new standing SEO review; its source text/path/link has been requested. No production deployment occurred. See ../STANDING-SEO-REVIEW.md. The earlier record below remains historical.
+
 See ../RELEASE-GATE.md. No production deployment or post-production verification occurred.
 
 Original approved 299090c: approved-archive-lint.json checks exact archived Git blobs and reports 26 errors. lint-approved-candidate-failure.txt is the full working-documentation lint run (29 errors, including a subsequent caption-check archive).

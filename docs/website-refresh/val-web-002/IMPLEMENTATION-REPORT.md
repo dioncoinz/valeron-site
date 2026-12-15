@@ -1,5 +1,7 @@
 # VAL-WEB-002 implementation review
 
+15 December current status: **3b42373 is approved**, superseding the previous exact-SHA blocker. Fresh build/lint/typecheck, all 26 tests, zero-critical audit and protected preview checks pass. Application, commercial copy and visuals remain unchanged. Deployment awaits the source text/path/link for the newly required standing SEO review; see [current review](STANDING-SEO-REVIEW.md). No further commit approval is required, and production remains unchanged.
+
 Latest release status: **not deployed**. Exact approved 299090c fails lint on archived evidence scripts added after earlier validation. Documentation-only replacement **3b42373** fixes this with identical application files; it requires replacement-SHA approval. [Release gate and current evidence](RELEASE-GATE.md) supersede earlier final-lint/readiness claims for 299090c. Production remains unchanged; package open.
 
 Current candidate update, 14 December 2026: **299090c6d2cda06b3fe572c5f310e3e3da55ec74** removes only the public hero caption at the owner's request. The image and internal provenance remain. Preview: https://valeron-site-luz01831m-dions-projects-820a4cef.vercel.app, deployment **dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS**. [Refinement record and checks](CAPTION-REFINEMENT.md) supersede the caption/identity statements in the original implementation record below. Production approval is still required.

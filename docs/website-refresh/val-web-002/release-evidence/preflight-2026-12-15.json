@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-15T06:11:56.945Z",
+  "approvedCommit": "3b423733e5931e36c57c394eec0ef249dab750ad",
+  "workingBranch": "work/val-web-002-homepage",
+  "productionBranch": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+  "runtimeIdenticalToCandidate": true,
+  "changedApplicationFiles": [
+    "app/home.module.css",
+    "app/page.tsx",
+    "lib/analytics-browser.ts",
+    "lib/analytics-policy.ts",
+    "public/images/home/industrial-yard-generated.webp",
+    "tests/analytics-integrity.test.mjs",
+    "tests/seo-http.test.mjs"
+  ],
+  "captionRemoved": true,
+  "provenanceRetained": true,
+  "critical": 0,
+  "residualFindings": {
+    "info": 0,
+    "low": 0,
+    "moderate": 7,
+    "high": 10,
+    "critical": 0,
+    "total": 17
+  },
+  "residualAdvisoriesUnchanged": true,
+  "previousScopedSecurityReview": "docs/website-refresh/SECURITY-REMEDIATION.md",
+  "versions": {
+    "next": "16.5.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "sharp": "0.35.6",
+    "cross-spawn": "7.1.2"
+  },
+  "sourceHashes": {
+    "app/home.module.css": "13375be435840225a3a06d0d386cf592e90a4ac568e7507d76eae33e4c2dcd81",
+    "app/page.tsx": "7f030ab9d773e24f29e3b373e74a97435ecbbcbe9b39fd3ad3d56b9acfca3a3d",
+    "lib/analytics-browser.ts": "4ad708ee381d623bab5522898c3afc853f6143020efe6450bb128be2c495169d",
+    "lib/analytics-policy.ts": "d84bb23b8d9ae7edfe7f9ef8279f41994a03b8d9d762ebf68f15aab2d0638924",
+    "public/images/home/industrial-yard-generated.webp": "15eee4f11e8bb014363cbb1cce56c520f3e29800a644b3b358daeb06cb263d8e",
+    "tests/analytics-integrity.test.mjs": "075a1ee416c733e55301b032c9e95173c04c12d3486fae8b778bf6788bbcde02",
+    "tests/seo-http.test.mjs": "80f069ce3971fd75f7a7e5158bd1d57cc12b0703eb2a3d366ab62e453b1f455d"
+  }
+}

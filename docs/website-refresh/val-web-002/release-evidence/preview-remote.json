@@ -1,6 +1,6 @@
 {
   "mode": "preview",
-  "origin": "https://valeron-site-luz01831m-dions-projects-820a4cef.vercel.app",
+  "origin": "https://valeron-site-7sqygou1o-dions-projects-820a4cef.vercel.app",
   "pages": [
     {
       "path": "/",
@@ -189,7 +189,7 @@
     {
       "path": "/solutions/mining-workforce-management",
       "width": 1440,
-      "differingPixelPercent": 0,
+      "differingPixelPercent": 0.0001388888888888889,
       "outsideImagePixels": 0,
       "overflow": false
     },

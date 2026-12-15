@@ -1,5 +1,7 @@
 # Valeron website refresh
 
+15 December current status: exact candidate **3b42373** is approved; documentation lint blocker resolved. Fresh release checks pass. Standing SEO requirements have been requested to complete the owner's new pre-deployment condition. Production deployment and package closure await that review. [Current gate](val-web-002/STANDING-SEO-REVIEW.md).
+
 Latest status: VAL-WEB-002 production release stopped at the mandatory lint gate. Documentation-only replacement **3b42373** is prepared; approval of its exact SHA is pending. Production remains unchanged and the package remains open. [Release gate](val-web-002/RELEASE-GATE.md). VAL-WEB-003 is not authorised or commenced.
 
 ## Current package: VAL-WEB-002

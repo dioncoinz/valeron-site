@@ -1,0 +1,34 @@
+{
+  "result": {
+    "deployments": {
+      "pagination": {
+        "count": 1,
+        "next": 1797227750331,
+        "prev": 1797227750331
+      },
+      "deployments": [
+        {
+          "id": "dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+          "name": "valeron-site",
+          "url": "valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app",
+          "created": 1797227750331,
+          "state": "READY",
+          "target": "production",
+          "creator": {
+            "uid": "VoZamdUBec8wr84FDVqyAH4U",
+            "username": "dioncoinz-6532"
+          },
+          "meta": {
+            "githubCommitRef": "master",
+            "githubCommitSha": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+            "githubCommitMessage": "Fix analytics privacy and enquiry integrity; patch critical dependencies",
+            "githubRepo": "valeron-site",
+            "githubOrg": "dioncoinz"
+          },
+          "inspectorUrl": "https://vercel.com/dions-projects-820a4cef/valeron-site/5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+          "isRollbackCandidate": true
+        }
+      ]
+    }
+  }
+}
