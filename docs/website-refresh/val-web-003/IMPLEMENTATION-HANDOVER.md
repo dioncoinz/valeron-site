@@ -1,5 +1,7 @@
 # VAL-WEB-003 — implementation and acceptance handover
 
+**Superseded for current commercial acceptance by candidate `f17c19a`.** The owner accepted this design and six-module structure, then requested focused messaging and image-placement refinements. See [COMMERCIAL-REFINEMENT.md](COMMERCIAL-REFINEMENT.md) for the revised preview, wording, before/after comparison and verification. This document remains the original implementation evidence and production/rollback procedure; production remains unchanged.
+
 **Implementation and protected-preview verification complete, 15 December 2026. Commercial acceptance and production approval pending.** This record supersedes the planning-only status in the earlier review pack; planning evidence remains historical. No VAL-WEB-004 work is authorised or commenced.
 
 ## Implemented scope

@@ -1,5 +1,7 @@
 # VAL-WEB-003 — Shunter commercial and SEO review
 
+**Latest candidate: `f17c19a`.** The accepted layout and six-module structure are retained with stronger benefits/adoption wording and genuine imagery immediately after the hero. [Current refinement handover, preview, screenshots and final wording](COMMERCIAL-REFINEMENT.md). Commercial acceptance and production approval remain pending. Earlier candidate records below are historical.
+
 **Current status: candidate `1799db8` implemented and verified in protected preview; commercial acceptance and production approval pending. [Final handover](IMPLEMENTATION-HANDOVER.md).** The planning record below is retained as the basis for the owner's subsequent implementation approval; its earlier “no implementation authorised” statements are historical. Production remains unchanged.
 
 **Historical planning-stage record, superseded above.** Prepared 15 December 2026. No application code, public content, metadata, analytics, infrastructure or deployment was changed. VAL-WEB-001 and VAL-WEB-002 remain closed. VAL-WEB-003 is not an implemented or released package.

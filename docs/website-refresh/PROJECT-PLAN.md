@@ -1,5 +1,7 @@
 # Valeron website refresh
 
+**Latest gate:** revised VAL-WEB-003 commercial acceptance and production approval for `f17c19a`. [Commercial refinement handover](val-web-003/COMMERCIAL-REFINEMENT.md). The owner accepted the design and six-module structure; the focused wording/image-placement revision preserves existing technical safeguards. Production and VAL-WEB-004 remain untouched. Prior candidate descriptions below are historical.
+
 ## Current package status
 
 **VAL-WEB-003 update:** protected-preview implementation is now authorised; Shunter page and bounded shared fixes are implemented. See [implementation handover](val-web-003/IMPLEMENTATION-HANDOVER.md). Protected-preview functional verification passed for candidate `1799db8`; the current gate is commercial acceptance and production approval. The earlier planning-stage status below is superseded only for implementation authority; detailed capability evidence remains outstanding and production is unchanged.

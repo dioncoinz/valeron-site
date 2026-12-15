@@ -1,5 +1,9 @@
 # Shunter commercial capability register
 
+## Current commercial-copy refinement
+
+Candidate `f17c19a` replaces repeated internal verification language with customer priorities and module benefits. [Exact benefit lines, availability labels and evidence boundaries](val-web-003/COMMERCIAL-REFINEMENT.md). Workforce and Operations now show **Demo available · rollout by agreement**; Inventory & Logistics and Documents show **Availability by enquiry**. Projects remains **In development**; Assets & Maintenance remains **Available for sale and demonstration**. The shared introduction and purchasing FAQ retain the commitment to establish features, dependencies and any additional work before purchase. These are wording changes, not changes to commercial/production classification. The missing R1 requirement remains. Final revised copy/placement acceptance and production approval are pending.
+
 **Implementation update, 15 December 2026:** the owner authorised conservative descriptions and the approved six-module structure for a protected-preview candidate. [Implementation handover](val-web-003/IMPLEMENTATION-HANDOVER.md) maps the final wording to evidence and remaining owner acceptance items. This does not verify v1.3.0 functionality or approve production publication; the detailed per-capability evidence gates below remain in force.
 
 **Status: planning record; not a production release certificate or approval to publish.** Updated 15 December 2026 for VAL-WEB-003. Maintainer: Valeron product owner, with technical release evidence supplied by the Shunter project. Review before every website release that changes a Shunter claim.

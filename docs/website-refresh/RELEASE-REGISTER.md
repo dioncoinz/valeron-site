@@ -1,5 +1,9 @@
 # Release register
 
+## VAL-WEB-003 revised commercial candidate
+
+**f17c19ad3ecc8fdf47640f0bd33380eacae8419c** supersedes `1799db8` for commercial acceptance. Protected preview: [revised Shunter](https://valeron-site-ez5s2sqga-dions-projects-820a4cef.vercel.app/shunter), deployment `dpl_CP6Poy6WTQPMWWJN2hr6jXft9jUF`. [Refinement and final evidence](val-web-003/COMMERCIAL-REFINEMENT.md). Only Shunter copy, existing image position/loading and scoped text emphasis changed. Production remains `3b42373` / `dpl_6ososaKa9STVa4N2CecgY5ALEPq4`, the future rollback reference. Final verification is recorded in the refinement handover. Production approval is pending; package remains OPEN. Prior candidate records below are historical.
+
 ## VAL-WEB-003 protected-preview implementation
 
 15 December 2026: owner authorised Shunter commercial/SEO implementation and bounded shared usability corrections in protected preview. [Candidate handover and verification](val-web-003/IMPLEMENTATION-HANDOVER.md). No production deployment approved. Current VAL-WEB-002 production below remains the baseline and future rollback reference. Earlier planning-only statuses are historical; detailed capability release evidence remains outstanding, with conservative candidate wording.

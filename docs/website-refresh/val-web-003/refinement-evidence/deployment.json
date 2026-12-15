@@ -1,0 +1,26 @@
+{
+  "candidate": "f17c19ad3ecc8fdf47640f0bd33380eacae8419c",
+  "deployment": "dpl_CP6Poy6WTQPMWWJN2hr6jXft9jUF",
+  "url": "https://valeron-site-ez5s2sqga-dions-projects-820a4cef.vercel.app/shunter",
+  "state": "READY",
+  "target": null,
+  "createdAt": "2026-12-15T09:10:58.824Z",
+  "readyAt": "2026-12-15T09:11:10.133Z",
+  "previousCandidate": "1799db811e117a344cafc981501ff0e9d1b4a727",
+  "previousPreview": "dpl_2T7yXo6Mbq3hK8EUHY9UVW1t1iYr",
+  "production": "3b423733e5931e36c57c394eec0ef249dab750ad",
+  "productionDeploymentAndFutureRollback": "dpl_6ososaKa9STVa4N2CecgY5ALEPq4",
+  "productionDeploymentPerformed": false,
+  "access": "Existing short-lived Vercel OIDC header scoped to exact preview origin; no protection change; no credentials persisted",
+  "productionRecheckedAt": "2026-12-15T09:16:15Z",
+  "protection": {
+    "enabled": true,
+    "deploymentType": "all_except_custom_domains"
+  },
+  "protectedPreviewChecks": {
+    "passed": true,
+    "unauthenticatedStatus": 302,
+    "robotsHeader": "noindex",
+    "redirectsPass": true
+  }
+}

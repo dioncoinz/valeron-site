@@ -1,5 +1,7 @@
 # VAL-WEB-003 — prioritised improvement register and decisions
 
+**Latest refinement disposition:** V003-05/06/09/10 revised at `f17c19a` following owner feedback: benefits and adoption messaging strengthened, internal terminology reduced, genuine image moved next to the hero, concise availability retained. No new capability evidence or module readiness is implied. [Current refinement and acceptance record](COMMERCIAL-REFINEMENT.md). Design/module structure are accepted; revised wording and production approval remain at the gate.
+
 ## Current implementation disposition
 
 The owner subsequently approved the page direction, six-module presentation, scoped shared contrast/navigation corrections and protected-preview implementation. See [implementation handover](IMPLEMENTATION-HANDOVER.md). V003-01/05/06/08/09/10/11/12/15/16 are implemented within the approved scope and verified on protected preview candidate `1799db8`. V003-02/03/04 use conservative availability/scoping wording; current production capability evidence and detailed assurances remain outstanding. V003-07 preserves existing Workforce/shutdown pages and links without rewriting unverified capabilities. V003-13/14 remain staged; no new module landing pages. V003-17/18 remain owner/reporting work. Unrelated About and independent solution-page contrast issues remain backlog. Production release and VAL-WEB-004 are not authorised. Earlier planning statuses below are retained as history.

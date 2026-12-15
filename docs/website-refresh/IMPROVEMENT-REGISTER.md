@@ -1,5 +1,7 @@
 # Website improvement register
 
+**Latest VAL-WEB-003 refinement:** accepted layout/branding/module structure retained; customer benefits and adoption wording strengthened; genuine existing image moved immediately after the hero; concise material availability labels retained. Candidate `f17c19a` awaits revised commercial acceptance and production approval. [Current handover](val-web-003/COMMERCIAL-REFINEMENT.md). No capability status has been promoted; release-evidence, security and unrelated accessibility backlogs remain.
+
 **VAL-WEB-003 implementation update:** the owner approved protected-preview work and bounded contrast/mobile-menu fixes. The Shunter candidate, conservative claim handling and verification are recorded in [IMPLEMENTATION-HANDOVER.md](val-web-003/IMPLEMENTATION-HANDOVER.md). No production release or VAL-WEB-004 work is authorised. This supersedes the planning-only VAL-WEB-003 state below; closed packages and residual security/reporting backlog remain unchanged.
 
 **15 December 2026: VAL-WEB-002 CLOSED and production verified.** Exact commit 3b423733e5931e36c57c394eec0ef249dab750ad, deployment dpl_6ososaKa9STVa4N2CecgY5ALEPq4. [Production handover](val-web-002/PRODUCTION-RELEASE.md). VAL-WEB-001 remains closed. **VAL-WEB-003 implemented in protected preview; commercial acceptance and production approval pending.** [Review pack](val-web-003/README.md), [package priorities](val-web-003/IMPROVEMENT-REGISTER.md).
