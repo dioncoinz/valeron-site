@@ -17,6 +17,19 @@ test("production HTTP: SEO metadata, sitemap, links, schema and redirects", { sk
   assert.ok(["127.0.0.1", "localhost"].includes(new URL(base).hostname), "Run against local production build only");
   const get = path => fetch(new URL(path, base), { redirect: "manual" });
   const rendered = new Map();
+  await t.test("Shunter keeps its canonical and exposes accurate module discovery and social metadata", async () => {
+    const response = await get("/shunter"); assert.equal(response.status, 200);
+    const html = await response.text();
+    assert.deepEqual(canonicals(html), [domain + "/shunter"]);
+    assert.equal([...html.matchAll(/<h1\b/g)].length, 1);
+    assert.match(decode(html), /Industrial Work Management Software \| Shunter \| Valeron/);
+    assert.deepEqual(meta(html, "og:image"), [domain + "/opengraph-image"]);
+    assert.deepEqual(meta(html, "twitter:card"), ["summary_large_image"]);
+    for (const moduleName of ["Projects", "Assets & Maintenance", "Workforce", "Inventory & Logistics", "Documents", "Operations"]) assert.ok(decode(html).includes(moduleName));
+    for (const href of ["/solutions/mining-workforce-management", "/solutions/mining-shutdown-management", "/book-demo?interest=shunter"]) assert.ok(html.includes(`href="${href}"`));
+    assert.match(html, /In development/);
+    assert.doesNotMatch(html, /Business Central|Microsoft Entra|Control Centre|no-code|aggregateRating/);
+  });
   await t.test("commercial homepage preserves discovery and a single canonical", async () => {
     const response = await get("/"); assert.equal(response.status, 200);
     const html = await response.text();

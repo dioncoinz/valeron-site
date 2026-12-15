@@ -5,8 +5,16 @@ const homepagePlacements = ["homepage_hero", "homepage_product", "homepage_value
 export function safeHomepagePlacement(value: string | null, path: string): string | undefined {
   return path === "/" && homepagePlacements.some(placement => placement === value) ? value! : undefined;
 }
+const shunterPlacements = ["shunter_hero", "shunter_adoption", "shunter_modules", "shunter_evidence", "shunter_solutions", "shunter_final"];
+const shunterModules = ["projects", "assets-maintenance", "workforce", "inventory-logistics", "documents", "operations"];
+export function safeShunterPlacement(value: string | null, path: string): string | undefined {
+  return path === "/shunter" && value !== null && shunterPlacements.includes(value) ? value : undefined;
+}
+export function safeShunterModule(value: string | null, path: string): string | undefined {
+  return path === "/shunter" && value !== null && shunterModules.includes(value) ? value : undefined;
+}
 export const publicPaths = ["/", "/shunter", "/metricz", "/solutions", "/industries", "/custom-solutions", "/about", "/book-demo", "/contact", "/solutions/mining-workforce-management", "/solutions/mining-shutdown-management", "/solutions/digital-prestart-fleet-management", "/solutions/contractor-mobilisation", "/solutions/mining-timesheet-labour-capture", "/solutions/tool-equipment-tracking", "/solutions/custom-mining-software"];
-export const interests = ["mining-workforce-management", "mining-shutdown-management", "sap-maintenance-analytics"];
+export const interests = ["mining-workforce-management", "mining-shutdown-management", "sap-maintenance-analytics", "shunter"];
 export const campaignValues: Record<string, readonly string[]> = {
   utm_source: ["linkedin"],
   utm_medium: ["dm", "organic_social", "profile"],
@@ -14,7 +22,7 @@ export const campaignValues: Record<string, readonly string[]> = {
   // Register nonpersonal creative identifiers before publishing campaign links.
   utm_content: ["workforce_overview_v1", "assets_overview_v1", "operations_overview_v1", "platform_overview_v1", "metricz_overview_v1", "brand_overview_v1", "profile_header", "baseline_audit"],
 };
-const anchors = ["platform", "analysis-workflow", "workflow", "requirement", "matching", "responses", "mobilisation", "assignments", "resources", "reporting", "capabilities", "planning-readiness", "scope-control", "workforce", "scheduling", "execution"];
+const anchors = ["platform", "adoption", "analysis-workflow", "workflow", "requirement", "matching", "responses", "mobilisation", "assignments", "resources", "reporting", "capabilities", "planning-readiness", "scope-control", "workforce", "scheduling", "execution"];
 
 export function safeSearch(input: URLSearchParams): URLSearchParams {
   const result = new URLSearchParams();

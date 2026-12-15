@@ -1,4 +1,4 @@
-import { measurementId, outboundProducts, productForPath, publicPaths, safeHomepagePlacement, safeNavigationUrl, safeReferrer, siteOrigin } from "./analytics-policy";
+import { measurementId, outboundProducts, productForPath, publicPaths, safeHomepagePlacement, safeShunterPlacement, safeShunterModule, safeNavigationUrl, safeReferrer, siteOrigin } from "./analytics-policy";
 
 declare global {
   interface Window {
@@ -75,13 +75,16 @@ export function installAnalytics() {
     const destination = new URL(link.href, location.href);
     const page_path = location.pathname;
     const homepagePlacement = safeHomepagePlacement(link.closest("[data-analytics-placement]")?.getAttribute("data-analytics-placement") ?? null, page_path);
-    const placement = link.closest("header") ? (link.closest("details") ? "mobile_nav" : "header") : link.closest("footer") ? "footer" : homepagePlacement ?? "body";
+    const shunterPlacement = safeShunterPlacement(link.closest("[data-analytics-placement]")?.getAttribute("data-analytics-placement") ?? null, page_path);
+    const commercialModule = safeShunterModule(link.closest("[data-analytics-module]")?.getAttribute("data-analytics-module") ?? null, page_path);
+    const moduleContext = commercialModule ? { module: commercialModule } : {};
+    const placement = link.closest("header") ? (link.closest("details") ? "mobile_nav" : "header") : link.closest("footer") ? "footer" : homepagePlacement ?? shunterPlacement ?? "body";
     if (destination.origin === siteOrigin && destination.pathname === "/book-demo") {
       const interest = safeNavigationUrl(destination.href).searchParams.get("interest");
       const product = interest === "sap-maintenance-analytics" ? "metricz" : interest ? "shunter" : productForPath(page_path);
-      window.gtag?.("event", "demo_cta_click", { page_path, product, placement, cta_id: "book_demo", destination_path: "/book-demo" });
+      window.gtag?.("event", "demo_cta_click", { page_path, product, placement, ...moduleContext, cta_id: "book_demo", destination_path: "/book-demo" });
     } else if (destination.origin === siteOrigin && publicPaths.includes(destination.pathname) && productForPath(destination.pathname) !== "valeron" && !link.closest("nav, footer")) {
-      window.gtag?.("event", "product_cta_click", { page_path, product: productForPath(destination.pathname), placement, cta_id: "explore_product", destination_path: destination.pathname });
+      window.gtag?.("event", "product_cta_click", { page_path, product: productForPath(destination.pathname), placement, ...moduleContext, cta_id: "explore_product", destination_path: destination.pathname });
     } else if (outboundProducts[destination.origin]) {
       window.gtag?.("event", "outbound_product_click", { page_path, product: outboundProducts[destination.origin], placement, cta_id: "open_product", destination_host: destination.hostname });
     }

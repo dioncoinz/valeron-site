@@ -1,0 +1,102 @@
+[
+  {
+    "file": "audit.cjs.txt",
+    "sha256": "6d8555b78b80f74a178c6d494f447e3e070c3f8bc321df639af0961dc6c78235"
+  },
+  {
+    "file": "audit.json",
+    "sha256": "91923c6a1ed8988e96ab129441dcc7aaffdc645c1aefa105ce1342c238f3c19a"
+  },
+  {
+    "file": "mining-shutdown-management-mobile.png",
+    "sha256": "175f7073b33241b8331288e4f701ce11dbdbf5b7bb2a762e7a04a0f0d74837a6"
+  },
+  {
+    "file": "mining-workforce-management-mobile.png",
+    "sha256": "58312f4037d32100574c2cd59567f33275becf927bd4be0d3dc3ae64c5a9a4f3"
+  },
+  {
+    "file": "README.md",
+    "sha256": "cf1029a6725136b40130779843206485f93e87c5a981d44577a0d5b296c9c111"
+  },
+  {
+    "file": "robots.txt",
+    "sha256": "86f78619a17e22257f6f395fda394f910a25181c8e143950d19f613d6fb228d5"
+  },
+  {
+    "file": "shunter-assurance-1440.png",
+    "sha256": "6384b761362dbed572a75f374599287136e9d2dc0f509fbe1175d38e8f71b13d"
+  },
+  {
+    "file": "shunter-assurance-390.png",
+    "sha256": "681b77a81a10ad621abac5218175f16c165c73fa9b5899369514296c440d4f15"
+  },
+  {
+    "file": "shunter-conversion-1440.png",
+    "sha256": "e9e556e132e63f88eb44195460a1f04726c124e51c0b4e60c3c0038612bff9e3"
+  },
+  {
+    "file": "shunter-conversion-390.png",
+    "sha256": "e10307ba492e74208493db07d4fc4114093e7c72cbf33bd7b1098f8fe6b17214"
+  },
+  {
+    "file": "shunter-full-1440.png",
+    "sha256": "1b51716d4801b6cb6b837e7c2a1a085993cad474682f26cb3d2f6fe7b67bee28"
+  },
+  {
+    "file": "shunter-full-320.png",
+    "sha256": "77cd576889f3ee1cf18ff89881aa2bea785d096c5b84f62be9018740b7dbfcdb"
+  },
+  {
+    "file": "shunter-full-390.png",
+    "sha256": "ebbec150ef3ee63700e3b21d19611dd4fd65c950ff037cfdfd22d085e065c8ab"
+  },
+  {
+    "file": "shunter-full-768.png",
+    "sha256": "e25697c1ef4998d73695f7f332ad95a152d8db536466e9bf4f8bd829b47ce8a8"
+  },
+  {
+    "file": "shunter-gallery-1440.png",
+    "sha256": "02f13407ab9d4d56e244390fbbe6191004feff068fe8b0b0991cd9c24d1ba972"
+  },
+  {
+    "file": "shunter-gallery-390.png",
+    "sha256": "be023891cb9e2c14c662840768dd0c98863fc46f7411c40c659d2d1498bcdd76"
+  },
+  {
+    "file": "shunter-hero-1440.png",
+    "sha256": "1ae24fa39c452ccc32082c5b19c1f2931f033f11f00bc6e1738a8e5d0cc07a4e"
+  },
+  {
+    "file": "shunter-hero-320.png",
+    "sha256": "aa0c20580ceda740e6ab6529e48bbc5f9fc5cb20a12b297bc082db6584852a7a"
+  },
+  {
+    "file": "shunter-hero-390.png",
+    "sha256": "02c130704f0ae1a53cc818666edcc5ac3ea3c9b859f3c50c1b6532b72b59fa9b"
+  },
+  {
+    "file": "shunter-hero-768.png",
+    "sha256": "ecaa0ea49749c1e578dcff31c271eb197cfcc6a25e59f41fa98ed9ab599b9aa2"
+  },
+  {
+    "file": "shunter-modules-1440.png",
+    "sha256": "6a80eaf253d2ff9746b83d2517774e8a0c893901e6b45b122bcdead2adce524e"
+  },
+  {
+    "file": "shunter-modules-390.png",
+    "sha256": "96e9bdf14ef994cb9ff777c22b5505a915c7ca4ac9323884b0ab7236840e9d10"
+  },
+  {
+    "file": "sitemap.xml",
+    "sha256": "dd53678fc8203863a12b007739f46afae19f6d5f77a4161b3c8c6ecf34f8cbbd"
+  },
+  {
+    "file": "supplement.cjs.txt",
+    "sha256": "a893725403c321a92ef5b48527c2e27bd7d3be191bb2aa057bee82961602a73a"
+  },
+  {
+    "file": "supplement.json",
+    "sha256": "3b491c68ef1a385d7f2d52efb7f8f6bc0e62bdaedfedb72beadfa97de4969c4d"
+  }
+]

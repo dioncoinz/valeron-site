@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useRef } from "react";
 import { navigation } from "@/lib/site-data";
 import ArrowUpRight from "@/components/ArrowUpRight";
 import { demoInterests } from "@/lib/demo-interest";
@@ -13,6 +14,8 @@ function MenuIcon() {
 
 export default function Navbar() {
   const pathname = usePathname();
+  const menu = useRef<HTMLDetailsElement>(null);
+  const closeMenu = () => menu.current?.removeAttribute("open");
   const demoHref = demoInterests.find((interest) => interest.sourcePath === pathname)?.href ?? "/book-demo";
 
   return <header className="sticky top-0 z-50 border-b border-black/15 bg-[#f7f3eb]/[0.97] backdrop-blur-xl">
@@ -44,7 +47,12 @@ export default function Navbar() {
           </Link>
         </div>
 
-        <details className="group relative ml-auto lg:hidden">
+        <details key={pathname} ref={menu} className="group relative ml-auto lg:hidden" onKeyDown={(event) => {
+          if (event.key === "Escape" && menu.current?.open) {
+            closeMenu();
+            menu.current?.querySelector("summary")?.focus();
+          }
+        }}>
           <summary className="flex h-11 cursor-pointer list-none items-center gap-2 rounded-[0.55rem] border border-black/20 px-3 text-xs font-semibold uppercase tracking-[0.12em] transition-colors hover:border-black/45" aria-label="Open navigation">
             <span className="hidden sm:inline">Menu</span><MenuIcon />
           </summary>
@@ -53,10 +61,10 @@ export default function Navbar() {
             <nav aria-label="Mobile navigation" className="px-5 py-2">
               {navigation.map((item, index) => {
                 const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
-                return <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined} className={`flex items-center justify-between border-b border-black/10 py-4 text-base font-medium transition-colors hover:text-[#b94d21] ${active ? "text-[#b94d21]" : ""}`}><span>{item.label}</span><span className={`font-mono text-[9px] ${active ? "text-[#b94d21]" : "text-[#8a867e]"}`}>0{index + 1}</span></Link>;
+                return <Link key={item.href} href={item.href} onNavigate={closeMenu} aria-current={active ? "page" : undefined} className={`flex items-center justify-between border-b border-black/10 py-4 text-base font-medium transition-colors hover:text-[#b94d21] ${active ? "text-[#b94d21]" : ""}`}><span>{item.label}</span><span className={`font-mono text-[9px] ${active ? "text-[#b94d21]" : "text-[#8a867e]"}`}>0{index + 1}</span></Link>;
               })}
             </nav>
-            <div className="p-5 sm:hidden"><Link href={demoHref} className="group flex h-12 w-full items-center justify-between bg-[#171714] pl-5 text-sm font-semibold text-white"><span>Book a demo</span><span className="grid h-12 w-12 place-items-center bg-[#dd622d]"><ArrowUpRight /></span></Link></div>
+            <div className="p-5 sm:hidden"><Link href={demoHref} onNavigate={closeMenu} className="group flex h-12 w-full items-center justify-between bg-[#171714] pl-5 text-sm font-semibold text-white"><span>Book a demo</span><span className="grid h-12 w-12 place-items-center bg-[#dd622d]"><ArrowUpRight /></span></Link></div>
           </div>
         </details>
       </div>

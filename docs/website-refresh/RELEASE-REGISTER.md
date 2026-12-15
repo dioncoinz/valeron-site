@@ -1,5 +1,9 @@
 # Release register
 
+## VAL-WEB-003 protected-preview implementation
+
+15 December 2026: owner authorised Shunter commercial/SEO implementation and bounded shared usability corrections in protected preview. [Candidate handover and verification](val-web-003/IMPLEMENTATION-HANDOVER.md). No production deployment approved. Current VAL-WEB-002 production below remains the baseline and future rollback reference. Earlier planning-only statuses are historical; detailed capability release evidence remains outstanding, with conservative candidate wording.
+
 ## Current production — VAL-WEB-002 closed
 
 | Field | Final record |
@@ -19,9 +23,13 @@
 | Security | Fresh audit: 0 critical, 10 high, 7 moderate; critical remediation retained; residual scoped review unchanged |
 | Analytics | G-SW6LXY29P7 only; privacy and enquiry integrity preserved; no live account changes |
 | SEO | Standing standard reviewed before release; no material deficiency; existing URLs, metadata, canonicals and indexing preserved |
-| Next package | VAL-WEB-003 not commenced; commercial content and scope approval required |
+| Next package | VAL-WEB-003 planning complete; commercial design and implementation approval pending; no release candidate or deployment authorised |
 
 [Authoritative production verification and handover](val-web-002/PRODUCTION-RELEASE.md). [Standing SEO acceptance](SEO-STANDARD.md), [candidate assessment](val-web-002/STANDING-SEO-REVIEW.md), [owner account actions](GA4-OWNER-HANDOVER.md). Current rollback target is **dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi / cec51d9**, not the older target in the historical VAL-WEB-001 record below.
+
+## VAL-WEB-003 planning gate — 15 December 2026
+
+[Commercial and SEO review pack](val-web-003/README.md) prepared under discovery/research/planning-only authority. Exact six-module packaging approved by owner; functional release status recorded separately in [SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md](SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md). Current Shunter v1.3.0/Package B records are unavailable to this website project: owner accepts the gap for planning, not for publishing unverified capability claims. Search Console totals are owner-reported; the separate Library workbook was not inspected. Detailed page wording, scope and implementation approval remain outstanding. **No application candidate, production release, rollback change or VAL-WEB-003 closure is claimed.** Current production and rollback records above remain unchanged.
 
 ## Historical release and candidate records
 

@@ -13,10 +13,10 @@ export default function ProductScreenshot({ screenshot, priority = false, classN
       <div className="relative overflow-hidden bg-[#ede9df]" style={{ aspectRatio: screenshot.aspectRatio ?? (isMobile ? "9 / 16" : "16 / 10") }}>
         {screenshot.image ? <Image src={screenshot.image} alt={`${screenshot.label} in ${product}`} fill sizes={isMobile ? "310px" : "(max-width: 768px) 100vw, 1200px"} priority={priority} className="object-contain object-top transition duration-500 group-hover:scale-[1.005]" /> :
           <div className="absolute inset-0 grid place-items-center p-8 text-center" role="img" aria-label={`Development image slot for ${screenshot.label}`}>
-            <div><div className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-[#dd622d]/30 bg-[#dd622d]/10 text-[#b94d21]">{screenshot.id.slice(0, 2).toUpperCase()}</div><p className="font-semibold text-[#24231f]">{screenshot.label}</p><p className="mt-2 text-sm text-[#747168]">Development media slot · {screenshot.filename}</p></div>
+            <div><div className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-[#dd622d]/30 bg-[#dd622d]/10 text-[#b94d21]">{screenshot.id.slice(0, 2).toUpperCase()}</div><p className="font-semibold text-[#24231f]">{screenshot.label}</p><p className="mt-2 text-sm text-[#66635b]">Development media slot · {screenshot.filename}</p></div>
           </div>}
       </div>
     </div>
-    <figcaption className="mt-3 text-sm text-[#747168]">{screenshot.description}</figcaption>
+    <figcaption className="mt-3 text-sm text-[#66635b]">{screenshot.description}</figcaption>
   </figure>;
 }

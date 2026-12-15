@@ -1,0 +1,88 @@
+{
+  "capturedAt": "2026-12-15T06:53:26.294Z",
+  "redirects": [
+    [
+      {
+        "url": "http://valeron.com.au/shunter",
+        "status": 308,
+        "location": "https://valeron.com.au/shunter",
+        "contentType": "text/plain"
+      },
+      {
+        "url": "https://valeron.com.au/shunter",
+        "status": 200,
+        "location": null,
+        "contentType": "text/html; charset=utf-8"
+      }
+    ],
+    [
+      {
+        "url": "https://www.valeron.com.au/shunter",
+        "status": 308,
+        "location": "https://valeron.com.au/shunter",
+        "contentType": "text/plain"
+      },
+      {
+        "url": "https://valeron.com.au/shunter",
+        "status": 200,
+        "location": null,
+        "contentType": "text/html; charset=utf-8"
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/shunter/",
+        "status": 308,
+        "location": "/shunter",
+        "contentType": "text/plain"
+      },
+      {
+        "url": "https://valeron.com.au/shunter",
+        "status": 200,
+        "location": null,
+        "contentType": "text/html; charset=utf-8"
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/examples",
+        "status": 307,
+        "location": "/solutions",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "url": "https://valeron.com.au/solutions",
+        "status": 200,
+        "location": null,
+        "contentType": "text/html; charset=utf-8"
+      }
+    ],
+    [
+      {
+        "url": "https://valeron.com.au/opengraph-image",
+        "status": 200,
+        "location": null,
+        "contentType": "image/png"
+      }
+    ]
+  ],
+  "solutionSamples": [
+    {
+      "slug": "mining-workforce-management",
+      "lcp": 2244,
+      "cls": 0,
+      "overflow": false,
+      "altMissing": 0,
+      "ttfb": 308.59999999403954
+    },
+    {
+      "slug": "mining-shutdown-management",
+      "lcp": 2132,
+      "cls": 0,
+      "overflow": false,
+      "altMissing": 0,
+      "ttfb": 263.2999999821186
+    }
+  ],
+  "complete": true
+}

@@ -54,6 +54,34 @@ test("privacy retains registered marketing and demo context but excludes arbitra
   assert.equal(policy.safeReferrer("https://private-person.example.test/a"), "");
 });
 
+test("Shunter CTA context excludes personal data and cannot leak onto other pages", () => {
+  for (const moduleName of ["projects", "assets-maintenance", "workforce", "inventory-logistics", "documents", "operations"]) {
+    assert.equal(policy.safeShunterModule(moduleName, "/shunter"), moduleName);
+    assert.equal(policy.safeShunterModule(moduleName, "/"), undefined);
+  }
+  for (const placement of ["shunter_hero", "shunter_adoption", "shunter_modules", "shunter_evidence", "shunter_solutions", "shunter_final"]) {
+    assert.equal(policy.safeShunterPlacement(placement, "/shunter"), placement);
+    assert.equal(policy.safeShunterPlacement(placement, "/metricz"), undefined);
+  }
+  for (const value of [null, "private@example.test", "0412345678", "projects PrivateName", "PROJECTS"]) {
+    assert.equal(policy.safeShunterModule(value, "/shunter"), undefined);
+    assert.equal(policy.safeShunterPlacement(value, "/shunter"), undefined);
+  }
+  assert.equal(policy.safeNavigationUrl("https://valeron.com.au/book-demo?interest=shunter&name=PrivateName").search, "?interest=shunter");
+  assert.equal(policy.safeNavigationUrl("https://valeron.com.au/book-demo?interest=shunter&interest=PrivateName").search, "");
+});
+
+test("Shunter demo context reaches the isolated provider and preview cannot deliver", async () => {
+  const messages = [];
+  const provider = async email => { messages.push(email); return { data: { id: "shunter-receipt-1234" } }; };
+  const body = { ...payload(), interest: "shunter", message: "" };
+  assert.equal((await (await handler(provider)(request(body))).json()).accepted, true);
+  assert.match(JSON.stringify(messages[0]), /Shunter industrial work management/);
+  const blocked = await handler(provider, { ...env, VERCEL_ENV: "preview" })(request(body));
+  assert.equal(blocked.status, 503);
+  assert.equal(messages.length, 1);
+});
+
 test("provider idempotency covers simultaneous requests, retries and separate server instances", async () => {
   const receipts = new Map(); let deliveries = 0;
   const provider = async (email, options) => {

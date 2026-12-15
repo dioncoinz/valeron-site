@@ -1,0 +1,42 @@
+
+> valeron-site@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ homepage CTA placement only admits registered nonpersonal values on the homepage (6.3315ms)
+✔ privacy retains registered marketing and demo context but excludes arbitrary values (3.3235ms)
+✔ Shunter CTA context excludes personal data and cannot leak onto other pages (1.896ms)
+✔ Shunter demo context reaches the isolated provider and preview cannot deliver (1364.1169ms)
+✔ provider idempotency covers simultaneous requests, retries and separate server instances (151.921ms)
+✔ failure then retry keeps the same provider key and only confirmed receipt qualifies (114.3775ms)
+✔ honeypot, invalid requests, expired keys and nonproduction never deliver (208.8786ms)
+✔ lost provider response can be retried without a second delivery (72.781ms)
+✔ lead event is safe and deduplicated by receipt; disabled tracking emits nothing (86.4429ms)
+✔ only known demo interests resolve to enquiry context (3.0255ms)
+✔ mining-workforce-management: optional message, trusted email context and retained visitor details (1344.0236ms)
+✔ mining-workforce-management: identity validation, honeypot and delivery errors (208.4902ms)
+✔ sap-maintenance-analytics: optional message, trusted email context and retained visitor details (81.0756ms)
+✔ sap-maintenance-analytics: identity validation, honeypot and delivery errors (183.8427ms)
+✔ shutdown demo needs no extra message and includes the solution and source in email (50.9227ms)
+✔ shutdown demo preserves the visitor's additional message and optional company (41.5304ms)
+✔ general enquiries still require a message (50.3959ms)
+✔ unknown interest cannot bypass message validation or enter the email (28.8084ms)
+✔ name and valid email remain mandatory for a shutdown demo (31.3352ms)
+✔ general enquiry delivery remains unchanged (29.7664ms)
+✔ honeypot requests never send an email (42.0584ms)
+✔ missing configuration and email failure return errors (119.1802ms)
+▶ production HTTP: SEO metadata, sitemap, links, schema and redirects
+  ✔ Shunter keeps its canonical and exposes accurate module discovery and social metadata (175.1704ms)
+  ✔ commercial homepage preserves discovery and a single canonical (19.5345ms)
+  ✔ /solutions/mining-workforce-management (773.0281ms)
+  ✔ /metricz (136.6408ms)
+  ✔ discovery links and canonical sitemap (1378.3077ms)
+  ✔ legacy redirect terminates without a loop and favicon remains available (24.9686ms)
+✔ production HTTP: SEO metadata, sitemap, links, schema and redirects (2516.5107ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4757.5431

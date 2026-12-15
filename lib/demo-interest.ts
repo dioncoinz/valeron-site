@@ -25,7 +25,16 @@ export const metriczDemo = {
   placeholder: "What maintenance question are you investigating, and which Excel or CSV exports are available? Please do not include confidential data.",
 } as const;
 
-export const demoInterests = [shutdownDemo, workforceDemo, metriczDemo] as const;
+export const shunterDemo = {
+  key: "shunter",
+  label: "Shunter industrial work management",
+  sourcePath: "/shunter",
+  href: "/book-demo?interest=shunter",
+  description: "We’ll discuss an individual module or a wider operational plan and confirm the available capability for your needs.",
+  placeholder: "Which operational problem would you like to discuss? Please do not include confidential information.",
+} as const;
+
+export const demoInterests = [shutdownDemo, workforceDemo, metriczDemo, shunterDemo] as const;
 
 // Only known solution interests become enquiry context; never echo arbitrary query text.
 export function resolveDemoInterest(value: unknown) {
