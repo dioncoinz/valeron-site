@@ -1,22 +1,22 @@
 # Valeron website refresh
 
-## Standing release requirement
+## Current package status
 
-The [Standing SEO Requirements](SEO-STANDARD.md) apply to every release and every new or modified page. Include keyword intent, on-page and technical optimisation, content credibility and measurable performance in each package. The release acceptance gate requires a recorded review against this standard and disclosure of outstanding material deficiencies before deployment. Account-only Search Console and GA4 evidence must be distinguished from verified website behaviour.
+**VAL-WEB-001 and VAL-WEB-002 CLOSED.** VAL-WEB-002 released exact **3b423733e5931e36c57c394eec0ef249dab750ad** as **dpl_6ososaKa9STVa4N2CecgY5ALEPq4** at **15 December 2026, 14:22:33.130 AWST (06:22:33.130 UTC)**, with mandatory production verification passed. [Release handover](val-web-002/PRODUCTION-RELEASE.md). Production baseline and rollback are recorded in [WEBSITE-BASELINE.md](WEBSITE-BASELINE.md) and [RELEASE-REGISTER.md](RELEASE-REGISTER.md).
 
-15 December current status: exact candidate **3b42373** is approved; documentation lint blocker resolved. Fresh release checks pass. Standing SEO requirements have been requested to complete the owner's new pre-deployment condition. Production deployment and package closure await that review. [Current gate](val-web-002/STANDING-SEO-REVIEW.md).
+VAL-WEB-003 has not commenced; commercial content and scope must be approved first. Security maintenance and owner account/reporting actions remain in [IMPROVEMENT-REGISTER.md](IMPROVEMENT-REGISTER.md).
 
-Latest status: VAL-WEB-002 production release stopped at the mandatory lint gate. Documentation-only replacement **3b42373** is prepared; approval of its exact SHA is pending. Production remains unchanged and the package remains open. [Release gate](val-web-002/RELEASE-GATE.md). VAL-WEB-003 is not authorised or commenced.
+## Standing project and release acceptance requirements
 
-## Current package: VAL-WEB-002
+Every release and every new or modified page must meet [SEO-STANDARD.md](SEO-STANDARD.md). Establish page-specific primary/secondary terms, audience and intent; review on-page optimisation, technical SEO, credibility and measurable performance. Record evidence and report material SEO deficiencies before deployment. Preserve existing indexed URLs wherever practical, and distinguish website tests from live account evidence.
 
-Latest refinement: candidate **299090c**, protected preview **dpl_HmJLpoPFgGMowjj1hjXFmhdY3gjS**, removes the hero caption only. See [refinement record](val-web-002/CAPTION-REFINEMENT.md); it supersedes the original candidate identities below. Production remains unchanged.
+Release acceptance also requires approved exact commit, unchanged or understood production baseline, build/lint/typecheck and applicable tests, zero unresolved critical dependency findings with residual risk review, protected preview and responsive checks, correct analytics/privacy/enquiry integrity, a retained rollback target and post-production verification. Close only after mandatory checks pass or an explicit applicable exception is accepted.
 
-14 December 2026: the owner authorised the commercial homepage implementation and subsequently requested generated industrial imagery. Implementation is complete; release review is against application commit 62970ffa14a62e819f09a97add8964d70e058467 and protected preview dpl_4Ti4EuZkQNAZEL94Doj7P8msRQXY. See [VAL-WEB-002 report](val-web-002/IMPLEMENTATION-REPORT.md), [approved brief](val-web-002/APPROVED-BRIEF.md), [screenshots](val-web-002/SCREENSHOTS.md) and [proposed release procedure](val-web-002/RELEASE-PROCEDURE.md).
+## Historical VAL-WEB-001 plan and closure
 
-The package stops at the explicit production approval gate. Production remains VAL-WEB-001; VAL-WEB-003 has not commenced. The historical VAL-WEB-001 scope and closure record below remain unchanged and do not limit the subsequently authorised homepage work.
+The following original package plan is retained as history; its future-package and old-current-state language is superseded above.
 
-## VAL-WEB-001 historical plan and closure
+
 
 Closure date: 14 December 2026, Australia/Perth. Status: **VAL-WEB-001 CLOSED; mandatory release criteria satisfied**.
 

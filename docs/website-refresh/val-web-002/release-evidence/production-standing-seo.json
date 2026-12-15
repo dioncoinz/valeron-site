@@ -1,0 +1,264 @@
+{
+  "checkedAt": "2026-12-15T06:24:12.215Z",
+  "origin": "https://valeron.com.au",
+  "domains": [
+    {
+      "url": "http://valeron.com.au/",
+      "status": 308,
+      "location": "https://valeron.com.au/",
+      "robotsHeader": null
+    },
+    {
+      "url": "http://www.valeron.com.au/",
+      "status": 308,
+      "location": "https://www.valeron.com.au/",
+      "robotsHeader": null
+    },
+    {
+      "url": "https://www.valeron.com.au/",
+      "status": 308,
+      "location": "https://valeron.com.au/",
+      "robotsHeader": null
+    },
+    {
+      "url": "https://valeron.com.au/",
+      "status": 200,
+      "location": null,
+      "robotsHeader": null
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/"
+    },
+    {
+      "href": "/shunter",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/shunter"
+    },
+    {
+      "href": "/metricz",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/metricz"
+    },
+    {
+      "href": "/solutions",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/solutions"
+    },
+    {
+      "href": "/industries",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/industries"
+    },
+    {
+      "href": "/about",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/about"
+    },
+    {
+      "href": "/book-demo",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/book-demo"
+    },
+    {
+      "href": "/solutions/digital-prestart-fleet-management",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+    },
+    {
+      "href": "/solutions/mining-shutdown-management",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/solutions/mining-shutdown-management"
+    },
+    {
+      "href": "/solutions/mining-workforce-management",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/solutions/mining-workforce-management"
+    },
+    {
+      "href": "/solutions/contractor-mobilisation",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/solutions/contractor-mobilisation"
+    },
+    {
+      "href": "/solutions/mining-timesheet-labour-capture",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+    },
+    {
+      "href": "/solutions/tool-equipment-tracking",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/solutions/tool-equipment-tracking"
+    },
+    {
+      "href": "/custom-solutions",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/custom-solutions"
+    },
+    {
+      "href": "/contact",
+      "status": 200,
+      "finalUrl": "https://valeron.com.au/contact"
+    },
+    {
+      "href": "mailto:solutions@valeron.com.au",
+      "type": "mailto",
+      "syntaxValid": true,
+      "deliveryTested": false
+    }
+  ],
+  "home": {
+    "title": "Operational Software Built Around Real Work",
+    "description": "Valeron builds operational software connecting assets, people and work across mining, maintenance and complex industrial environments in Australia.",
+    "h1": [
+      "Enterprise capability.\nWithout enterprise complexity."
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Enterprise capability.\nWithout enterprise complexity."
+      },
+      {
+        "level": 2,
+        "text": "Less administration. More time for the work that matters."
+      },
+      {
+        "level": 3,
+        "text": "Save time"
+      },
+      {
+        "level": 3,
+        "text": "Gain visibility"
+      },
+      {
+        "level": 3,
+        "text": "Simplify work"
+      },
+      {
+        "level": 3,
+        "text": "Scale confidently"
+      },
+      {
+        "level": 2,
+        "text": "Your assets.\nYour people.\nYour work."
+      },
+      {
+        "level": 2,
+        "text": "What is administration costing your business?"
+      },
+      {
+        "level": 2,
+        "text": "Built for businesses like yours."
+      },
+      {
+        "level": 3,
+        "text": "Civil and equipment contractors"
+      },
+      {
+        "level": 3,
+        "text": "Mining and maintenance services"
+      },
+      {
+        "level": 3,
+        "text": "Labour hire businesses"
+      },
+      {
+        "level": 3,
+        "text": "Fleet operators"
+      },
+      {
+        "level": 2,
+        "text": "Industry experience. Not just software experience."
+      },
+      {
+        "level": 2,
+        "text": "Specialised software.\nIndependent solutions."
+      },
+      {
+        "level": 3,
+        "text": "Metricz"
+      },
+      {
+        "level": 3,
+        "text": "Inspectz"
+      },
+      {
+        "level": 3,
+        "text": "Requestz"
+      },
+      {
+        "level": 3,
+        "text": "Timesheetz"
+      },
+      {
+        "level": 3,
+        "text": "Logz"
+      },
+      {
+        "level": 2,
+        "text": "Let's simplify\nthe way you work."
+      }
+    ],
+    "canonical": "https://valeron.com.au",
+    "robots": null,
+    "schema": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Valeron Pty Ltd",
+        "url": "https://valeron.com.au",
+        "logo": "https://valeron.com.au/brand/valeron-logo.png",
+        "description": "An Australian operational software company building software for complex operational environments.",
+        "areaServed": "AU"
+      }
+    ],
+    "images": [
+      {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": "1122",
+        "height": "1402",
+        "source": "https://valeron.com.au/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75",
+        "loaded": true
+      },
+      {
+        "alt": "A Shunter workforce request with availability, qualifications and assignment readiness in one view",
+        "width": "1440",
+        "height": "900",
+        "source": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75",
+        "loaded": true
+      },
+      {
+        "alt": "Dion Georgel, Founder of Valeron",
+        "width": "1254",
+        "height": "1254",
+        "source": "",
+        "loaded": false
+      }
+    ],
+    "links": [
+      "/",
+      "/shunter",
+      "/metricz",
+      "/solutions",
+      "/industries",
+      "/about",
+      "/book-demo",
+      "/solutions/digital-prestart-fleet-management",
+      "/solutions/mining-shutdown-management",
+      "/solutions/mining-workforce-management",
+      "/solutions/contractor-mobilisation",
+      "/solutions/mining-timesheet-labour-capture",
+      "/solutions/tool-equipment-tracking",
+      "/custom-solutions",
+      "/contact",
+      "mailto:solutions@valeron.com.au"
+    ]
+  },
+  "schemaLogoStatus": 200,
+  "uniqueExistingTitlesAndDescriptions": true,
+  "httpExternalLinks": [],
+  "assertionsPassed": true
+}

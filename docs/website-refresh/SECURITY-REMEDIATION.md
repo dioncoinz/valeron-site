@@ -1,5 +1,11 @@
 # VAL-WEB-001 security remediation
 
+**15 December 2026 revalidation:** VAL-WEB-002 production 3b423733e5931e36c57c394eec0ef249dab750ad / dpl_6ososaKa9STVa4N2CecgY5ALEPq4 retains both critical remediations. Fresh audit: 0 critical / 10 high / 7 moderate; full advisory objects and dependency usage unchanged from the review below. No unacceptable scoped production risk identified. Residual findings remain open. [Current audit](val-web-002/release-evidence/security-audit.json), [release](val-web-002/PRODUCTION-RELEASE.md).
+
+## VAL-WEB-001 remediation and residual risk review
+
+Earlier status statements below are retained for audit history and superseded by the current release record above.
+
 14 December 2026. **Deployed and verified in production** at commit cec51d9a2a37f734c20624b65d87dbc7648492a9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi. Both critical package findings remain resolved. Final audit: [release evidence](release-evidence/security-audit.json); 0 critical, 10 high, 7 moderate. Build/lint/types, 24 tests, protected preview and production regression checks passed. See [release acceptance](PRODUCTION-RELEASE.md).
 
 The targeted update removes both critical package findings. [Before](implementation-evidence/security-before.json): 24 affected packages (2 critical, 14 high, 7 moderate, 1 low). [After](implementation-evidence/security-after.json): 17 (0 critical, 10 high, 7 moderate). Counts are affected packages, not distinct CVEs. No forced audit fix was used.

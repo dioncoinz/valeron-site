@@ -1,5 +1,11 @@
 # Before-and-after homepage screenshots
 
+**Production verification, 15 December 2026:** [desktop hero](release-evidence/verified-hero-1440.png), [tablet hero](release-evidence/verified-hero-768.png), [mobile hero](release-evidence/verified-hero-390.png), [narrow mobile](release-evidence/verified-hero-320.png), [desktop full page](release-evidence/production-full-1440.png), [mobile full page](release-evidence/production-full-390.png). Approved imagery retained; caption absent, no overflow/CLS. [Release record](PRODUCTION-RELEASE.md).
+
+## Historical implementation record
+
+Earlier status statements below are retained for audit history and superseded by the current release record above.
+
 Latest caption-only refinement, candidate 299090c: [desktop hero](evidence/caption-refinement/hero-1440.png), [mobile hero](evidence/caption-refinement/hero-390.png), [320px](evidence/caption-refinement/hero-320.png), [tablet](evidence/caption-refinement/hero-768.png). The earlier full-page comparisons below retain the former caption as historical evidence; no other content or styling changed.
 
 Before: live production at cec51d9a2a37f734c20624b65d87dbc7648492a9.

@@ -1,0 +1,398 @@
+{
+  "mode": "production",
+  "origin": "https://valeron.com.au",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/shunter",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/metricz",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/industries",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/custom-solutions",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/book-demo",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions/contractor-mobilisation",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions/mining-timesheet-labour-capture",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions/tool-equipment-tracking",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "status": 200,
+      "differences": [],
+      "googleScripts": 1,
+      "ready": true
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/shunter",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/shunter",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/metricz",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/metricz",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/about",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/about",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/book-demo",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/book-demo",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/contact",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/contact",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "width": 1440,
+      "differingPixelPercent": 0.0015972222222222223,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "width": 1440,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "width": 390,
+      "differingPixelPercent": 0,
+      "outsideImagePixels": 0,
+      "overflow": false
+    }
+  ],
+  "forms": [
+    {
+      "width": 1440,
+      "navigation": "metricz-pass"
+    },
+    {
+      "width": 1440,
+      "flow": "success",
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 1440,
+      "flow": "failure",
+      "feedback": "Isolated delivery failure"
+    },
+    {
+      "width": 1440,
+      "flow": "network",
+      "feedback": "Network error. Please try again."
+    },
+    {
+      "width": 1440,
+      "flow": "honeypot",
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 390,
+      "navigation": "metricz-pass"
+    },
+    {
+      "width": 390,
+      "flow": "success",
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 390,
+      "flow": "failure",
+      "feedback": "Isolated delivery failure"
+    },
+    {
+      "width": 390,
+      "flow": "network",
+      "feedback": "Network error. Please try again."
+    },
+    {
+      "width": 390,
+      "flow": "honeypot",
+      "feedback": "Thanks—we’ve received your enquiry."
+    }
+  ],
+  "analyticsRequests": [
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315779429&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1440x1000&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~124706729~124706737~124843772~124896445&dr=&sid=1797315780&sct=1&seg=0&dl=https%3A%2F%2Fvaleron.com.au%2F&dt=Operational%20Software%20Built%20Around%20Real%20Work&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2811",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315839205&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119404696~120213116~120385423~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=2479",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za200zd9263273306xf1&_p=1797315839205&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEEAAAQ&ae=a&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616986~115938465~115938469~119404696~120213116~120385423~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=form_start&ep.form_id=demo_request&ep.form_name=demo_request&ep.form_destination=https%3A%2F%2Fvaleron.com.au%2Fapi%2Fcontact&epn.form_length=7&ep.first_field_id=name&ep.first_field_name=name&epn.first_field_position=2&_et=954&tfd=2597",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1h1v9263273306za208zd9263273306xf1&_p=1797315841597&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x1000&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~124411062~124706729~124706737~124843770&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=1824",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315844015&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~124411063~124706729~124706737~124843772~124896445&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=2024",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315846548&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~124706729~124706737~124843770&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=1961",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315851963&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=390x844&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~124411064~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=2179",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315855066&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=390x844&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~119863601~120213116~120385423~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=2229",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315858183&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=390x844&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119404697~120213116~120385423~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=1885",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za208zd9263273306xf1&_p=1797315860923&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=390x844&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=page_view&_ee=1&tfd=1742",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za200zd9263273306xf1&_p=1797315860923&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEEAAAQ&ae=a&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=390x844&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=form_start&ep.form_id=demo_request&ep.form_name=demo_request&ep.form_destination=https%3A%2F%2Fvaleron.com.au%2Fapi%2Fcontact&epn.form_length=7&ep.first_field_id=name&ep.first_field_name=name&epn.first_field_position=2&_et=691&tfd=2906",
+      "body": null
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-SW6LXY29P7&gtm=45je6cb1v9263273306za200zd9263273306xf1&_p=1797315860923&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=1892109321.1797315781&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=390x844&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.109%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.109&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=3&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~124706729~124706737&dr=&sid=1797315780&sct=1&seg=1&dl=https%3A%2F%2Fvaleron.com.au%2Fbook-demo%3Finterest%3Dmining-workforce-management&dt=Book%20a%20Demo%20%7C%20Valeron&en=scroll&epn.percent_scrolled=90&_et=1157&tfd=7914",
+      "body": null
+    }
+  ],
+  "pageErrors": [],
+  "apiChecks": [
+    {
+      "name": "invalid",
+      "status": 400,
+      "response": {
+        "ok": false,
+        "error": "Missing required fields."
+      }
+    },
+    {
+      "name": "honeypot",
+      "status": 200,
+      "response": {
+        "ok": true,
+        "accepted": false
+      }
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/examples?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=assets_overview_v1",
+      "status": 307,
+      "location": "/solutions?utm_source=linkedin&utm_medium=dm&utm_campaign=shunter_assets&utm_content=assets_overview_v1"
+    },
+    {
+      "path": "/shutdown-suite?utm_source=linkedin&utm_medium=profile&utm_campaign=shunter_platform&utm_content=platform_overview_v1",
+      "status": 308,
+      "location": "/solutions/mining-shutdown-management?utm_source=linkedin&utm_medium=profile&utm_campaign=shunter_platform&utm_content=platform_overview_v1"
+    }
+  ],
+  "og": {
+    "status": 200,
+    "width": 1200,
+    "height": 630
+  },
+  "homeLinksChecked": [
+    "/shunter",
+    "/book-demo",
+    "/solutions/digital-prestart-fleet-management",
+    "/solutions/mining-shutdown-management",
+    "/solutions/mining-workforce-management",
+    "/industries",
+    "/about",
+    "/metricz",
+    "/solutions/contractor-mobilisation",
+    "/solutions/mining-timesheet-labour-capture",
+    "/solutions/tool-equipment-tracking",
+    "/custom-solutions"
+  ],
+  "homeStyleCleared": true,
+  "assertionsPassed": true
+}

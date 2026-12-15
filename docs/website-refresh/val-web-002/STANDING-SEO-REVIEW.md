@@ -43,3 +43,8 @@ Keyword demand/competition validation, organic impressions/clicks/CTR/positions 
 ## Other release conditions
 
 Fresh production-mode build, full lint and typecheck pass; all 26 applicable tests pass without skips. Audit: zero critical, 10 high and 7 moderate; advisory objects unchanged from the reviewed VAL-WEB-001 backlog, dependency manifests and usage unchanged. No unacceptable scoped production risk identified. Exact preview is READY; caption removal and provenance verified. Application files are identical to accepted 299090c and approved 3b42373. Immediately before release, master and current production remain cec51d9a2a37f734c20624b65d87dbc7648492a9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi, with READY retained rollback deployment. Production verification and closure remain required. VAL-WEB-003 has not commenced.
+
+
+## Production completion
+
+Exact candidate released and package closed at 15 December 2026 at 2:31:17 pm AWST. Production domain/SEO, all 16 routes, canonicals/discovery, OG, navigation, analytics/privacy and isolated enquiry checks passed. Production lab medians: desktop 0.784s, throttled mobile 2.828s, CLS 0. No material regression or SEO deficiency identified. [Authoritative closure](PRODUCTION-RELEASE.md).

@@ -16,3 +16,8 @@ Initial diagnostics found repeatable desktop CLS 0.158 caused by the hero figure
 The remaining loading-time difference is an explicit imagery tradeoff for owner review. There is no claim of a mobile speed improvement. The commercial text and CTAs precede the image on mobile and remain immediately visible. Field LCP/INP monitoring remains in VAL-016; no broader performance or dependency project was started.
 
 Evidence: [paired samples](evidence/performance-paired.json), [initial diagnosis](evidence/performance-before-sizing-fix.json), [baseline capture](evidence/before-capture.json), [candidate capture](evidence/after-capture.json).
+
+
+## Production verification — 15 December 2026
+
+Exact released 3b42373, https://valeron.com.au. Three fresh contexts at each size, same Chrome/viewport/DPR and mobile 4× CPU/100ms/1.6Mbps method as above, browser cache disabled and third parties blocked. Other browser suites completed before this sampling. Desktop LCP samples: 0.988, 0.784, 0.648s (median **0.784s**). Mobile: 2.860, 2.600, 2.828s (median **2.828s**). CLS **0** throughout; no errors or overflow. Results are consistent with the accepted candidate and reveal no material performance regression. The accepted imagery tradeoff remains; these are not field CWV or INP measurements. [Raw capture](release-evidence/production-capture.json), [eight hero samples across four sizes](release-evidence/production-hero/results.json).

@@ -1,5 +1,11 @@
 # Homepage SEO review
 
+**Standing standard and release review completed:** see [SEO-STANDARD.md](../SEO-STANDARD.md), [candidate/production assessment](STANDING-SEO-REVIEW.md) and [closed release](PRODUCTION-RELEASE.md). Current metadata remains approved and unchanged; no material SEO deficiency identified.
+
+## Original optional metadata proposal
+
+Earlier status statements below are retained for audit history and superseded by the current release record above.
+
 The candidate deliberately retains the production homepage title and description. The proposed optional values below are for owner review before any production metadata change.
 
 | Field | Current production and candidate | Optional proposed value |

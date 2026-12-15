@@ -1,5 +1,11 @@
 # VAL-WEB-001 production release and closure
 
+**Current website production is now VAL-WEB-002:** 3b423733e5931e36c57c394eec0ef249dab750ad / dpl_6ososaKa9STVa4N2CecgY5ALEPq4, released 15 December 2026, 14:22:33.130 AWST (06:22:33.130 UTC). [Current handover and rollback reference](val-web-002/PRODUCTION-RELEASE.md). The VAL-WEB-001 closure below remains historical and valid for its own package.
+
+## VAL-WEB-001 closure record
+
+Earlier status statements below are retained for audit history and superseded by the current release record above.
+
 **CLOSED — 14 December 2026, 14:02 AWST (06:02 UTC).** Mandatory release and post-production checks passed under the owner's conditional Production Release and Package Closure approval. VAL-WEB-002 and commercial homepage changes have not commenced.
 
 ## Release identity

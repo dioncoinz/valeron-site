@@ -1,15 +1,36 @@
-# Website and environment baseline
+# Production website and environment baseline
 
-15 December 2026: production reconfirmed unchanged at **cec51d9a2a37f734c20624b65d87dbc7648492a9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi**. Candidate 3b42373 now has explicit deployment approval and passes refreshed checks. The newly requested standing SEO review awaits the requirements' source text/path/link. [Current review](val-web-002/STANDING-SEO-REVIEW.md). No production release or closure has occurred.
+## Current verified baseline — 15 December 2026
 
-14 December 2026 VAL-WEB-002 release attempt: production baseline reconfirmed unchanged at **cec51d9a2a37f734c20624b65d87dbc7648492a9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi**. Deployment stopped before master push because exact candidate 299090c failed archived-script lint. Corrected documentation-only candidate 3b42373 awaits exact-SHA approval; see [gate record](val-web-002/RELEASE-GATE.md). No new production baseline or release time exists.
+| Field | Final record |
+|---|---|
+| Package | **VAL-WEB-002 CLOSED**; mandatory production acceptance passed |
+| Production URL | https://valeron.com.au |
+| Exact approved / deployed commit | 3b423733e5931e36c57c394eec0ef249dab750ad |
+| Deployment | dpl_6ososaKa9STVa4N2CecgY5ALEPq4, READY; production custom-domain alias independently verified |
+| Deployment URL | https://valeron-site-f8xdx1jmv-dions-projects-820a4cef.vercel.app |
+| Release time | 15 December 2026, 14:22:33.130 AWST (06:22:33.130 UTC) |
+| Closure verification time | 15 December 2026 at 2:31:17 pm AWST / 2026-12-15T06:31:17.146Z |
+| Previous production / rollback commit | cec51d9a2a37f734c20624b65d87dbc7648492a9 |
+| Previous deployment / rollback target | dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi; retained READY and rollback eligible |
+| Rollback URL | https://valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app |
+| Approved protected preview | dpl_D5hi6dmrsrdyeXmS6Mnd8DFgRtTY, exact same SHA |
+| Release method | Normal fast-forward of master to exact approved SHA through existing Git/Vercel integration; production environment build |
+| Security | Fresh audit: 0 critical, 10 high, 7 moderate; critical remediation retained; residual scoped review unchanged |
+| Analytics | G-SW6LXY29P7 only; privacy and enquiry integrity preserved; no live account changes |
+| SEO | Standing standard reviewed before release; no material deficiency; existing URLs, metadata, canonicals and indexing preserved |
+| Next package | VAL-WEB-003 not commenced; commercial content and scope approval required |
 
-**Historical baseline retained.** VAL-WEB-001 is now closed and production verified at cec51d9a2a37f734c20624b65d87dbc7648492a9. See [final release record](PRODUCTION-RELEASE.md) for the new production identity, unchanged-content/SEO verification and accepted cosmetic generated OG exception. The baseline evidence below remains unchanged.
+Next.js 16.5.1, React/React DOM 19.2.3, Node 24, sharp 0.35.6, cross-spawn 7.1.2. Existing production environment and GA4 G-SW6LXY29P7 retained. Vercel project prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ / team_7hT5ujcaNeaF9sdcjQj2IqXb; deployment protection remains all_except_custom_domains. The current application source includes the accepted homepage and caption removal; closure/SEO documentation is separately versioned.
 
-Frozen pre-implementation baseline. Current candidate changes and comparison exceptions are recorded in [IMPLEMENTATION-REPORT.md](IMPLEMENTATION-REPORT.md); this baseline is retained for audit history.
-Recorded 14 December 2026, Australia/Perth. Evidence is a point-in-time observation, not continuing monitoring.
+[Full verification and limitations](val-web-002/PRODUCTION-RELEASE.md), [standing SEO requirements](SEO-STANDARD.md), [rollback evidence](val-web-002/release-evidence/production-and-rollback.json). Baseline evidence is a point-in-time observation, not ongoing monitoring.
+
+## Historical frozen pre-implementation baseline
+
+The following October-source/14 December audit record is retained unchanged for comparison; it is not the current deployment, dependency set or rollback target.
 
 ## Repository and architecture
+
 
 | Item | Verified baseline |
 |---|---|

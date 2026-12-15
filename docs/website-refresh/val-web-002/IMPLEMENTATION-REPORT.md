@@ -1,5 +1,11 @@
 # VAL-WEB-002 implementation review
 
+**Current status: VAL-WEB-002 CLOSED**, released exact 3b423733e5931e36c57c394eec0ef249dab750ad / dpl_6ososaKa9STVa4N2CecgY5ALEPq4 at 15 December 2026, 14:22:33.130 AWST (06:22:33.130 UTC). All mandatory production checks passed; application unchanged from accepted candidate. Standing SEO gate resolved without a material deficiency. [Authoritative handover](PRODUCTION-RELEASE.md).
+
+## Historical implementation record
+
+Earlier status statements below are retained for audit history and superseded by the current release record above.
+
 15 December current status: **3b42373 is approved**, superseding the previous exact-SHA blocker. Fresh build/lint/typecheck, all 26 tests, zero-critical audit and protected preview checks pass. Application, commercial copy and visuals remain unchanged. Deployment awaits the source text/path/link for the newly required standing SEO review; see [current review](STANDING-SEO-REVIEW.md). No further commit approval is required, and production remains unchanged.
 
 Latest release status: **not deployed**. Exact approved 299090c fails lint on archived evidence scripts added after earlier validation. Documentation-only replacement **3b42373** fixes this with identical application files; it requires replacement-SHA approval. [Release gate and current evidence](RELEASE-GATE.md) supersede earlier final-lint/readiness claims for 299090c. Production remains unchanged; package open.

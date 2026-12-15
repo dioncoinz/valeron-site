@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-15T06:30:59.863Z",
+  "deployments": {
+    "pagination": {
+      "count": 2,
+      "next": 1797227750331,
+      "prev": 1797315739113
+    },
+    "deployments": [
+      {
+        "id": "dpl_6ososaKa9STVa4N2CecgY5ALEPq4",
+        "name": "valeron-site",
+        "url": "valeron-site-f8xdx1jmv-dions-projects-820a4cef.vercel.app",
+        "created": 1797315739113,
+        "state": "READY",
+        "target": "production",
+        "meta": {
+          "githubCommitRef": "master",
+          "githubCommitSha": "3b423733e5931e36c57c394eec0ef249dab750ad",
+          "githubCommitMessage": "Keep archived validation scripts as documentation outside application lint",
+          "githubRepo": "valeron-site",
+          "githubOrg": "dioncoinz"
+        },
+        "inspectorUrl": "https://vercel.com/dions-projects-820a4cef/valeron-site/6ososaKa9STVa4N2CecgY5ALEPq4",
+        "isRollbackCandidate": true
+      },
+      {
+        "id": "dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+        "name": "valeron-site",
+        "url": "valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app",
+        "created": 1797227750331,
+        "state": "READY",
+        "target": "production",
+        "meta": {
+          "githubCommitRef": "master",
+          "githubCommitSha": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+          "githubCommitMessage": "Fix analytics privacy and enquiry integrity; patch critical dependencies",
+          "githubRepo": "valeron-site",
+          "githubOrg": "dioncoinz"
+        },
+        "inspectorUrl": "https://vercel.com/dions-projects-820a4cef/valeron-site/5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+        "isRollbackCandidate": true
+      }
+    ]
+  }
+}

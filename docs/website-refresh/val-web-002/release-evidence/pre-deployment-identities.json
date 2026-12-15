@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-15T06:22:07.336Z",
+  "project": {
+    "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+    "name": "valeron-site",
+    "framework": "nextjs",
+    "createdAt": 1770708979679,
+    "updatedAt": 1797227776392,
+    "nodeVersion": "24.x",
+    "live": false,
+    "latestDeployment": {
+      "id": "dpl_BJpegGvZzYzaH9eppDCtxQcuPhjt",
+      "url": "valeron-site-e8sdwyebe-dions-projects-820a4cef.vercel.app",
+      "createdAt": 1797315191385,
+      "readyState": "READY",
+      "target": null
+    },
+    "domains": [
+      "valeron.com.au",
+      "valeron-site-xi.vercel.app",
+      "www.valeron.com.au",
+      "valeron-site-dions-projects-820a4cef.vercel.app",
+      "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+    ],
+    "passwordProtection": {
+      "enabled": false,
+      "deploymentType": null
+    },
+    "ssoProtection": {
+      "enabled": true,
+      "deploymentType": "all_except_custom_domains"
+    },
+    "trustedIps": {
+      "enabled": false,
+      "deploymentType": null,
+      "addresses": [],
+      "protectionMode": null
+    }
+  },
+  "preview": {
+    "deployment": {
+      "id": "dpl_D5hi6dmrsrdyeXmS6Mnd8DFgRtTY",
+      "name": "valeron-site",
+      "url": "valeron-site-7sqygou1o-dions-projects-820a4cef.vercel.app",
+      "type": "LAMBDAS",
+      "state": "READY",
+      "createdAt": 1797233563520,
+      "project": {
+        "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+        "name": "valeron-site",
+        "framework": "nextjs"
+      },
+      "meta": {
+        "githubCommitRef": "work/val-web-002-homepage",
+        "githubCommitSha": "3b423733e5931e36c57c394eec0ef249dab750ad",
+        "githubCommitMessage": "Keep archived validation scripts as documentation outside application lint",
+        "githubRepo": "valeron-site",
+        "githubOrg": "dioncoinz"
+      },
+      "alias": [
+        "valeron-site-git-work-val-web-00-44984c-dions-projects-820a4cef.vercel.app"
+      ],
+      "target": null,
+      "regions": [
+        "iad1"
+      ],
+      "buildingAt": 1797233564634,
+      "ready": 1797233573493,
+      "readyState": "READY",
+      "source": "git",
+      "aliasError": null
+    }
+  },
+  "productionList": {
+    "deployments": {
+      "pagination": {
+        "count": 1,
+        "next": 1797227750331,
+        "prev": 1797227750331
+      },
+      "deployments": [
+        {
+          "id": "dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+          "name": "valeron-site",
+          "url": "valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app",
+          "created": 1797227750331,
+          "state": "READY",
+          "target": "production",
+          "meta": {
+            "githubCommitRef": "master",
+            "githubCommitSha": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+            "githubCommitMessage": "Fix analytics privacy and enquiry integrity; patch critical dependencies",
+            "githubRepo": "valeron-site",
+            "githubOrg": "dioncoinz"
+          },
+          "inspectorUrl": "https://vercel.com/dions-projects-820a4cef/valeron-site/5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+          "isRollbackCandidate": true
+        }
+      ]
+    }
+  },
+  "rollback": {
+    "deployment": {
+      "id": "dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi",
+      "name": "valeron-site",
+      "url": "valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app",
+      "type": "LAMBDAS",
+      "state": "READY",
+      "createdAt": 1797227750331,
+      "project": {
+        "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+        "name": "valeron-site",
+        "framework": "nextjs"
+      },
+      "meta": {
+        "githubCommitRef": "master",
+        "githubCommitSha": "cec51d9a2a37f734c20624b65d87dbc7648492a9",
+        "githubCommitMessage": "Fix analytics privacy and enquiry integrity; patch critical dependencies",
+        "githubRepo": "valeron-site",
+        "githubOrg": "dioncoinz"
+      },
+      "alias": [
+        "valeron.com.au",
+        "valeron-site-xi.vercel.app",
+        "www.valeron.com.au",
+        "valeron-site-dions-projects-820a4cef.vercel.app",
+        "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+      ],
+      "target": "production",
+      "regions": [
+        "iad1"
+      ],
+      "buildingAt": 1797227751192,
+      "ready": 1797227773956,
+      "readyState": "READY",
+      "source": "git",
+      "aliasError": null
+    }
+  }
+}

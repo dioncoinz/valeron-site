@@ -1,31 +1,28 @@
 # Website improvement register
 
-**15 December current disposition:** the documentation packaging fix and exact replacement SHA **3b42373** are approved; the prior lint/approval blocker is resolved. The outstanding pre-release item is review of the newly referenced standing SEO requirements, whose source has been requested. Known SEO preservation checks reveal no material deficiency; new-policy compliance remains unverified until its text is available. [Review](val-web-002/STANDING-SEO-REVIEW.md). Production remains unchanged; VAL-WEB-003 not commenced.
+**15 December 2026: VAL-WEB-002 CLOSED and production verified.** Exact commit 3b423733e5931e36c57c394eec0ef249dab750ad, deployment dpl_6ososaKa9STVa4N2CecgY5ALEPq4. [Production handover](val-web-002/PRODUCTION-RELEASE.md). VAL-WEB-001 remains closed; VAL-WEB-003 has not commenced.
 
-**Current release blocker:** exact candidate 299090c fails lint on archived evidence scripts. Documentation-only correction 3b42373 preserves the approved application and restores lint without weakening rules. [Release gate](val-web-002/RELEASE-GATE.md). Owner approval of the replacement commit is pending; production unchanged, package open. Fresh audit remains 0 critical / 10 high / 7 moderate; residual maintenance and GA owner actions remain outstanding.
-
-14 December 2026. **VAL-WEB-001 CLOSED. VAL-WEB-002 implemented, at production approval gate.** Production dispositions below supersede the historical proposals. P1 essential; P2 valuable; P3 future. Business owner retains account/privacy decisions. See [VAL-WEB-001 release record](PRODUCTION-RELEASE.md), [owner handover](GA4-OWNER-HANDOVER.md) and [VAL-WEB-002 report](val-web-002/IMPLEMENTATION-REPORT.md).
-
-## VAL-WEB-002 current dispositions
-
-Caption refinement: the owner explicitly requested removal of the public generated-image caption. Candidate 299090c retains the same image and internal provenance without replacement public text; this supersedes the initial labelled-image disposition below. No other content/design change. See [refinement verification](val-web-002/CAPTION-REFINEMENT.md).
+## Current dispositions
 
 | Item | State / evidence | Next action |
 |---|---|---|
-| Approved commercial homepage | Eight sections implemented on protected preview; Shunter flagship, independent Metricz/products, founder and industry discovery preserved | Owner review and production approval; package stays open |
-| CTA section measurement | Existing events gain five fixed homepage placement values; duplicate/privacy regressions pass | Preserve GA owner actions; no live reporting claim |
-| Industrial imagery | Owner-requested generated scene, labelled illustrative; genuine product screenshot/founder retained | No blocking asset requirement; genuine commissioned photography optional later |
-| Hero loading shift | Observed during validation; image container given explicit width | Final controlled performance comparison in package evidence |
-| VAL-016 performance/accessibility | Four viewport accessibility checks and controlled before/after timings added | Field CWV/INP and broader assistive-technology checks remain future work |
-| Homepage metadata | Existing values retained; optional title/description proposal documented | Owner may retain reviewed candidate or request reverified metadata change |
-| Security maintenance | Dependencies unchanged; VAL-WEB-001 review remains 0 critical / 10 high / 7 moderate | Retain scoped maintenance backlog; re-audit before production if stale |
-| GA account/privacy follow-up | Stream/reporting, key event, attribution, GSC and historical privacy checks remain outstanding | Business owner actions in GA4-OWNER-HANDOVER.md |
-| VAL-WEB-003 | Not commenced | Separate approval required |
-| VAL-WEB-004 commercial resources | Existing demo CTA used; no unavailable resources advertised | Define pack/calculator and event contract when separately authorised |
+| Commercial homepage and caption refinement | Approved content, generated hero, founder and product positioning deployed; caption absent, image/provenance retained | Closed |
+| Documentation packaging / exact candidate approval | Archived harnesses use .cjs.txt; revised exact 3b42373 approved and released; all 26 tests/build/lint/types pass | Closed |
+| Standing SEO | Permanent standard recorded and referenced; candidate and production reviewed, no material deficiency | Apply to every package/page; validate preliminary keyword demand/competition |
+| Homepage metadata / VAL-014 | Existing accurate unique metadata, canonicals and social behaviour preserved; OG unchanged | Optional wording refinement requires a future reviewed candidate; broader social metadata backlog remains |
+| CTA section measurement | Five fixed placements deployed; seven CTA cases emit once, unsafe values rejected | No new stream/GTM; retain G-SW6LXY29P7 |
+| Enquiry / analytics integrity | Production isolated matrices and real no-delivery API checks pass; test collection intercepted | Live GA reports and fresh provider/inbox delivery not claimed |
+| Hero loading shift / VAL-016 | CLS 0 at all tested sizes; production median desktop LCP 0.784s / throttled mobile 2.828s | Accepted imagery tradeoff; field CWV/INP monitoring and broader accessibility work remain |
+| Security / VAL-010 | Fresh audit 0 critical, 10 high, 7 moderate; both prior critical findings remain remediated; scoped residual review unchanged | Separately scope the 17 noncritical package findings; reassess if usage changes |
+| GA account / privacy / VAL-006 / VAL-009 | Website transmission controls verified; account, processed reporting and historic privacy review open | Owner: stream, Realtime, generate_lead, attribution, GSC and bounded privacy review |
+| Organic measurement | Standing SEO standard requires impressions, clicks, CTR, positions and organic landing-page traffic | Owner/account access and ongoing measurement; no fabricated account evidence |
+| VAL-WEB-003 | Not commenced | Approve commercial content and scope first |
+| VAL-WEB-004 resources | Existing demo CTA retained; no unavailable tools or packs advertised | Separately authorise resource/ROI scope and event contract |
 
-No application, dedicated product page, infrastructure, dependency or live GA configuration changes were introduced in VAL-WEB-002. Historical proposals below retain their audit context.
+No product application, dedicated product page, infrastructure, dependency or live GA configuration change was introduced by VAL-WEB-002. Historical audit proposals below are retained; the current dispositions above supersede their pending states.
 
-## Original audit summary (historical; current disposition follows)
+## Original audit summary (historical; current disposition above)
+
 
 | ID | Category | Priority | Assigned package | Finding state | Implementation status |
 |---|---|---|---|---|---|

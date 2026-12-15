@@ -1,0 +1,158 @@
+{
+  "origin": "https://valeron.com.au",
+  "samples": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "run": 0,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 500,
+        "height": 625,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        686.40625,
+        686.40625
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "run": 1,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 500,
+        "height": 625,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        686.40625,
+        686.40625
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "run": 2,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 500,
+        "height": 625,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        686.40625,
+        686.40625
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "run": 0,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 350,
+        "height": 437.5,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        489.421875,
+        489.421875
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "run": 1,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 350,
+        "height": 437.5,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        489.421875,
+        489.421875
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "run": 2,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 350,
+        "height": 437.5,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        489.421875,
+        489.421875
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "run": 0,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 280,
+        "height": 350,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        619.578125,
+        678.578125
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "run": 0,
+      "cls": 0,
+      "overflow": false,
+      "imageLoaded": true,
+      "image": {
+        "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+        "width": 560,
+        "height": 700,
+        "src": "/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=3840&q=75"
+      },
+      "ctaBottoms": [
+        506.171875,
+        506.171875
+      ]
+    }
+  ],
+  "errors": [],
+  "checks": {
+    "onlyCaptionTextRemoved": true,
+    "metadataLinksSchemaUnchanged": true,
+    "noReplacementCaption": true,
+    "imageRetained": true,
+    "previewAnalyticsDisabled": false
+  },
+  "assertionsPassed": true
+}

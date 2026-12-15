@@ -1,5 +1,32 @@
 # Release register
 
+## Current production — VAL-WEB-002 closed
+
+| Field | Final record |
+|---|---|
+| Package | **VAL-WEB-002 CLOSED**; mandatory production acceptance passed |
+| Production URL | https://valeron.com.au |
+| Exact approved / deployed commit | 3b423733e5931e36c57c394eec0ef249dab750ad |
+| Deployment | dpl_6ososaKa9STVa4N2CecgY5ALEPq4, READY; production custom-domain alias independently verified |
+| Deployment URL | https://valeron-site-f8xdx1jmv-dions-projects-820a4cef.vercel.app |
+| Release time | 15 December 2026, 14:22:33.130 AWST (06:22:33.130 UTC) |
+| Closure verification time | 15 December 2026 at 2:31:17 pm AWST / 2026-12-15T06:31:17.146Z |
+| Previous production / rollback commit | cec51d9a2a37f734c20624b65d87dbc7648492a9 |
+| Previous deployment / rollback target | dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi; retained READY and rollback eligible |
+| Rollback URL | https://valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app |
+| Approved protected preview | dpl_D5hi6dmrsrdyeXmS6Mnd8DFgRtTY, exact same SHA |
+| Release method | Normal fast-forward of master to exact approved SHA through existing Git/Vercel integration; production environment build |
+| Security | Fresh audit: 0 critical, 10 high, 7 moderate; critical remediation retained; residual scoped review unchanged |
+| Analytics | G-SW6LXY29P7 only; privacy and enquiry integrity preserved; no live account changes |
+| SEO | Standing standard reviewed before release; no material deficiency; existing URLs, metadata, canonicals and indexing preserved |
+| Next package | VAL-WEB-003 not commenced; commercial content and scope approval required |
+
+[Authoritative production verification and handover](val-web-002/PRODUCTION-RELEASE.md). [Standing SEO acceptance](SEO-STANDARD.md), [candidate assessment](val-web-002/STANDING-SEO-REVIEW.md), [owner account actions](GA4-OWNER-HANDOVER.md). Current rollback target is **dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi / cec51d9**, not the older target in the historical VAL-WEB-001 record below.
+
+## Historical release and candidate records
+
+The following entries record earlier states and approvals. Their pending/blocker statements and older rollback references are superseded by the current record above.
+
 **15 December 2026:** replacement **3b423733e5931e36c57c394eec0ef249dab750ad** is now explicitly approved. Documentation lint correction accepted; refreshed build/lint/typecheck and 26 tests pass, zero critical dependency findings, responsive preview checks pass. Awaiting source text/path/link for the newly referenced standing SEO requirements before the required review can be completed. [Current gate](val-web-002/STANDING-SEO-REVIEW.md). Production remains **cec51d9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi**; no release time or closure claimed.
 
 **Latest release gate, 14 December 2026:** production release of approved **299090c** is stopped because archived verification scripts fail repository-wide lint. Documentation-only replacement **3b42373** is prepared; its application is identical and corrected build/lint/typecheck pass. Protected preview **dpl_D5hi6dmrsrdyeXmS6Mnd8DFgRtTY**. [Gate record and evidence](val-web-002/RELEASE-GATE.md). Approval of this replacement exact SHA is required before deployment. Production remains **cec51d9 / dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi**; VAL-WEB-002 is not closed.
