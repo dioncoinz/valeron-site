@@ -1,0 +1,2430 @@
+{
+  "origin": "https://valeron.com.au",
+  "at": "2026-12-15T09:46:19.341Z",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "metadata": {
+        "title": "Operational Software Built Around Real Work",
+        "description": "Valeron builds operational software connecting assets, people and work across mining, maintenance and complex industrial environments in Australia.",
+        "canonical": [
+          "https://valeron.com.au"
+        ],
+        "h1": [
+          "Enterprise capability.\nWithout enterprise complexity."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Valeron | Operational Software Australia"
+          },
+          {
+            "property": "og:description",
+            "content": "Modern operational software connecting assets, people and work."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image?8d3d652d171bfd47"
+          },
+          {
+            "property": "og:image:type",
+            "content": "image/png"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "AUSTRALIAN INDUSTRIAL SOFTWARE\n\nEnterprise capability.\nWithout enterprise complexity.\n\nBuilt by industry. Designed for industry.\n\nPractical software that helps industrial businesses manage their assets, people and work — with less administration and greater control.\n\nExplore Shunter\nBook a demo\n\nFor contractors, mining services, labour hire and fleet operators.\nStart small. Grow with your business.\n\nMORE CONTROL. LESS COMPLEXITY.\n\nLess administration. More time for the work that matters.\nSave time\n\nReduce manual administration and time spent maintaining spreadsheets, duplicating information and chasing updates.\n\nGain visibility\n\nUnderstand what is happening across your operations without manually consolidating information.\n\nSimplify work\n\nReplace disconnected processes with practical software designed around industrial workflows.\n\nScale confidently\n\nStart with what your business needs and expand as your requirements grow.\n\nSHUNTER / OUR FLAGSHIP PRODUCT\n\nYour assets.\nYour people.\nYour work.\n\nOne modular industrial work management platform, designed around the way your business operates.\n\nAssets\nMaintenance\nWorkforce\nOperations\nInventory\n\nStart with what you need.\nExpand when you're ready.\n\nExplore Shunter\nBook a demo\nWorkforce coordination in Shunter. Genuine product capture with synthetic demonstration records; people and figures shown are not customer results.\n\nMAKE THE BUSINESS CASE\n\nWhat is administration costing your business?\n\nDiscover how reducing manual processes could deliver measurable business value.\n\nStart with the work your team repeats: updating spreadsheets, chasing information and reconciling records. Talk through where simpler processes could make a difference in your business.\n\nDiscuss your business needs\n\nPRACTICAL SOFTWARE. REAL OPERATIONS.\n\nBuilt for businesses like yours.\n\nFrom small teams to larger operations, keep the work moving without adding unnecessary administration.\n\nCivil and equipment contractors\n\nKeep equipment, maintenance and field work in view as teams move between jobs.\n\nExplore equipment and fleet solutions\nMining and maintenance services\n\nBring people, readiness and work together across demanding maintenance and shutdown schedules.\n\nExplore mining shutdown management\nLabour hire businesses\n\nKeep workforce availability, qualifications and mobilisation information together.\n\nExplore mining workforce management\nFleet operators\n\nMake prestarts, defects and maintenance history easier to follow across your fleet.\n\nExplore digital prestarts and fleet management\nExplore all industries\nDion Georgel\nFounder, Valeron\n\nBUILT BY INDUSTRY\n\nIndustry experience. Not just software experience.\n\nValeron was founded on firsthand experience of the challenges faced by industrial businesses.\n\nAfter years working across mining, maintenance, shutdowns and industrial operations, I have seen how much valuable time is lost managing information rather than managing the work itself.\n\nI founded Valeron to change that.\n\nOur software is built around the realities of industrial businesses — practical, straightforward and designed to deliver real operational value without unnecessary complexity.\n\nAbout Valeron\n\nTHE VALERON PRODUCT FAMILY\n\nSpecialised software.\nIndependent solutions.\nMetricz\n\nTurn maintenance data into actionable insights.\n\nExplore maintenance data from Excel and CSV exports, investigate material movements and trace findings to source evidence.\n\nExplore Metricz\nInspectz\n\nDigital prestarts and fleet visibility\n\nExplore Inspectz\nRequestz\n\nWorkforce requests and mobilisation\n\nExplore Requestz\nTimesheetz\n\nStructured labour capture\n\nExplore Timesheetz\nLogz\n\nTools and equipment tracking\n\nExplore Logz\n\nIndependent products for specific operational needs. Explore custom solutions\n\nLET'S TALK ABOUT YOUR BUSINESS\n\nLet's simplify\nthe way you work.\n\nTalk directly with the people who build the software.\n\nBook a demo"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/shunter",
+      "status": 200,
+      "metadata": {
+        "title": "Industrial Work Management Software | Shunter | Valeron",
+        "description": "Explore Shunter, Valeron’s industrial work management platform. Start with an individual module or plan whole-business adoption across multiple modules.",
+        "canonical": [
+          "https://valeron.com.au/shunter"
+        ],
+        "h1": [
+          "Industrial work management.\nBuilt around your business."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "Shunter",
+            "url": "https://valeron.com.au/shunter",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Explore Shunter, Valeron’s industrial work management platform. Start with an individual module or plan whole-business adoption across multiple modules.",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Valeron Pty Ltd",
+              "url": "https://valeron.com.au"
+            }
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Industrial Work Management Software | Shunter | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Explore Shunter, Valeron’s industrial work management platform. Start with an individual module or plan whole-business adoption across multiple modules."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/shunter"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "SHUNTER / BY VALERON\n\nIndustrial work management.\nBuilt around your business.\n\nEnterprise capability. Without enterprise complexity.\n\nShunter is Valeron’s flagship industrial work management platform. Start with one module to tackle your most pressing operational need, or build a whole-business plan around the way your teams work.\n\nBook a Shunter demo\nExplore the six modules\n↓\n\nFor small and medium industrial businesses — and larger organisations ready to make everyday work easier to manage.\n\nSEE SHUNTER IN ACTION\n\nThe right people. A clearer plan.\n\nWho is suitable for the work ahead? This Workforce view brings the candidate and match information into focus — a practical starting point for a better resourcing decision.\n\nExplore the Workforce use case \nShunter Workforce candidate review. Synthetic demonstration data, October 2026.\nView the full request screenshot\n(opens in a new tab)\n \n\nTHE WORK COMES FIRST\n\nLess time piecing the picture together.\n\nEquipment records in one spreadsheet. People and availability in another. Instructions in email. When plans change, your team needs a clear place to start.\n\nClearer priorities\n\nStart with the decisions that slow your team down. Make the information needed for those decisions the focus of your first module.\n\nBetter coordination\n\nPlan around the handovers between people, equipment and work, so each team’s needs are part of the same operational picture.\n\nA manageable first step\n\nAddress an immediate need without taking on a whole-business change at once. Build the wider plan at a pace that suits your team.\n\nTWO WAYS TO ADOPT SHUNTER\n\nOne module. Or a whole-business plan.\n\nStart small. Think big. Scale when you're ready.\n\n01 / Individual module\n\nSolve the problem that matters now.\n\nChoose one module around a clear business need. Start with Assets & Maintenance, for example, when equipment information and maintenance priorities need attention.\n\nGive your team a focused first step, with room to add modules when the time is right.\n\nFind your starting module \n\n02 / Whole business\n\nConnect the bigger picture.\n\nPlan how multiple modules can support work across your business — from equipment and people to the information your teams depend on.\n\nSet the direction for the whole operation, then introduce modules in manageable stages around your priorities.\n\nPlan whole-business adoption \n\nBoth paths start with your business needs. Module availability and the right rollout sequence are agreed before you commit.\n\nTHE MODULAR PLATFORM\n\nSix modules. Built around your priorities.\n\nChoose the part of your business you want to improve, or combine modules in a wider plan. We'll confirm the available features and setup for your selected modules before you commit.\n\nProjects\n\nIn development\n\nClearer ownership. Better project visibility.\n\nFor project teams that need coordinated responsibilities, clearer priorities and a better view of progress.\n\nDiscuss Projects \nAssets & Maintenance\n\nAvailable for sale and demonstration\n\nPut equipment priorities in focus.\n\nMake asset information, maintenance needs and field checks the starting point for better equipment decisions.\n\nExplore Assets & Maintenance \nWorkforce\n\nDemo available · rollout by agreement\n\nMatch the people to the work.\n\nFocus on who you need, their readiness for the job and the assignments ahead — so resourcing decisions start with the right questions.\n\nExplore Workforce for mining \nInventory & Logistics\n\nAvailability by enquiry\n\nA clearer picture of what the job needs.\n\nPut parts, stock and logistics requirements in the context of the work, helping your team plan what needs to be where.\n\nExplore Inventory & Logistics \nDocuments\n\nAvailability by enquiry\n\nUseful information, closer to the work.\n\nGive operational documents a clear place in your business, with the people who need them and the responsibilities for maintaining them in focus.\n\nExplore Documents \nOperations\n\nDemo available · rollout by agreement\n\nKeep daily work moving.\n\nBring priorities, resource needs and changing work into one operational conversation, with clearer handovers between planners and supervisors.\n\nExplore Operations \nA shared foundation\n\nDashboard, Administration and Master Data support your chosen modules, with access suited to your team. They form part of the platform, rather than additional separately licensed modules.\n\nBUILT BY INDUSTRY. DESIGNED FOR INDUSTRY.\n\nStart with the way your team works.\n\nA useful system starts with a practical understanding of your operation. Work with Valeron to choose your starting point and agree the preparation, training and support your team needs.\n\nUnderstand the work\n\nShow us where information gets lost, decisions slow down or handovers become difficult.\n\nChoose your starting point\n\nReview the modules and features that fit your priorities, with a clear proposal for what is included.\n\nPlan a manageable rollout\n\nAgree the data, people, training and support arrangements so your team knows what happens next.\n\nMeet the industry experience behind Valeron \nKnow what you're committing to.\n\nYour access, data handling, hosting, backup and integration requirements belong in the buying decision. Agree the supported arrangements with Valeron as part of your proposal.\n\nINDUSTRIAL WORK IN PRACTICE\n\nStart with a familiar operational challenge.\nMining workforce coordination\n\nSee the people, readiness and assignment questions behind a well-prepared workforce.\n\nExplore mining workforce management \nMining shutdown coordination\n\nExplore the planning and preparation needed to bring people and work together for a shutdown.\n\nExplore mining shutdown management \n\nLooking for another solution? Explore Metricz and Valeron's other independent products. Explore Valeron solutions\n\nQuestions about adopting Shunter\nCan we start with one module?\nCan Shunter support a whole-business rollout?\nWhich modules can we adopt today?\nIs maintenance a separate module?\nCan Documents be adopted independently?\nHow much does Shunter cost?\nWill it work with our existing systems?\nWhat should we bring to a demonstration?\n\nYOUR NEXT STEP\n\nShow us the work you want to improve.\n\nStart with one problem worth solving, or bring your vision for the whole business. Let's find the right first step with Shunter.\n\nBook a Shunter demo\nTalk to Valeron"
+      },
+      "unchangedContent": false
+    },
+    {
+      "path": "/metricz",
+      "status": 200,
+      "metadata": {
+        "title": "SAP Maintenance Analytics | Metricz | Valeron",
+        "description": "Explore Metricz for maintenance data exported from SAP. Upload Excel/CSV files, investigate material returns and trace findings to source rows.",
+        "canonical": [
+          "https://valeron.com.au/metricz"
+        ],
+        "h1": [
+          "SAP maintenance analytics from Excel and CSV exports"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "WebPage",
+              "@id": "https://valeron.com.au/metricz#webpage",
+              "url": "https://valeron.com.au/metricz",
+              "name": "SAP Maintenance Analytics | Metricz | Valeron",
+              "description": "Explore Metricz for maintenance data exported from SAP. Upload Excel/CSV files, investigate material returns and trace findings to source rows.",
+              "mainEntity": {
+                "@id": "https://valeron.com.au/metricz#software"
+              }
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "SoftwareApplication",
+              "@id": "https://valeron.com.au/metricz#software",
+              "name": "Metricz",
+              "url": "https://valeron.com.au/metricz",
+              "applicationCategory": "BusinessApplication",
+              "description": "Upload-first maintenance material analysis with source-row evidence, local review actions and Excel reporting.",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Valeron Pty Ltd",
+                "url": "https://valeron.com.au"
+              }
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Metricz",
+                  "item": "https://valeron.com.au/metricz"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "SAP Maintenance Analytics | Metricz | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Explore Metricz for maintenance data exported from SAP. Upload Excel/CSV files, investigate material returns and trace findings to source rows."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/metricz"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nMetricz\n\nMETRICZ / BY VALERON\n\nSAP maintenance analytics from Excel and CSV exports\n\nInvestigate maintenance material issues, reversals and recurring return patterns. Metricz takes uploaded exports through validation and analysis to findings you can trace, review and report.\n\nStart with your exported data. The export structure, movement meanings and source coverage must be configured and validated for your dataset. Metricz’s current focus is material analysis and audit workflows.\n\nBook a Metricz walkthrough\nSee the analysis workflow\nMETRICZ\nA synthetic example processed through Metricz’s real file-upload workflow. All figures are illustrative; the imported-data banner indicates the workflow, not real customer data. Reversal value is not verified savings.\nView material analysis dashboard at full size\n(opens in a new tab)\n\nSTART WITH A MAINTENANCE QUESTION\n\nWhich material patterns deserve a closer look?\nRepeated reversals\n\nDoes the same material show high returns across several adequately sampled years?\n\nChanging usage\n\nAre issue and reversal quantities changing, or is one unusual period driving the result?\n\nEvidence to investigate\n\nWhich orders and movements explain the pattern, and what needs to be checked before acting?\n\nUPLOAD FIRST\n\nFrom an export to a reviewable finding.\n\nManual Excel/CSV upload is a permanent core capability. Keep control of the source files, interpretation and analysis period without connecting Metricz to SAP.\n\n01\n\nSAP export\n\nPrepare orders and material movements for the same population.\n\n02\n\nExcel/CSV upload\n\nLoad values-only XLSX or supported UTF-8 CSV files.\n\n03\n\nSheet/header inspection\n\nSelect the dataset and inspect its columns and rows.\n\n04\n\nMapping\n\nMap fields and explicitly define movement and date interpretation.\n\n05\n\nValidation\n\nReview errors, exceptions and record reconciliation.\n\n06\n\nNormalised data\n\nUse consistent order and movement records with source references.\n\n07\n\nAnalysis\n\nCalculate quantities, rates and eligible historical trends.\n\n08\n\nFindings\n\nIdentify explainable material patterns worth reviewing.\n\n09\n\nInvestigation\n\nFollow contributing transactions back to their source.\n\n10\n\nReview/action\n\nRecord the decision, evidence, owner and next action.\n\n11\n\nReport\n\nExport the scoped findings and review evidence to Excel.\n\nMETRICZ\nMapping an uploaded synthetic workbook: selected sheet, header row and explicit source columns. Captured from the real import workbench, not the fixture-only walkthrough.\nView uploaded workbook mapping at full size\n(opens in a new tab)\n\nSave reviewed mappings for recurring export structures. Changes to ordered headers require review. Suggestions match column names; they do not automatically interpret SAP semantics.\n\nMATERIAL BEHAVIOUR\n\nRead the quantities in context.\n\nCompare issued, reversed and net quantities, annual return percentages and eligible twelve-month trailing rates. Findings retain sample context and reasons, so sparse history and incomplete periods remain visible.\n\nThe period return rate uses total reversed quantity divided by total issued quantity. A missing denominator or ineligible rolling window is shown as unavailable.\n\nA review opportunity needs interpretation.\nNet quantities are accounting quantities, not proof of physical consumption.\nReversals do not automatically mean unused parts or physical waste.\nAssociated reversal value is not verified savings.\nCheck posting corrections, date boundaries and maintenance context before recommending a change.\n\nINVESTIGATION & EVIDENCE\n\nFollow the finding back to its source.\n\nInspect the orders and material movements contributing to a finding. File, sheet and row references keep the calculation connected to the uploaded source, while the finding explains its pattern, thresholds and limitations.\n\nMETRICZ\nA finding from synthetic uploaded data, with contributing orders and source-row links. The imported-data banner does not indicate real customer data; transaction values are not savings.\nView finding investigation and source evidence at full size\n(opens in a new tab)\nRecord decisions and next actions.\n\nRetain review notes, supporting evidence, a disposition and follow-up actions with owners and dates. Closure requires the review details and completion of outstanding actions.\n\nReviews persist in the local workspace. Reviewer and owner names are recorded labels; they are not authenticated enterprise approvals or authority to change SAP data.\n\nBring an Excel review pack to the discussion.\n\nExport the selected findings, review register, actions, historical and trailing analysis, order and movement evidence, data quality and methodology. Reports use the saved analytical results and current review scope.\n\nMETRICZ\nThe report screen for the same synthetic import. The pack brings scoped findings, review information and source evidence together; no customer data is shown.\nView excel review pack at full size\n(opens in a new tab)\n\nPREPARING SOURCE DATA\n\nAgree the meaning before trusting the result.\nOrders and movements\n\nProvide exports for the same population: order and execution identifiers, completion dates, material movements, posting dates, quantities and units. Optional grouping and values need their own agreed meaning.\n\nExplicit interpretation\n\nConfirm issue and reversal codes, quantity signs, date formats, join keys and source coverage. SAP movement semantics must be configured and validated against representative examples.\n\nValidation and reconciliation\n\nInspect missing, duplicate, invalid and unmatched records. Blocking errors prevent analysis; excluded records and warnings remain explained and traceable.\n\nPractical file scope\n\nUse values-only XLSX or supported UTF-8 CSV. Current limits are 10 MB and 100,000 data rows per file, with up to 20 sheets. Processing is bounded; formats and real data volumes are reviewed during setup.\n\nMETRICZ\nValidation of the uploaded synthetic example, showing warnings, matched records and source references. Counts demonstrate the workflow and are not customer outcomes.\nView validation and reconciliation at full size\n(opens in a new tab)\n\nCURRENT SCOPE & DEPLOYMENT\n\nA guided material-audit workflow.\n\nMetricz currently runs as a single-machine local review workspace. Real SAP export mappings and transaction interpretation require validation. A walkthrough establishes the maintenance question, available data and intended review process.\n\nIt does not connect to or write back to SAP, and is not offered here as a hosted enterprise service. Task-list effectiveness, planned-versus-actual work-order analysis and comprehensive SAP master-data auditing are outside the current scope.\n\nMeet the company behind Metricz or explore Valeron’s operational solutions.\n\nQuestions about Metricz and SAP exports\nDoes Metricz connect directly to SAP?\nWhich source data do I need?\nCan mappings be reused?\nHow are return percentages and rolling trends calculated?\nDoes a high reversal value represent savings?\nCan I trace a finding to the original export?\nDoes Metricz analyse task-list effectiveness or planned versus actual work orders?\nIs Metricz available as a hosted enterprise service?\n\nGUIDED WALKTHROUGH\n\nBring the maintenance question. Follow the evidence.\n\nSee the workflow with synthetic example data and discuss which exports and interpretation your review would require. Any sample-data review is arranged separately.\n\nBook a Metricz walkthrough\nDiscuss your requirements"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions",
+      "status": 200,
+      "metadata": {
+        "title": "Operational Software Solutions | Valeron",
+        "description": "Explore Shunter and focused Valeron software for shutdowns, workforce, maintenance analytics, fleet, mobilisation, labour capture, equipment tracking and complex operational workflows.",
+        "canonical": [
+          "https://valeron.com.au/solutions"
+        ],
+        "h1": [
+          "A connected platform when the operation needs one. Focused software when it does not."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Valeron | Operational Software Australia"
+          },
+          {
+            "property": "og:description",
+            "content": "Modern operational software connecting assets, people and work."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "VALERON SOLUTIONS\n\nA connected platform when the operation needs one. Focused software when it does not.\n\nValeron develops operational software at two levels: Shunter connects work across the operation, while focused products solve specific, well-defined workflow problems.\n\nFLAGSHIP PLATFORM\n\nShunter\n\nOne connected operational layer for assets, workforce, scheduling, maintenance, compliance, documents, inventory and intelligence.\n\nExplore Shunter\n\nSOLUTIONS & PRODUCTS\n\nFocused on the work you need to manage.\n\nExplore mining workforce and shutdown management with Shunter, upload-first maintenance analytics with Metricz, or a focused Valeron product.\n\n01\n\nSHUNTER SOLUTION\n\nMining Shutdown Management\n\nPlanning, readiness, approvals and execution coordination powered by Shunter.\n\nExplore\n02\n\nSHUNTER SOLUTION\n\nMining Workforce Management\n\nPeople, availability, qualifications, mobilisation readiness and workforce assignments.\n\nExplore\n03\n\nMAINTENANCE ANALYTICS\n\nMetricz\n\nUpload Excel/CSV exports, investigate material issues and reversals, and trace findings to source evidence.\n\nExplore\n04\n\nPRESTARTS AND FLEET\n\nInspectz\n\nDigital prestarts, defect actions, compliance records and fleet visibility.\n\nExplore\n05\n\nWORKFORCE MOBILISATION\n\nRequestz\n\nWorkforce requests, vendor nominations, documentation and mobilisation readiness.\n\nExplore\n06\n\nLABOUR CAPTURE\n\nTimesheetz\n\nStructured daily labour capture with clean, enterprise-ready data outputs.\n\nExplore\n07\n\nTOOLS AND EQUIPMENT\n\nLogz\n\nOwnership, location, condition, inspection and movement history for operational equipment.\n\nExplore\n\nCUSTOM SOLUTIONS\n\nWhen the workflow is specific, the software can be too.\n\nValeron maps operational problems, designs around real users, integrates where required and iterates from implementation experience.\n\nExplore custom solutions\n\nNEXT STEP\n\nFind the right starting point for your operation.\n\nWe’ll help you distinguish between a Shunter implementation, a focused Valeron product and a purpose-built operational workflow.\n\nBook a demo\nTalk to Valeron"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/industries",
+      "status": 200,
+      "metadata": {
+        "title": "Industries | Valeron",
+        "description": "Operational software for mining, heavy industry, field services, equipment operations, maintenance contractors and infrastructure.",
+        "canonical": [
+          "https://valeron.com.au/industries"
+        ],
+        "h1": [
+          "For organisations where assets, people and operational work are inseparable."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Valeron | Operational Software Australia"
+          },
+          {
+            "property": "og:description",
+            "content": "Modern operational software connecting assets, people and work."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/industries"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "INDUSTRIES\n\nFor organisations where assets, people and operational work are inseparable.\n\nValeron is built for operating environments where the cost of fragmented information shows up in planning, compliance, maintenance and field execution.\n\n01\n\nMining\n\nSoftware for asset-intensive sites, mobile workforces, maintenance programs and shutdowns.\n\nExplore shutdown management with Shunter\n\nCoordinate workforce readiness with Shunter\n\nInvestigate maintenance material exports with Metricz\n\n02\n\nHeavy industry\n\nConnected operational information for complex facilities, equipment and compliance obligations.\n\nInvestigate maintenance material exports with Metricz\n\n03\n\nField services\n\nCoordinate people, work, documents and assets across distributed teams and locations.\n\n04\n\nEquipment and crane operations\n\nManage prestarts, defects, servicing, competency and asset history around critical equipment.\n\n05\n\nMaintenance contractors\n\nBring workforce readiness, execution data, labour capture and client reporting into a controlled workflow.\n\nCoordinate workforce readiness with Shunter\n\nInvestigate maintenance material exports with Metricz\n\n06\n\nInfrastructure\n\nSupport repeatable operational work across assets, projects, teams and delivery partners.\n\nTHE COMMON THREAD\n\nOperational complexity—not an industry label—is the real fit.\nConnected work\n\nAsset, workforce and work information must move together.\n\nControlled execution\n\nResponsibilities, approvals and evidence need to remain clear.\n\nReliable visibility\n\nOperational leaders need current information without manual consolidation.\n\nNEXT STEP\n\nTalk through your operational environment.\n\nWe’ll focus on the work, constraints and information flows—not force your operation into a generic industry template.\n\nBook a demo\nTalk to Valeron"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/custom-solutions",
+      "status": 200,
+      "metadata": {
+        "title": "Custom Operational Software | Valeron",
+        "description": "Purpose-built operational software for workflows that off-the-shelf systems cannot solve effectively.",
+        "canonical": [
+          "https://valeron.com.au/custom-solutions"
+        ],
+        "h1": [
+          "Operational problems do not always fit off-the-shelf software."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Valeron | Operational Software Australia"
+          },
+          {
+            "property": "og:description",
+            "content": "Modern operational software connecting assets, people and work."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/custom-solutions"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "CUSTOM SOLUTIONS\n\nOperational problems do not always fit off-the-shelf software.\n\nValeron designs and builds software for important operational workflows that remain stuck between enterprise platforms, spreadsheets, email and manual handoffs.\n\nHOW WE WORK\n\nStart with the operation, then earn the software.\n\n01\n\nUnderstand\n\nWork with operational users to understand the problem, constraints and outcome.\n\n02\n\nMap\n\nDefine the real workflow, roles, decisions, exceptions, information and integrations.\n\n03\n\nDesign\n\nShape a practical experience around the people who will use it in the office and field.\n\n04\n\nBuild\n\nDevelop the solution with structured data, clear ownership and maintainable architecture.\n\n05\n\nImplement\n\nPilot with real users, support adoption and fit the software into the wider environment.\n\n06\n\nIterate\n\nImprove the solution as operational use reveals better ways of working.\n\nWHERE IT FITS\n\nThe operational layer between people and enterprise systems.\n\nA custom solution can structure a workflow without pretending to replace the ERP, document platform or data environment around it.\n\nTypical starting points\n\nSite-specific approvals and governance\nMaintenance and work requests\nCompliance and evidence capture\nOperational reporting and dashboards\nStructured data import and export\nApproved API and Microsoft ecosystem integration\n\nNEXT STEP\n\nBring us the workflow that does not fit.\n\nWe’ll map the operational problem and identify whether the right path is Shunter, a focused product or a purpose-built solution.\n\nDiscuss your workflow\nTalk to Valeron"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "metadata": {
+        "title": "About Valeron — Built from Industry Experience | Valeron",
+        "description": "Valeron is a Western Australian operational software company shaped by 20+ years across mining, shutdowns, maintenance and complex industrial operations.",
+        "canonical": [
+          "https://valeron.com.au/about"
+        ],
+        "h1": [
+          "Built from operations."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "About Valeron | Built from Operations"
+          },
+          {
+            "property": "og:description",
+            "content": "Operational software shaped by more than two decades inside complex industrial environments."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/about"
+          }
+        ],
+        "mainText": "ABOUT VALERON\n\nBuilt from operations.\n\nValeron combines more than two decades of experience inside complex operational environments with modern software capability. We understand the work first, then build technology around it.\n\nFOUNDED\n\nWestern Australia\n2025\n\nWHY VALERON EXISTS\n\nThe problem was not the spreadsheet. It was how much work was happening around it.\n\nAcross operational businesses, expensive time is often consumed simply administering work: entering the same information more than once, moving it between disconnected systems, chasing approvals through email and trying to establish which version is accurate.\n\nSpreadsheets frequently become operational systems because the formal software does not reflect how the work actually happens. Teams then create more handoffs and administration to bridge the gap.\n\nValeron began with a straightforward insight: digitising a poor process is not enough. The opportunity is to understand the operational requirement, improve the process and make the information easier to trust and act on.\n\nOUR APPROACH\n\nUnderstand the work first. Build around it second.\n\nSoftware should not force an operation to adopt unnecessary workarounds just to suit the system. The process begins with operational reality.\n\n01\n\nUnderstand the work\n\nStart with the people, decisions, constraints and exceptions that define the real operational requirement.\n\n02\n\nDesign the process\n\nRemove avoidable handoffs and duplication before translating the workflow into technology.\n\n03\n\nBuild around reality\n\nCreate software that supports operational teams and fits the wider systems environment around them.\n\nDion Georgel · Founder, Valeron\n\nFOUNDER\n\nDion Georgel\n\nFOUNDER, VALERON\n\nDion’s perspective was shaped by more than 20 years around complex operational businesses. Approximately 15 of those years were spent across crane and shutdown environments, progressing from operational roles into management and gaining direct exposure to the realities of field execution.\n\nHis experience broadened across mining, oil and gas, labour hire, construction and related industrial settings. It includes around eight years operating at Planning Superintendent level within Tier 1 mining operations, working across maintenance planning, major maintenance, fixed plant, scheduling, work and asset management, contractors, mobilisation, workforce coordination, materials, SAP and operational reporting.\n\nThat breadth matters because operational problems rarely remain inside one department. A planning decision can affect labour, materials, compliance, execution and reporting. Valeron was created with that connected view of the work.\n\n20+\nyears of operational\nand industrial experience\n\nFROM OPERATIONS INTO SOFTWARE\n\nThe first solutions started with problems already understood.\n\nAfter seeing the same administrative friction consume time across different operating environments, Dion began studying coding and software development and personally built Valeron’s first applications around problems he knew from experience.\n\nThe starting point was not a software concept searching for a market. It was operational knowledge looking for a better way to structure work, protect information and give teams clearer visibility.\n\nThis combination remains central to Valeron: operational understanding defines the requirement, and software capability turns that understanding into practical systems.\n\n01\n\nOperational experience\n\nYears spent inside planning, maintenance, shutdown and field environments.\n\n02\n\nA better way\n\nRecognition that too much valuable time was being spent moving and repairing information.\n\n03\n\nFirst applications\n\nPurpose-built software developed around specific operational problems.\n\n04\n\nValeron\n\nFounded in Western Australia in 2025 to build software around real workflows.\n\n05\n\nConnected platforms\n\nShunter extends that philosophy across assets, people and operational work.\n\nVALERON TODAY\n\nFrom focused workflows to connected operational platforms.\n\nThe same philosophy behind Valeron’s first applications now extends across broader operational systems. Shunter is the flagship expression of that direction, connecting the information behind assets, people and work.\n\nExplore Shunter\nAssets\nWorkforce\nMaintenance\nCompliance\nScheduling\nOperational workflows\nDocumentation\nInventory\nReporting\n\nOUR PURPOSE\n\nLess administration. Better information. More time for the work that matters.\n\nValeron exists to reduce unnecessary administration, improve accuracy and help operational teams act with clearer information.\n\nSTART A CONVERSATION\n\nBring us the operational problem.\n\nTalk directly with Valeron about the process, systems and real-world constraints behind the work.\n\nTalk to Valeron\nExplore Shunter"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/book-demo",
+      "status": 200,
+      "metadata": {
+        "title": "Book a Demo | Valeron",
+        "description": "Book a practical walkthrough of Shunter or another Valeron operational software solution.",
+        "canonical": [
+          "https://valeron.com.au/book-demo"
+        ],
+        "h1": [
+          "See the software in the context of your operation."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Valeron | Operational Software Australia"
+          },
+          {
+            "property": "og:description",
+            "content": "Modern operational software connecting assets, people and work."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/book-demo"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "BOOK A DEMO\n\nSee the software in the context of your operation.\n\nTell us what you manage and where the information breaks down. We’ll make the conversation relevant to Shunter, a focused Valeron product or a custom operational workflow.\n\nA useful first conversation covers\n\nThe assets, people and work in scope\nCurrent systems and manual handoffs\nCompliance, ownership or visibility gaps\nThe operational outcome that matters\nRequest a walkthrough\n\nShare a little context and Valeron will follow up to arrange the right discussion.\n\nName\nCompany\nWork email\nPhone (optional)\nWhat are you trying to improve?\nRequest a demo"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "metadata": {
+        "title": "Talk to Valeron | Valeron",
+        "description": "Talk to Valeron about operational software, Shunter, focused products or a workflow unique to your organisation.",
+        "canonical": [
+          "https://valeron.com.au/contact"
+        ],
+        "h1": [
+          "Start with the operational problem."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          }
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Valeron | Operational Software Australia"
+          },
+          {
+            "property": "og:description",
+            "content": "Modern operational software connecting assets, people and work."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/contact"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "TALK TO VALERON\n\nStart with the operational problem.\n\nWhether you are connecting an operation, improving a focused workflow or working around a gap between enterprise systems, we’ll begin with how the work happens today.\n\nsolutions@valeron.com.au\nSend an enquiry\n\nDescribe the workflow, teams or visibility gap you want to improve.\n\nName\nCompany\nWork email\nPhone (optional)\nWhat are you trying to improve?\nSend enquiry"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "status": 200,
+      "metadata": {
+        "title": "Mining Workforce Management Software | Shunter | Valeron",
+        "description": "Coordinate mining workforce records, availability, qualifications, mobilisation and assignments with Shunter, Valeron’s operational management platform.",
+        "canonical": [
+          "https://valeron.com.au/solutions/mining-workforce-management"
+        ],
+        "h1": [
+          "Mining workforce management software"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              "name": "Mining Workforce Management Software | Shunter",
+              "description": "Coordinate mining workforce records, availability, qualifications, mobilisation and assignments with Shunter, Valeron’s operational management platform.",
+              "provider": {
+                "@type": "Organization",
+                "name": "Valeron",
+                "url": "https://valeron.com.au"
+              },
+              "url": "https://valeron.com.au/solutions/mining-workforce-management"
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Solutions",
+                  "item": "https://valeron.com.au/solutions"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Mining Workforce Management Software | Shunter",
+                  "item": "https://valeron.com.au/solutions/mining-workforce-management"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Mining Workforce Management Software | Shunter | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Coordinate mining workforce records, availability, qualifications, mobilisation and assignments with Shunter, Valeron’s operational management platform."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions/mining-workforce-management"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nSolutions\n/\nMining workforce management\n\nSHUNTER / BY VALERON\n\nMining workforce management software\n\nCoordinate the people behind mining, maintenance and project work. Shunter brings workforce records, availability, qualifications, mobilisation requirements and assignments into an operational workflow your team can follow.\n\nBook a Shunter workforce demo\nSee the workforce workflow\n\nFor operations, maintenance and workforce managers, mobilisation teams, mining contractors and labour-hire businesses coordinating people across sites and projects.\n\nPart of the Shunter operational platform\n\nSHUNTER\nShunter’s persisted workforce request view, captured in a test environment. All people and counts shown are synthetic examples, not customer results.\nView workforce request and candidate matching at full size\n(opens in a new tab)\nA confirmed person still needs to be ready for the work.\n\nA labour request sets the requirement. Availability, evidence and mobilisation checks determine the next steps. Keep those decisions visible as people move from consideration to authorised assignments.\n\nFROM REQUIREMENT TO ASSIGNMENT\n\nRequirement\nMatching\nResponses\nMobilisation\nAssignments\nResources\nReporting\n\n01\n\nDefine the workforce requirement\n\nRecord the role, number of people, dates, location, shift and required qualifications against the client request. Give a maintenance contractor or labour-hire coordinator a clear requirement to work from.\n\nKeep request details and chronological activity together.\nSet the qualification requirements and mobilisation checklist for the work.\n\n02\n\nFind suitable people\n\nSearch workforce records by role, location, availability and compliance status. Review candidate matches against the request, including qualifications and overlapping assignments.\n\nKeep employee, casual and contractor personnel in the shared people record.\nReview the reasons behind a match before authorising an assignment.\n\n03\n\nCoordinate responses and authorisation\n\nRecord outreach activity, share candidate response links and review confirmations or declines. Authorising selected people creates the assignment and mobilisation records.\n\nResponse links are shared manually. Recording outreach or a follow-up does not send an email or SMS.\n\n04\n\nCheck mobilisation readiness\n\nWork through the required checklist, review linked evidence and see what remains pending, missing, expired or in need of action. Keep readiness tied to the individual assignment.\n\nQualifications and licences are recorded evidence for review. Shunter does not independently verify a licence or deliver training and competency assessments.\n\n05\n\nSee workforce assignments\n\nReview assignments across a date range, with filters for people, role, client, project, site, employment type and status. Recorded availability and overlapping assignments help coordinators identify issues to resolve.\n\nThis is assignment scheduling and visibility. It does not generate optimised rosters or manage fatigue rules.\n\nSHUNTER\nAssignment detail from Shunter’s workforce calendar, cropped from a persisted test workflow. All people and clients are synthetic examples. This shows assignment visibility, not automated roster optimisation.\nView recorded workforce assignments at full size\n(opens in a new tab)\n\n06\n\nConnect people with operational resources\n\nFor crane and equipment work, Shunter also supports asset and person assignments against operational bookings, with availability and conflict checks.\n\nAsset bookings and workforce assignments are distinct workflows. Their relationship is agreed during implementation; automatic synchronisation between all schedules is not assumed.\n\n07\n\nReview workforce information\n\nSee open requests, available people and readiness states. Export workforce compliance information covering personnel availability, evidence coverage and expiring items for operational review.\n\nRecorded readiness supports a coordinator’s decision. It is not a guarantee of site compliance.\n\nILLUSTRATIVE LABOUR REQUEST\n\nA maintenance contractor needs fitters for a shutdown.\n\nAn example workflow, not a customer case study. Dates, people and requirements are illustrative; the screenshots use synthetic test records.\n\n01\n\nSet the requirement\n\nA coordinator records the site, work dates, fitter roles and required qualifications against the client request.\n\n02\n\nReview and confirm people\n\nThe team reviews suitable candidates and availability, shares response links, then authorises selected people.\n\n03\n\nResolve readiness items\n\nThe coordinator reviews required evidence and outstanding mobilisation items before progressing assignments.\n\n04\n\nReview the assignment period\n\nThe workforce calendar shows who is assigned and when. Changes and conflicts are reviewed against the recorded requirement.\n\nFor the wider event, explore mining shutdown planning and execution with Shunter.\n\nIMPLEMENTATION\n\nStart with your people and requirements.\n\nBring your personnel records, roles, qualification catalogue, availability process and mobilisation checklist. We agree who maintains evidence, who authorises assignments and how the workflow fits your sites.\n\nReview the configured process with coordinators and representative users before operational rollout. Scope any system connections and reporting needs explicitly.\n\nChoose the workflow that fits.\n\nFor vendor nominations and supplier-facing workforce requests, explore Requestz contractor mobilisation. For recording hours against work orders, see Timesheetz labour capture.\n\nThese are separate Valeron products. Shunter’s workforce use case covers operational personnel coordination; supplier commercial management and automatic connections between products are not assumed.\n\nQuestions about mining workforce management\nCan Shunter manage employees, casuals and contractors?\nHow are availability and overlapping assignments checked?\nHow are qualifications and licences managed?\nWhat determines mobilisation readiness?\nIs this an automated workforce rostering system?\nDoes Shunter send candidate emails or SMS messages?\nHow does this differ from Requestz and Timesheetz?\n\nSEE SHUNTER IN PRACTICE\n\nWalk through your next workforce requirement.\n\nBring a workforce request, readiness challenge or allocation process. We’ll show the relevant capabilities and discuss the configuration your operation needs.\n\nBook a Shunter workforce demo"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "status": 200,
+      "metadata": {
+        "title": "Mining Shutdown Management Software | Valeron",
+        "description": "Plan and coordinate mining shutdowns with Shunter by Valeron. Connect work scope, readiness, approvals, workforce and execution reporting.",
+        "canonical": [
+          "https://valeron.com.au/solutions/mining-shutdown-management"
+        ],
+        "h1": [
+          "Mining shutdown management software"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              "name": "Mining Shutdown Management Software",
+              "description": "Plan and coordinate mining shutdowns with Shunter by Valeron. Connect work scope, readiness, approvals, workforce and execution reporting.",
+              "provider": {
+                "@type": "Organization",
+                "name": "Valeron",
+                "url": "https://valeron.com.au"
+              },
+              "url": "https://valeron.com.au/solutions/mining-shutdown-management"
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Solutions",
+                  "item": "https://valeron.com.au/solutions"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Mining Shutdown Management Software",
+                  "item": "https://valeron.com.au/solutions/mining-shutdown-management"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Mining Shutdown Management Software | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Plan and coordinate mining shutdowns with Shunter by Valeron. Connect work scope, readiness, approvals, workforce and execution reporting."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions/mining-shutdown-management"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nSolutions\n/\nMining shutdown management\n\nSHUNTER BY VALERON / MINING SHUTDOWNS\n\nMining shutdown management software\n\nShunter is Valeron’s operational software platform. It supports mining maintenance shutdown planning, coordination, governance and execution by connecting maintenance work, people, schedules and reporting.\n\nBook a shutdown demo\nExplore the shutdown workflow\n\nFor maintenance and shutdown managers, superintendents, planners, schedulers, reliability teams and mining contractors who need a shared operational view.\n\nExplore the Shunter operational platform\n\nSHUNTER\nShunter’s maintenance overview shows open work orders, scheduled repairs and asset status. It gives planners a starting point for reviewing the work and maintenance information behind shutdown readiness.\nView maintenance screenshot at full size\n(opens in a new tab)\nKeep the shutdown plan connected to the work.\n\nA work order can be in scope while labour, parts or an approval are still outstanding. Planners and supervisors need to see those gaps before they become execution problems. Shunter brings the operational information together so maintenance teams can review readiness, coordinate work and make decisions with a shared view of status.\n\nTHE SHUTDOWN WORKFLOW\n\nPlanning and readiness\nScope changes and break-in approvals\nWorkforce and contractor coordination\nScheduling and execution coordination\nProgress, exceptions and operational decisions\nShutdown reporting and post-shutdown review\n\n01\n\nPlanning and readiness\n\nBuild a view of the work scope and what it needs before execution. Bring work-order status, materials information and workforce requirements into the readiness discussion, using the planning phases and measures agreed for your operation.\n\nReview scope, work orders and planning milestones\nIdentify outstanding materials, documentation and labour requirements\nSee readiness by workgroup and focus on exceptions\n\n02\n\nScope changes and break-in approvals\n\nMake late work a visible decision. A configured break-in workflow captures the proposed scope, reason, priority, risk and resource requirements for review by the appropriate approval roles. Comments and decision history keep the reasoning with the request.\n\nSubmit the scope and reason for inclusion\nReview the request against site approval authorities\nKeep the decision, owner and supporting comments visible\n\n03\n\nWorkforce and contractor coordination\n\nGive coordinators a shared view of people, mobilisation, qualifications and compliance alongside operational allocation. Review workforce requirements with supervisors so they can identify gaps and coordinate workgroups before committing work.\n\nReview workforce readiness and mobilisation status\nCoordinate people and allocations across operational work\nKeep responsibilities clear between planners, supervisors and contractors\n\nContractor roles, access and approval responsibilities are agreed during configuration.\n\nFor personnel records, availability and assignments, explore mining workforce management with Shunter. For supplier-facing coordination, explore contractor mobilisation with Requestz. It is a separate Valeron product; the right fit is discussed with your team.\n\n04\n\nScheduling and execution coordination\n\nShunter provides operational schedules, allocation and workflow status for planners and supervisors. Its asset scheduler shows bookings and unallocated work, helping teams coordinate the resources behind execution.\n\nView operational bookings and allocations\nReview work awaiting allocation\nCoordinate planned maintenance with operational activity\n\nUse Shunter alongside your specialist shutdown scheduling process. Primavera P6 replacement, critical-path calculations and automatic resource levelling are outside the scheduling capability described here. Any exchange with an existing scheduling system must be scoped and confirmed with Valeron.\n\nSHUNTER\nShunter’s asset scheduler shows operational bookings, asset allocation and work waiting to be placed. This is an operational coordination view, rather than a critical-path shutdown programme.\nView scheduling screenshot at full size\n(opens in a new tab)\n\n05\n\nProgress, exceptions and operational decisions\n\nFollow work-order progress, outstanding approvals and readiness exceptions by workgroup. Bring overdue activities, missing information and materials status into the same operational discussion so leaders can identify the next action and responsible team.\n\nReview work completed against the agreed target\nIdentify overdue work and outstanding decisions\nUse current status to focus workgroup follow-up\n\nThe status definitions, exception views and reporting responsibilities are configured for your shutdown process.\n\n06\n\nShutdown reporting and post-shutdown review\n\nUse captured work status, approval history and operational reporting to review how the shutdown was delivered. Compare the information available during execution with the decisions made, then use those findings to agree improvements for the next shutdown.\n\nReview work progress and the decision record\nBring consistent information to the post-shutdown review\nIdentify lessons and agree follow-up responsibilities\n\nReporting outputs and any action-tracking workflow are defined during solution design.\n\nIf labour capture is your immediate requirement, see mining timesheet and labour capture with Timesheetz, a focused Valeron product.\n\nILLUSTRATIVE WORKFLOW\n\nA late repair request before the shutdown.\n\nAn example of a configured workflow, not a customer case study. The approval roles and required information are agreed for the operation.\n\n01\n\nSubmit the proposed work\n\nA supervisor raises a late repair request with the scope, reason for inclusion, priority and risk. The configured workflow keeps the request and supporting comments together.\n\n02\n\nReview readiness and resources\n\nThe planner considers work-order information, labour needs, parts and documentation before recommending whether to include the work. People make this assessment using the available operational information.\n\n03\n\nRecord the decision\n\nThe designated approver reviews the request. The decision and comments remain visible in the approval history, giving the shutdown team a traceable record.\n\n04\n\nCoordinate the next action\n\nIf approved, the responsible team coordinates the work and its allocation through the agreed planning process. Supervisors review the resulting work status; approval does not automatically recalculate a specialist shutdown schedule.\n\nIMPLEMENTATION & SYSTEMS FIT\n\nStart with your shutdown process.\n\nValeron begins with the work, users and decisions. We map responsibilities and information flows, agree configuration, pilot with real users and support adoption. Operational feedback shapes the next iteration.\n\nShunter sits alongside the wider enterprise environment. Role-based access, organisational boundaries and integration requirements are confirmed for each implementation. Approved REST APIs and structured data exchange can be considered during solution design; specific system connections are scoped before they are promised.\n\nHow Valeron approaches a site-specific workflow\n\nBUILT FROM OPERATIONS\n\nMining and maintenance experience behind the software.\n\nValeron was founded in Western Australia. Founder Dion Georgel brings more than 20 years of operational and industrial experience, including approximately eight years at Planning Superintendent level within Tier 1 mining operations.\n\nThat background spans maintenance planning, shutdowns, fixed plant, contractors, workforce coordination and operational reporting. It informs the questions we ask about how your work is planned and delivered.\n\nRead about Valeron’s operational background\n\nQuestions about Shunter for mining shutdowns\nWhat is Shunter?\nHow does Shunter support mining shutdowns?\nDoes Shunter replace our CMMS?\nDoes Shunter replace Primavera P6 or specialist scheduling software?\nCan contractors and external workforce use Shunter?\nCan the shutdown workflow be configured for our operation?\nHow is Shunter implemented?\n\nSEE THE WORKFLOW\n\nWalk through your next shutdown with Shunter.\n\nBring your scope, readiness or coordination challenge. We’ll walk through the relevant Shunter capabilities and discuss what needs to be configured for your operation.\n\nBook a shutdown demo\nExplore Shunter"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "status": 200,
+      "metadata": {
+        "title": "Digital Pre-Start & Fleet Management Software | Inspectz | Valeron",
+        "description": "Digitise equipment pre-starts, defect reporting, compliance records, servicing and fleet visibility with Inspectz by Valeron.",
+        "canonical": [
+          "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+        ],
+        "h1": [
+          "One platform for pre-starts, defects, compliance and fleet visibility."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              "name": "Digital Pre-Start & Fleet Management Software | Inspectz",
+              "description": "Digitise equipment pre-starts, defect reporting, compliance records, servicing and fleet visibility with Inspectz by Valeron.",
+              "provider": {
+                "@type": "Organization",
+                "name": "Valeron",
+                "url": "https://valeron.com.au"
+              },
+              "url": "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Solutions",
+                  "item": "https://valeron.com.au/solutions"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Digital Pre-Start & Fleet Management Software | Inspectz",
+                  "item": "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Digital Pre-Start & Fleet Management Software | Inspectz | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Digitise equipment pre-starts, defect reporting, compliance records, servicing and fleet visibility with Inspectz by Valeron."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions/digital-prestart-fleet-management"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nSolutions\n/\nDigital pre-start and fleet management\nINSPECTZ BY VALERON\nOne platform for pre-starts, defects, compliance and fleet visibility.\n\nInspectz is a digital pre-start and fleet management platform designed for businesses operating vehicles, mobile plant and other critical assets. Operators can complete inspections from a phone or tablet, maintenance teams can respond to defects, and management can monitor fleet condition and utilisation from one connected system.\n\nBook a demo\nDiscuss your fleet\n\nBUILT FOR OPERATIONS\n\n✓\nAsset-specific inspection checklists\n✓\nPass, fail and not-applicable responses\n✓\nMeter and engine-hour readings\n✓\nComments and photographs\n✓\nCritical defect identification\nMove beyond paper forms and disconnected records.\n\nPaper pre-start books may identify a problem, but they do not provide maintenance and management teams with immediate visibility. Forms must be collected, reviewed and stored. Defects may be communicated separately, making it difficult to confirm what was reported, who responded and whether the equipment is safe to operate.\n\nDigital pre-starts built around each asset\nAsset-specific inspection checklists\nPass, fail and not-applicable responses\nMeter and engine-hour readings\nComments and photographs\nCritical defect identification\nOperator declarations\nElectronic submission records\nAutomatic defect notifications\nTurn reported defects into controlled actions.\n\nMaintenance teams can assess, assign and close work with evidence. Critical issues can prevent an asset from being displayed as available for operation.\n\nReview new defects\nAssess severity\nAssign responsibility\nUpdate repair progress\nRecord corrective actions\nAttach evidence\nClose and verify work\nMaintain a complete defect history\n\nOPERATIONAL VISIBILITY\n\nMonitor fleet condition from one management dashboard\nOperational capability\nConfigured per operation\nFleet availability\nOpen and overdue defects\nPre-start completion\nCritical safety issues\nUpcoming services\nExpiring documentation\nEquipment hours\nAsset utilisation\nDefect trends\n\nCapability summary—not a representation of the product interface.\n\nA complete record for every asset\nIdentification and registration\nPre-start history\nOpen and closed defects\nService history\nCompliance documentation\nManuals and procedures\nPhotographs\nMeter readings\nExpiry dates\nCurrent operational status\nQR-code access\nBuilt for your fleet—not a generic checklist.\n\nInspectz can support different asset types, multiple sites and distinct user roles, from a small operational fleet through to hundreds of assets.\n\nAsset-specific forms\nMultiple sites\nRole-based access\nFleet-specific terminology\nConfigurable notifications\nScalable asset registers\nRelated Valeron solutions\nTool and equipment trackingExplore this solution\nCustom mining softwareExplore this solution\nMining shutdown managementExplore this solution\nGain better control of your fleet.\n\nTalk through your current process with Valeron and see how a practical, configured workflow could support your team.\n\nBook an Inspectz demo"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions/contractor-mobilisation",
+      "status": 200,
+      "metadata": {
+        "title": "Contractor Mobilisation and Workforce Request Software | Requestz | Valeron",
+        "description": "Manage workforce requests, vendor nominations, agreed rates, documentation and contractor mobilisation through one structured platform.",
+        "canonical": [
+          "https://valeron.com.au/solutions/contractor-mobilisation"
+        ],
+        "h1": [
+          "Coordinate workforce requests, vendor nominations and mobilisation in one place."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              "name": "Contractor Mobilisation and Workforce Request Software | Requestz",
+              "description": "Manage workforce requests, vendor nominations, agreed rates, documentation and contractor mobilisation through one structured platform.",
+              "provider": {
+                "@type": "Organization",
+                "name": "Valeron",
+                "url": "https://valeron.com.au"
+              },
+              "url": "https://valeron.com.au/solutions/contractor-mobilisation"
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Solutions",
+                  "item": "https://valeron.com.au/solutions"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Contractor Mobilisation and Workforce Request Software | Requestz",
+                  "item": "https://valeron.com.au/solutions/contractor-mobilisation"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Contractor Mobilisation and Workforce Request Software | Requestz | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Manage workforce requests, vendor nominations, agreed rates, documentation and contractor mobilisation through one structured platform."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions/contractor-mobilisation"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nSolutions\n/\nContractor mobilisation\nREQUESTZ BY VALERON\nCoordinate workforce requests, vendor nominations and mobilisation in one place.\n\nRequestz connects client teams and labour vendors through a structured workforce request and mobilisation process. Clients can publish requirements, vendors can nominate suitable personnel, and coordinators can monitor fulfilment, cost and documentation without relying on spreadsheets and email chains.\n\nBook a demo\nDiscuss mobilisation\n\nBUILT FOR OPERATIONS\n\n✓\nSite and project details\n✓\nStart and finish dates\n✓\nNomination deadlines\n✓\nDocumentation deadlines\n✓\nMobilisation dates\nMobilising a large workforce requires more than an email trail.\n\nCoordinating hundreds of workers across multiple vendors means managing changing requirements, replacement candidates, expiring documents and labour costs. Separate spreadsheets and long email chains make it difficult to see whether each role is filled and ready to mobilise.\n\nPublish clear workforce requirements\nSite and project details\nStart and finish dates\nNomination deadlines\nDocumentation deadlines\nMobilisation dates\nRequired positions\nShift arrangements\nRequired qualifications\nNumber of personnel\nSite-specific instructions\nRelease to selected vendors\nGive vendors a structured nomination process\nEmployee details\nProposed position\nShift allocation\nQualifications and experience\nAvailability\nAgreed labour rate\nRequired documentation\nSupporting comments\n\nOPERATIONAL VISIBILITY\n\nSee mobilisation readiness, cost and risk\nOperational capability\nConfigured per operation\nPositions requested\nPositions filled\nRemaining vacancies\nNominations awaiting review\nFulfilment by vendor\nLabour cost forecasts\nDocumentation status\nMobilisation readiness\nUpcoming deadlines\nAt-risk positions\n\nCapability summary—not a representation of the product interface.\n\nKeep workforce documentation connected\n\nStore the evidence required to assess whether nominated personnel meet the role and site requirements.\n\nLicences\nTrade certificates\nMedicals\nTraining records\nSite access requirements\nIdentification\nRole-specific competencies\nClient-mandated evidence\nExpiry dates\nReview and approval status\nClear access for every participant\nClient administrator\nClient coordinator\nVendor administrator\nVendor representative\nValeron support administrator\n\nRequestz focuses on supplier-facing workforce requests, vendor nominations and mobilisation coordination. For broader personnel records, availability and operational assignments, explore mining workforce management with Shunter. These are separate Valeron product workflows; any connection is scoped explicitly.\n\nRelated Valeron solutions\nMining timesheet and labour captureExplore this solution\nMining shutdown managementExplore this solution\nCustom mining softwareExplore this solution\nMobilise with fewer spreadsheets and fewer surprises.\n\nTalk through your current process with Valeron and see how a practical, configured workflow could support your team.\n\nBook a Requestz demo"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions/mining-timesheet-labour-capture",
+      "status": 200,
+      "metadata": {
+        "title": "Mining Timesheet and Labour Capture Software | Timesheetz | Valeron",
+        "description": "Capture contractor hours against work orders and generate clean, SAP-ready labour data with Timesheetz by Valeron.",
+        "canonical": [
+          "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+        ],
+        "h1": [
+          "Capture labour hours accurately at the source."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              "name": "Mining Timesheet and Labour Capture Software | Timesheetz",
+              "description": "Capture contractor hours against work orders and generate clean, SAP-ready labour data with Timesheetz by Valeron.",
+              "provider": {
+                "@type": "Organization",
+                "name": "Valeron",
+                "url": "https://valeron.com.au"
+              },
+              "url": "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Solutions",
+                  "item": "https://valeron.com.au/solutions"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Mining Timesheet and Labour Capture Software | Timesheetz",
+                  "item": "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Mining Timesheet and Labour Capture Software | Timesheetz | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Capture contractor hours against work orders and generate clean, SAP-ready labour data with Timesheetz by Valeron."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions/mining-timesheet-labour-capture"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nSolutions\n/\nMining timesheet and labour capture\nTIMESHEETZ BY VALERON\nCapture labour hours accurately at the source.\n\nTimesheetz gives supervisors and contractors a simple way to record daily labour against the correct work orders, operations and service details. Structured entry rules improve data quality before information reaches administration, reporting or enterprise systems such as SAP.\n\nBook a demo\nDiscuss labour capture\n\nBUILT FOR OPERATIONS\n\n✓\nDate\n✓\nVendor or company\n✓\nWork order\n✓\nOperation\n✓\nEmployee\nStop repairing timesheet data after submission.\n\nInconsistent vendor spreadsheets, missing work orders, incorrect operation numbers and incomplete employee information create avoidable rework and upload delays. Timesheetz validates structured information closer to where the work is recorded.\n\nSimple, structured daily labour entry\n\nEmployee and commercial information can be populated from controlled master data to reduce repeated entry and improve consistency.\n\nDate\nVendor or company\nWork order\nOperation\nEmployee\nService details\nHours worked\nAlign entries with controlled operational data\nEmployee name and identification\nVendor company\nWork order\nOperation\nWork centre\nPurchase order and line item\nService master data\nDate and shift\n\nOPERATIONAL VISIBILITY\n\nTrack labour submissions and approvals\nOperational capability\nConfigured per operation\nTotal hours by day\nHours by vendor\nHours by work order\nHours by department\nPlanned versus actual labour\nMissing submissions\nApproval status\nLabour cost\nSubmission and amendment history\n\nCapability summary—not a representation of the product interface.\n\nGenerate clean exports for existing systems.\n\nApproved entries can be exported into predefined formats for administration, reporting or SAP upload. Outputs are SAP-ready and formatted for upload; they do not depend on a direct SAP integration.\n\nReduced manual entry\nFewer formatting errors\nLess missing information\nFewer rejected uploads\nFaster processing\nEasier consolidation\nRelated Valeron solutions\nContractor mobilisationExplore this solution\nMining shutdown managementExplore this solution\nCustom mining softwareExplore this solution\nImprove labour data before it reaches payroll or SAP.\n\nTalk through your current process with Valeron and see how a practical, configured workflow could support your team.\n\nBook a Timesheetz demo"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions/tool-equipment-tracking",
+      "status": 200,
+      "metadata": {
+        "title": "Tool and Equipment Tracking Software | Logz | Valeron",
+        "description": "Track tools and equipment across employees, vehicles, locations and projects with digital issue, return, inspection and audit records.",
+        "canonical": [
+          "https://valeron.com.au/solutions/tool-equipment-tracking"
+        ],
+        "h1": [
+          "Know where your tools are, who has them and what condition they’re in."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              "name": "Tool and Equipment Tracking Software | Logz",
+              "description": "Track tools and equipment across employees, vehicles, locations and projects with digital issue, return, inspection and audit records.",
+              "provider": {
+                "@type": "Organization",
+                "name": "Valeron",
+                "url": "https://valeron.com.au"
+              },
+              "url": "https://valeron.com.au/solutions/tool-equipment-tracking"
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Solutions",
+                  "item": "https://valeron.com.au/solutions"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Tool and Equipment Tracking Software | Logz",
+                  "item": "https://valeron.com.au/solutions/tool-equipment-tracking"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Tool and Equipment Tracking Software | Logz | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Track tools and equipment across employees, vehicles, locations and projects with digital issue, return, inspection and audit records."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions/tool-equipment-tracking"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nSolutions\n/\nTool and equipment tracking\nLOGZ BY VALERON\nKnow where your tools are, who has them and what condition they’re in.\n\nLogz provides a central system for tracking tools and portable equipment across employees, vehicles, work areas and projects. Replace handwritten registers and disconnected spreadsheets with a searchable record of every issue, transfer, inspection and return.\n\nBook a demo\nDiscuss asset tracking\n\nBUILT FOR OPERATIONS\n\n✓\nAsset identification\n✓\nSerial number\n✓\nCategory and description\n✓\nPhotograph\n✓\nCurrent holder\nTool registers only work when they remain current.\n\nTools move between people, vehicles, crews and locations. Without a current movement history, ownership becomes unclear, stocktakes take longer and teams can face avoidable replacement costs and delays.\n\nA searchable profile for every tool and asset\nAsset identification\nSerial number\nCategory and description\nPhotograph\nCurrent holder\nCurrent location\nCondition\nInspection requirements\nPurchase information\nSupporting documents\nMovement history\nQR-code or barcode access\nRecord every movement and change of condition\nIssue to an employee\nAllocate to a vehicle or work area\nTransfer between users\nAllocate temporarily to a project\nReturn to store\nAssess condition\nRecord inspection or testing\nRepair or quarantine\nReport lost or damaged equipment\nDispose of or replace an item\n\nOPERATIONAL VISIBILITY\n\nMaintain visibility across tools and portable equipment\nOperational capability\nConfigured per operation\nTotal registered assets\nItems currently issued\nOverdue returns\nMissing or damaged tools\nCurrent locations\nInspection compliance\nHistory by employee\nReplacement trends\nUtilisation by category\n\nCapability summary—not a representation of the product interface.\n\nKeep inspection and compliance requirements visible\nUpcoming inspections\nOverdue testing\nItems unavailable for use\nDamaged or quarantined equipment\nMissing documentation\nNon-compliant assets\nAutomated notifications\nRelated Valeron solutions\nDigital pre-start and fleet managementExplore this solution\nCustom mining softwareExplore this solution\nMining shutdown managementExplore this solution\nTake control of your tools and portable equipment.\n\nTalk through your current process with Valeron and see how a practical, configured workflow could support your team.\n\nBook a Logz demo"
+      },
+      "unchangedContent": true
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "status": 200,
+      "metadata": {
+        "title": "Custom Mining Work Management Software | Valeron",
+        "description": "Custom operational software for mining approvals, maintenance, compliance, workforce management, reporting and complex site workflows.",
+        "canonical": [
+          "https://valeron.com.au/solutions/custom-mining-software"
+        ],
+        "h1": [
+          "Custom software built around how your operation actually works."
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Valeron Pty Ltd",
+            "url": "https://valeron.com.au",
+            "logo": "https://valeron.com.au/brand/valeron-logo.png",
+            "description": "An Australian operational software company building software for complex operational environments.",
+            "areaServed": "AU"
+          },
+          [
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              "name": "Custom Mining Work Management Software",
+              "description": "Custom operational software for mining approvals, maintenance, compliance, workforce management, reporting and complex site workflows.",
+              "provider": {
+                "@type": "Organization",
+                "name": "Valeron",
+                "url": "https://valeron.com.au"
+              },
+              "url": "https://valeron.com.au/solutions/custom-mining-software"
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://valeron.com.au"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Solutions",
+                  "item": "https://valeron.com.au/solutions"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Custom Mining Work Management Software",
+                  "item": "https://valeron.com.au/solutions/custom-mining-software"
+                }
+              ]
+            }
+          ]
+        ],
+        "og": [
+          {
+            "property": "og:title",
+            "content": "Custom Mining Work Management Software | Valeron"
+          },
+          {
+            "property": "og:description",
+            "content": "Custom operational software for mining approvals, maintenance, compliance, workforce management, reporting and complex site workflows."
+          },
+          {
+            "property": "og:url",
+            "content": "https://valeron.com.au/solutions/custom-mining-software"
+          },
+          {
+            "property": "og:site_name",
+            "content": "Valeron"
+          },
+          {
+            "property": "og:locale",
+            "content": "en_AU"
+          },
+          {
+            "property": "og:image",
+            "content": "https://valeron.com.au/opengraph-image"
+          },
+          {
+            "property": "og:image:width",
+            "content": "1200"
+          },
+          {
+            "property": "og:image:height",
+            "content": "630"
+          },
+          {
+            "property": "og:image:alt",
+            "content": "Valeron — operational software built around real work"
+          },
+          {
+            "property": "og:type",
+            "content": "website"
+          }
+        ],
+        "mainText": "Home\n/\nSolutions\n/\nCustom mining software\nVALERON CUSTOM BUILDS\nCustom software built around how your operation actually works.\n\nValeron designs and builds practical work management applications for mining, maintenance and project teams. We take processes currently managed through spreadsheets, emails and manual trackers and turn them into structured, user-friendly systems with clear ownership and reliable data.\n\nBook a demo\nExplore custom solutions\n\nBUILT FOR OPERATIONS\n\n✓\nApprovals and governance\n✓\nMaintenance planning\n✓\nWork requests\n✓\nShutdown management\n✓\nWorkforce mobilisation\nYour operation shouldn’t have to fit around unsuitable software.\n\nBroad off-the-shelf systems rarely match each site’s terminology, approvals or reporting requirements. Teams compensate with additional spreadsheets, duplicate entry and disconnected processes that weaken visibility and data integrity.\n\nOperational workflows we can structure\nApprovals and governance\nMaintenance planning\nWork requests\nShutdown management\nWorkforce mobilisation\nContractor management\nTimesheets and labour capture\nEquipment inspections\nCompliance and qualification tracking\nTool and asset management\nProject readiness\nEvidence collection\nOperational dashboards\nAutomated reporting\nStructured data exports\nDesigned for practical adoption\nSimple to understand\nFast to use\nClear responsibilities\nConfigured to site terminology\nStructured data entry\nDesktop, tablet and mobile access\nTrusted operational reporting\n\nOPERATIONAL VISIBILITY\n\nClear visibility for the people running the work\n\nRole-based dashboards and reliable histories give teams the information needed to manage exceptions, ownership and decisions.\n\nOperational capability\nConfigured per operation\nRole-based dashboards\nApproval status\nOutstanding actions\nDocument readiness\nAudit histories\nReporting packs\nStructured exports\nOperational exceptions\n\nCapability summary—not a representation of the product interface.\n\nComplement your existing enterprise systems\n\nValeron applications can improve the workflows and data surrounding existing enterprise systems, without claiming to replace them.\n\nStructured Excel exports\nReporting packs\nData import tools\nEmail notifications\nDocument generation\nAPI integrations where approved and available\nRole-based dashboards\nAudit histories\nClient-specific branding\nA structured path from workflow to rollout\n\nDelivery keeps operational users involved from the first workflow map through to ongoing improvement.\n\n1. Discovery — map workflows, users, decisions, data and reporting\n2. Prototype — create a visual or working demonstration\n3. Build — develop around agreed requirements\n4. Pilot — test with real users and refine\n5. Rollout — deploy with onboarding, support and improvement\nRelated Valeron solutions\nMining shutdown managementExplore this solution\nContractor mobilisationExplore this solution\nDigital pre-start and fleet managementExplore this solution\nTell us the workflow that is holding your team back.\n\nTalk through your current process with Valeron and see how a practical, configured workflow could support your team.\n\nDiscuss your workflow"
+      },
+      "unchangedContent": true
+    }
+  ],
+  "layouts": [
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 6549,
+      "images": [
+        {
+          "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+          "width": 500,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75"
+        },
+        {
+          "alt": "A Shunter workforce request with availability, qualifications and assignment readiness in one view",
+          "width": 1200,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Dion Georgel, Founder of Valeron",
+          "width": 420,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 8290,
+      "images": [
+        {
+          "alt": "Illustrative Australian equipment yard with two workers, a loader and a maintenance workshop",
+          "width": 350,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fhome%2Findustrial-yard-generated.webp&w=640&q=75"
+        },
+        {
+          "alt": "A Shunter workforce request with availability, qualifications and assignment readiness in one view",
+          "width": 350,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Dion Georgel, Founder of Valeron",
+          "width": 290,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/shunter",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 6648,
+      "images": [
+        {
+          "alt": "Detail of Shunter Workforce candidate review, showing a synthetic worker and recorded match information",
+          "width": 1440,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1920&q=75"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/shunter",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "pageHeight": 7599,
+      "images": [
+        {
+          "alt": "Detail of Shunter Workforce candidate review, showing a synthetic worker and recorded match information",
+          "width": 1440,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1920&q=75"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/shunter",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 11082,
+      "images": [
+        {
+          "alt": "Detail of Shunter Workforce candidate review, showing a synthetic worker and recorded match information",
+          "width": 1440,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1920&q=75"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/shunter",
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "pageHeight": 12368,
+      "images": [
+        {
+          "alt": "Detail of Shunter Workforce candidate review, showing a synthetic worker and recorded match information",
+          "width": 1440,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1920&q=75"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/metricz",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 10624,
+      "images": [
+        {
+          "alt": "Material analysis dashboard in Metricz",
+          "width": 1198,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fmetricz%2Fanalysis.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Uploaded workbook mapping in Metricz",
+          "width": 1198,
+          "src": ""
+        },
+        {
+          "alt": "Finding investigation and source evidence in Metricz",
+          "width": 1198,
+          "src": ""
+        },
+        {
+          "alt": "Excel review pack in Metricz",
+          "width": 1198,
+          "src": ""
+        },
+        {
+          "alt": "Validation and reconciliation in Metricz",
+          "width": 1198,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/metricz",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 12732,
+      "images": [
+        {
+          "alt": "Material analysis dashboard in Metricz",
+          "width": 348,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fmetricz%2Fanalysis.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Uploaded workbook mapping in Metricz",
+          "width": 348,
+          "src": ""
+        },
+        {
+          "alt": "Finding investigation and source evidence in Metricz",
+          "width": 348,
+          "src": ""
+        },
+        {
+          "alt": "Excel review pack in Metricz",
+          "width": 348,
+          "src": ""
+        },
+        {
+          "alt": "Validation and reconciliation in Metricz",
+          "width": 348,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/solutions",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 3695,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/solutions",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 5620,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/industries",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 2945,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/industries",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 4830,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/custom-solutions",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 2662,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/custom-solutions",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 4082,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/about",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 5673,
+      "images": [
+        {
+          "alt": "Dion Georgel, Founder of Valeron",
+          "width": 222.625,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fabout%2Fdion-georgel.webp&w=384&q=75"
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".tracking-\\[0\\.17em\\].text-\\[\\#747168\\].uppercase"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".text-white\\/65.eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.34 (foreground color: #f3c8b6, background color: #dd622d, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".text-white\\/80"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.83 (foreground color: #f8e0d5, background color: #dd622d, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > .mt-8 > .button-secondary[href$=\"shunter\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(5)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(6)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(7)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(8)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(9)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/about",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 9248,
+      "images": [
+        {
+          "alt": "Dion Georgel, Founder of Valeron",
+          "width": 173,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fabout%2Fdion-georgel.webp&w=384&q=75"
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".tracking-\\[0\\.17em\\].text-\\[\\#747168\\].uppercase"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #747168, background color: #f7f3eb, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".text-white\\/65.eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.34 (foreground color: #f3c8b6, background color: #dd622d, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".text-white\\/80"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.83 (foreground color: #f8e0d5, background color: #dd622d, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > .mt-8 > .button-secondary[href$=\"shunter\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(4)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(5)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(6)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(7)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(8)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".min-h-24.p-4.text-center:nth-child(9)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #dd622d, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/book-demo",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 1325,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/book-demo",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 2400,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/contact",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 1325,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/contact",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 2256,
+      "images": [],
+      "violations": []
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 7002,
+      "images": [
+        {
+          "alt": "Workforce request and candidate matching in Shunter",
+          "width": 1198,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Recorded workforce assignments in Shunter",
+          "width": 670,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 10153,
+      "images": [
+        {
+          "alt": "Workforce request and candidate matching in Shunter",
+          "width": 348,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fworkforce-request.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Recorded workforce assignments in Shunter",
+          "width": 348,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 7942,
+      "images": [
+        {
+          "alt": "Maintenance in Shunter",
+          "width": 1198,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fmaintenance.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Scheduling in Shunter",
+          "width": 1198,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 11476,
+      "images": [
+        {
+          "alt": "Maintenance in Shunter",
+          "width": 348,
+          "src": "https://valeron.com.au/_next/image?url=%2Fimages%2Fshunter%2Fmaintenance.webp&w=1200&q=75"
+        },
+        {
+          "alt": "Scheduling in Shunter",
+          "width": 348,
+          "src": ""
+        }
+      ],
+      "violations": []
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 4306,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 8376,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/contractor-mobilisation",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 4436,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/contractor-mobilisation",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 8601,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/mining-timesheet-labour-capture",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 3862,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/mining-timesheet-labour-capture",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 7171,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/tool-equipment-tracking",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 3884,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/tool-equipment-tracking",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 7440,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "pageHeight": 4338,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "pageHeight": 8680,
+      "images": [],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".hover\\:text-gray-900[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".hover\\:text-gray-900[href$=\"solutions\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".tracking-wide"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.36 (foreground color: #6b7280, background color: #f7f3eb, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "width": 390,
+      "routeClose": true,
+      "sameRouteClose": true,
+      "escapeFocus": true
+    },
+    {
+      "width": 768,
+      "routeClose": true,
+      "sameRouteClose": true,
+      "escapeFocus": true
+    }
+  ],
+  "forms": [
+    {
+      "width": 1440,
+      "mode": "success",
+      "requests": 1,
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 1440,
+      "mode": "double",
+      "requests": 1,
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 1440,
+      "mode": "honeypot",
+      "requests": 1,
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 1440,
+      "mode": "failure",
+      "requests": 1,
+      "feedback": "Isolated failure"
+    },
+    {
+      "width": 1440,
+      "mode": "network",
+      "requests": 1,
+      "feedback": "Network error. Please try again."
+    },
+    {
+      "width": 1440,
+      "mode": "malformed",
+      "requests": 1,
+      "feedback": "We could not confirm your enquiry. Please try again."
+    },
+    {
+      "width": 390,
+      "mode": "success",
+      "requests": 1,
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 390,
+      "mode": "double",
+      "requests": 1,
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 390,
+      "mode": "honeypot",
+      "requests": 1,
+      "feedback": "Thanks—we’ve received your enquiry."
+    },
+    {
+      "width": 390,
+      "mode": "failure",
+      "requests": 1,
+      "feedback": "Isolated failure"
+    },
+    {
+      "width": 390,
+      "mode": "network",
+      "requests": 1,
+      "feedback": "Network error. Please try again."
+    },
+    {
+      "width": 390,
+      "mode": "malformed",
+      "requests": 1,
+      "feedback": "We could not confirm your enquiry. Please try again."
+    }
+  ],
+  "api": [
+    {
+      "name": "invalid",
+      "status": 400,
+      "body": {
+        "ok": false,
+        "error": "Missing required fields."
+      }
+    },
+    {
+      "name": "honeypot",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "accepted": false
+      }
+    }
+  ],
+  "analyticsRequests": [
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com",
+    "www.googletagmanager.com"
+  ],
+  "errors": [],
+  "og": {
+    "status": 200,
+    "width": 1200,
+    "height": 630
+  },
+  "analyticsBlockedByHarness": true,
+  "passed": true
+}

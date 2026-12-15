@@ -1,5 +1,15 @@
 # Valeron website refresh
 
+## Current production: VAL-WEB-003 CLOSED
+
+Released **15 December 2026, 17:45:39.181 AWST (09:45:39.181 UTC)**: `f17c19ad3ecc8fdf47640f0bd33380eacae8419c` / `dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn`. Owner final visual acceptance confirmed; all mandatory checks pass. [Authoritative production handover](val-web-003/PRODUCTION-RELEASE.md). Previous production and retained rollback: `3b423733e5931e36c57c394eec0ef249dab750ad` / `dpl_6ososaKa9STVa4N2CecgY5ALEPq4` (READY). Production URL: https://valeron.com.au/shunter.
+
+Fresh build/lint/typecheck and 29 tests pass; protected preview and production 16-route/34-layout verification pass; no material regression; zero critical dependency findings (10 high/7 moderate remain). G-SW6LXY29P7, privacy, enquiry integrity, campaign attribution, existing URLs, VAL-WEB-002 homepage and independent Metricz positioning are retained. Detailed Shunter release evidence, existing security/accessibility backlog and owner GA/GSC checks remain open. **VAL-WEB-004 has not commenced.**
+
+## Historical candidate and release records
+
+The pending-approval/open-package statements below describe earlier stages and are superseded by the current closure above. Older production/rollback references apply only to their named historical package.
+
 **Latest gate:** revised VAL-WEB-003 commercial acceptance and production approval for `f17c19a`. [Commercial refinement handover](val-web-003/COMMERCIAL-REFINEMENT.md). The owner accepted the design and six-module structure; the focused wording/image-placement revision preserves existing technical safeguards. Production and VAL-WEB-004 remain untouched. Prior candidate descriptions below are historical.
 
 ## Current package status

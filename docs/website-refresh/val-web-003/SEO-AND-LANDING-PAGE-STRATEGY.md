@@ -1,5 +1,7 @@
 # VAL-WEB-003 — SEO and landing-page strategy
 
+**Current disposition: VAL-WEB-003 CLOSED and deployed**, 15 December 2026, 17:45:39.181 AWST. Exact approved commit f17c19ad3ecc8fdf47640f0bd33380eacae8419c / production dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn; final owner visual acceptance confirmed. [Authoritative production handover](PRODUCTION-RELEASE.md), [standing SEO release review](SEO-RELEASE-REVIEW.md). The planning/candidate statements below are historical and superseded where approval, production or current status is discussed. Product capability evidence and separately staged pages remain outstanding. VAL-WEB-004 has not commenced.
+
 **Planning proposal, 15 December 2026.** Applies the [standing SEO standard](../SEO-STANDARD.md). No public page, title, description, canonical, indexing rule or sitemap has been changed. Commercial module names follow the owner's approved six-module structure; all functionality is governed by the [capability register](../SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md).
 
 ## Evidence and search baseline

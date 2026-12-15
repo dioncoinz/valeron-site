@@ -1,5 +1,7 @@
 # VAL-WEB-003 — implementation and acceptance handover
 
+**Current disposition: VAL-WEB-003 CLOSED and deployed**, 15 December 2026, 17:45:39.181 AWST. Exact approved commit f17c19ad3ecc8fdf47640f0bd33380eacae8419c / production dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn; final owner visual acceptance confirmed. [Authoritative production handover](PRODUCTION-RELEASE.md), [standing SEO release review](SEO-RELEASE-REVIEW.md). The planning/candidate statements below are historical and superseded where approval, production or current status is discussed. Product capability evidence and separately staged pages remain outstanding. VAL-WEB-004 has not commenced.
+
 **Superseded for current commercial acceptance by candidate `f17c19a`.** The owner accepted this design and six-module structure, then requested focused messaging and image-placement refinements. See [COMMERCIAL-REFINEMENT.md](COMMERCIAL-REFINEMENT.md) for the revised preview, wording, before/after comparison and verification. This document remains the original implementation evidence and production/rollback procedure; production remains unchanged.
 
 **Implementation and protected-preview verification complete, 15 December 2026. Commercial acceptance and production approval pending.** This record supersedes the planning-only status in the earlier review pack; planning evidence remains historical. No VAL-WEB-004 work is authorised or commenced.

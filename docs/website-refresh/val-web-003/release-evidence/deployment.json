@@ -1,0 +1,40 @@
+{
+  "id": "dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn",
+  "name": "valeron-site",
+  "url": "valeron-site-ku9o7jrar-dions-projects-820a4cef.vercel.app",
+  "type": "LAMBDAS",
+  "state": "READY",
+  "createdAt": 1797327923939,
+  "creator": {
+    "uid": "VoZamdUBec8wr84FDVqyAH4U",
+    "username": "dioncoinz-6532"
+  },
+  "project": {
+    "id": "prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ",
+    "name": "valeron-site",
+    "framework": "nextjs"
+  },
+  "meta": {
+    "githubCommitRef": "master",
+    "githubCommitSha": "f17c19ad3ecc8fdf47640f0bd33380eacae8419c",
+    "githubCommitMessage": "Refine Shunter customer benefits and place product imagery beside the hero",
+    "githubRepo": "valeron-site",
+    "githubOrg": "dioncoinz"
+  },
+  "alias": [
+    "valeron.com.au",
+    "valeron-site-xi.vercel.app",
+    "www.valeron.com.au",
+    "valeron-site-dions-projects-820a4cef.vercel.app",
+    "valeron-site-git-master-dions-projects-820a4cef.vercel.app"
+  ],
+  "target": "production",
+  "regions": [
+    "iad1"
+  ],
+  "buildingAt": 1797327925079,
+  "ready": 1797327939181,
+  "readyState": "READY",
+  "source": "git",
+  "aliasError": null
+}

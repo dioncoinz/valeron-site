@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-15T09:50:59.627Z",
+  "method": "Matched approved exact-candidate protected preview and production lab runs; fresh context, cache disabled, DPR1, all third parties blocked. Mobile 4x CPU, 100ms latency, 200000 bytes/s. No field CWV/INP claim.",
+  "performance": [
+    {
+      "environment": "approved_preview",
+      "width": 1440,
+      "run": 0,
+      "lcp": 1140,
+      "cls": 0,
+      "ttfb": 293.30000001192093,
+      "transferBytes": 1059918
+    },
+    {
+      "environment": "approved_preview",
+      "width": 1440,
+      "run": 1,
+      "lcp": 948,
+      "cls": 0,
+      "ttfb": 249.69999998807907,
+      "transferBytes": 1059918
+    },
+    {
+      "environment": "approved_preview",
+      "width": 1440,
+      "run": 2,
+      "lcp": 800,
+      "cls": 0,
+      "ttfb": 236.90000000596046,
+      "transferBytes": 1059918
+    },
+    {
+      "environment": "approved_preview",
+      "width": 390,
+      "run": 0,
+      "lcp": 2536,
+      "cls": 0,
+      "ttfb": 273.80000001192093,
+      "transferBytes": 1020980
+    },
+    {
+      "environment": "approved_preview",
+      "width": 390,
+      "run": 1,
+      "lcp": 2652,
+      "cls": 0,
+      "ttfb": 257.69999998807907,
+      "transferBytes": 278559
+    },
+    {
+      "environment": "approved_preview",
+      "width": 390,
+      "run": 2,
+      "lcp": 2608,
+      "cls": 0,
+      "ttfb": 282.09999999403954,
+      "transferBytes": 281945
+    },
+    {
+      "environment": "production",
+      "width": 1440,
+      "run": 0,
+      "lcp": 688,
+      "cls": 0,
+      "ttfb": 235.09999999403954,
+      "transferBytes": 1060016
+    },
+    {
+      "environment": "production",
+      "width": 1440,
+      "run": 1,
+      "lcp": 868,
+      "cls": 0,
+      "ttfb": 237.90000000596046,
+      "transferBytes": 1060016
+    },
+    {
+      "environment": "production",
+      "width": 1440,
+      "run": 2,
+      "lcp": 880,
+      "cls": 0,
+      "ttfb": 237.90000000596046,
+      "transferBytes": 1060016
+    },
+    {
+      "environment": "production",
+      "width": 390,
+      "run": 0,
+      "lcp": 2808,
+      "cls": 0,
+      "ttfb": 258.59999999403954,
+      "transferBytes": 257741
+    },
+    {
+      "environment": "production",
+      "width": 390,
+      "run": 1,
+      "lcp": 2160,
+      "cls": 0,
+      "ttfb": 280.90000000596046,
+      "transferBytes": 281994
+    },
+    {
+      "environment": "production",
+      "width": 390,
+      "run": 2,
+      "lcp": 2692,
+      "cls": 0,
+      "ttfb": 260.2000000178814,
+      "transferBytes": 1021029
+    }
+  ],
+  "homepage": [
+    {
+      "width": 1440,
+      "changedPixels": 61,
+      "pixels": 9430560,
+      "ratio": 0.00000646833273951918
+    },
+    {
+      "width": 390,
+      "changedPixels": 0,
+      "pixels": 3233100,
+      "ratio": 0
+    }
+  ],
+  "residualAccessibility": [],
+  "passed": true
+}

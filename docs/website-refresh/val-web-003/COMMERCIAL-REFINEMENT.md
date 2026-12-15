@@ -1,5 +1,7 @@
 # VAL-WEB-003 — commercial messaging refinement
 
+**Current disposition: VAL-WEB-003 CLOSED and deployed**, 15 December 2026, 17:45:39.181 AWST. Exact approved commit f17c19ad3ecc8fdf47640f0bd33380eacae8419c / production dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn; final owner visual acceptance confirmed. [Authoritative production handover](PRODUCTION-RELEASE.md), [standing SEO release review](SEO-RELEASE-REVIEW.md). The planning/candidate statements below are historical and superseded where approval, production or current status is discussed. Product capability evidence and separately staged pages remain outstanding. VAL-WEB-004 has not commenced.
+
 15 December 2026. The owner accepted the layout, branding, palette and six-module structure, and authorised a focused commercial-copy revision with genuine product imagery next to the hero. Production remains unapproved. This record supersedes the earlier candidate's copy acceptance items; the earlier implementation handover remains the historical verification record.
 
 ## Changes and claim boundaries

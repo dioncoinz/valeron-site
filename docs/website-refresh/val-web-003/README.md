@@ -1,5 +1,7 @@
 # VAL-WEB-003 — Shunter commercial and SEO review
 
+**Current disposition: VAL-WEB-003 CLOSED and deployed**, 15 December 2026, 17:45:39.181 AWST. Exact approved commit f17c19ad3ecc8fdf47640f0bd33380eacae8419c / production dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn; final owner visual acceptance confirmed. [Authoritative production handover](PRODUCTION-RELEASE.md), [standing SEO release review](SEO-RELEASE-REVIEW.md). The planning/candidate statements below are historical and superseded where approval, production or current status is discussed. Product capability evidence and separately staged pages remain outstanding. VAL-WEB-004 has not commenced.
+
 **Latest candidate: `f17c19a`.** The accepted layout and six-module structure are retained with stronger benefits/adoption wording and genuine imagery immediately after the hero. [Current refinement handover, preview, screenshots and final wording](COMMERCIAL-REFINEMENT.md). Commercial acceptance and production approval remain pending. Earlier candidate records below are historical.
 
 **Current status: candidate `1799db8` implemented and verified in protected preview; commercial acceptance and production approval pending. [Final handover](IMPLEMENTATION-HANDOVER.md).** The planning record below is retained as the basis for the owner's subsequent implementation approval; its earlier “no implementation authorised” statements are historical. Production remains unchanged.

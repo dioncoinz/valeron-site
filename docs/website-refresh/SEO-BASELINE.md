@@ -1,5 +1,11 @@
 # SEO preservation baseline
 
+## Current SEO release register — VAL-WEB-003
+
+15 December 2026: f17c19a deployed and verified in production. [Standing SEO acceptance](val-web-003/SEO-RELEASE-REVIEW.md), [exact live metadata and content](val-web-003/release-evidence/production/qa.json), [indexability/redirects](val-web-003/release-evidence/production-supplement.json). Shunter now targets industrial work management software with the accepted unique title/description and modular buying proposition. Existing URL/canonical, sitemap, robots and independent solution intent are preserved. Other 15 public pages retain baseline content/metadata. No material scoped deficiency identified; no verified search-volume, actual indexing, field CWV or live reporting claim. Owner account/keyword evidence remains outstanding.
+
+Earlier preservation-only instructions and metadata below are the frozen historical baseline, not a requirement to restore superseded Shunter copy.
+
 **Current requirement:** [SEO-STANDARD.md](SEO-STANDARD.md) is mandatory for every release/page. VAL-WEB-002 preserved the technical baseline and passed its [standing SEO review](val-web-002/STANDING-SEO-REVIEW.md); [production verification](val-web-002/PRODUCTION-RELEASE.md) passed.
 
 ## Frozen preservation baseline

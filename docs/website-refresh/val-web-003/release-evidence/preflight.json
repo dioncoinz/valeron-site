@@ -1,0 +1,31 @@
+{
+  "candidate": "f17c19ad3ecc8fdf47640f0bd33380eacae8419c",
+  "ownerVisualAcceptance": "Explicitly confirmed in this release turn; deploy if checks pass",
+  "applicationIdenticalToApprovedCommit": true,
+  "commercialRefinementsAndSixModuleNames": true,
+  "availabilityLimitationsRetained": true,
+  "unsupportedNamedCapabilitiesExcluded": true,
+  "genuineImageBytesUnchanged": true,
+  "homepageApplicationUnchanged": true,
+  "security": {
+    "info": 0,
+    "low": 0,
+    "moderate": 7,
+    "high": 10,
+    "critical": 0,
+    "total": 17
+  },
+  "advisoriesUnchangedFromReviewedBaseline": true,
+  "residualRisk": "17 existing noncritical findings retain previous scoped review; no new dependency or usage exposes flagged operations",
+  "standingSEO": "Reviewed against SEO-STANDARD.md and exact candidate preview evidence; no material scoped deficiency; keywords/account outcomes remain unverified",
+  "preview": "dpl_CP6Poy6WTQPMWWJN2hr6jXft9jUF",
+  "previousProductionAndRollback": "dpl_6ososaKa9STVa4N2CecgY5ALEPq4 / 3b423733e5931e36c57c394eec0ef249dab750ad",
+  "build": 0,
+  "lint": 0,
+  "typecheck": 0,
+  "tests": {
+    "passed": 29,
+    "failed": 0,
+    "skipped": 0
+  }
+}

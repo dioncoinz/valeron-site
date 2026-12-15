@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-15T09:49:53.499Z",
+  "sections": [
+    {
+      "width": 1440,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 2405,
+        "width": 1440,
+        "height": 1262
+      }
+    },
+    {
+      "width": 1440,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 1628,
+        "width": 1440,
+        "height": 777
+      }
+    },
+    {
+      "width": 768,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 2683,
+        "width": 768,
+        "height": 1648
+      }
+    },
+    {
+      "width": 768,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 1775,
+        "width": 768,
+        "height": 907
+      }
+    },
+    {
+      "width": 390,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 4027,
+        "width": 390,
+        "height": 2817
+      }
+    },
+    {
+      "width": 390,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 2608,
+        "width": 390,
+        "height": 1419
+      }
+    },
+    {
+      "width": 320,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 4416,
+        "width": 320,
+        "height": 3214
+      }
+    },
+    {
+      "width": 320,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 2823,
+        "width": 320,
+        "height": 1593
+      }
+    }
+  ],
+  "redirects": [],
+  "metaRobots": null,
+  "passed": true
+}

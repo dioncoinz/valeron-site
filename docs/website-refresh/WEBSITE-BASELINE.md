@@ -1,29 +1,28 @@
 # Production website and environment baseline
 
-## Current verified baseline — 15 December 2026
+## Current verified baseline: VAL-WEB-003 closed
 
-| Field | Final record |
+| Field | Current record |
 |---|---|
-| Package | **VAL-WEB-002 CLOSED**; mandatory production acceptance passed |
-| Production URL | https://valeron.com.au |
-| Exact approved / deployed commit | 3b423733e5931e36c57c394eec0ef249dab750ad |
-| Deployment | dpl_6ososaKa9STVa4N2CecgY5ALEPq4, READY; production custom-domain alias independently verified |
-| Deployment URL | https://valeron-site-f8xdx1jmv-dions-projects-820a4cef.vercel.app |
-| Release time | 15 December 2026, 14:22:33.130 AWST (06:22:33.130 UTC) |
-| Closure verification time | 15 December 2026 at 2:31:17 pm AWST / 2026-12-15T06:31:17.146Z |
-| Previous production / rollback commit | cec51d9a2a37f734c20624b65d87dbc7648492a9 |
-| Previous deployment / rollback target | dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi; retained READY and rollback eligible |
-| Rollback URL | https://valeron-site-40u9pkq4h-dions-projects-820a4cef.vercel.app |
-| Approved protected preview | dpl_D5hi6dmrsrdyeXmS6Mnd8DFgRtTY, exact same SHA |
-| Release method | Normal fast-forward of master to exact approved SHA through existing Git/Vercel integration; production environment build |
-| Security | Fresh audit: 0 critical, 10 high, 7 moderate; critical remediation retained; residual scoped review unchanged |
-| Analytics | G-SW6LXY29P7 only; privacy and enquiry integrity preserved; no live account changes |
-| SEO | Standing standard reviewed before release; no material deficiency; existing URLs, metadata, canonicals and indexing preserved |
-| Next package | VAL-WEB-003 implemented and verified in protected preview at `1799db8`; commercial acceptance and production approval pending. Production identity above remains unchanged |
+| Production URL | https://valeron.com.au; https://valeron.com.au/shunter |
+| Exact approved/deployed commit | f17c19ad3ecc8fdf47640f0bd33380eacae8419c |
+| Production deployment | dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn, READY; live-domain CLI inspection and aliases verified |
+| Deployment URL | https://valeron-site-ku9o7jrar-dions-projects-820a4cef.vercel.app |
+| Release time | 15 December 2026, 17:45:39.181 AWST / 09:45:39.181 UTC |
+| Previous production / rollback commit | 3b423733e5931e36c57c394eec0ef249dab750ad |
+| Retained rollback deployment | dpl_6ososaKa9STVa4N2CecgY5ALEPq4, READY |
+| Rollback URL | https://valeron-site-f8xdx1jmv-dions-projects-820a4cef.vercel.app |
+| Approved protected preview | dpl_CP6Poy6WTQPMWWJN2hr6jXft9jUF, exact same SHA; owner visual acceptance confirmed |
+| Release process | Fast-forward master to exact approved SHA; existing Git/Vercel production build |
+| Verification | Build/lint/types and 29 tests pass; 16 public routes, 34 layouts; isolated analytics/enquiries, SEO/social, accessibility and performance regression checks pass |
+| Security | 0 critical / 10 high / 7 moderate; existing reviewed backlog retained |
+| Analytics | G-SW6LXY29P7 only; privacy, attribution and lead/page-view deduplication preserved; no live account changes |
+| SEO | Standing standard reviewed; accepted Shunter metadata/content deployed; other pages, existing URLs, sitemap, robots and canonicals preserved |
+| Status | VAL-WEB-001/002/003 CLOSED. VAL-WEB-004 not commenced |
 
-Next.js 16.5.1, React/React DOM 19.2.3, Node 24, sharp 0.35.6, cross-spawn 7.1.2. Existing production environment and GA4 G-SW6LXY29P7 retained. Vercel project prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ / team_7hT5ujcaNeaF9sdcjQj2IqXb; deployment protection remains all_except_custom_domains. The current application source includes the accepted homepage and caption removal; closure/SEO documentation is separately versioned.
+Next.js 16.5.1, React/React DOM 19.2.3, Node 24, sharp 0.35.6, cross-spawn 7.1.2. Vercel project prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ / team_7hT5ujcaNeaF9sdcjQj2IqXb. Deployment protection remains all_except_custom_domains. Existing environment, homepage image/provenance and enquiry safeguards retained. Release closure documentation is versioned separately from production source.
 
-[Full verification and limitations](val-web-002/PRODUCTION-RELEASE.md), [standing SEO requirements](SEO-STANDARD.md), [rollback evidence](val-web-002/release-evidence/production-and-rollback.json). Baseline evidence is a point-in-time observation, not ongoing monitoring.
+[Production acceptance and limitations](val-web-003/PRODUCTION-RELEASE.md), [standing SEO review](val-web-003/SEO-RELEASE-REVIEW.md), [identity and rollback](val-web-003/release-evidence/production-and-rollback.json). This is point-in-time evidence, not ongoing monitoring. The [previous VAL-WEB-002 release](val-web-002/PRODUCTION-RELEASE.md) remains historical evidence.
 
 ## Historical frozen pre-implementation baseline
 

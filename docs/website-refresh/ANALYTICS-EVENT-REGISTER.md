@@ -1,5 +1,9 @@
 # Analytics event register
 
+## VAL-WEB-003 production contract verified — 15 December 2026
+
+The Shunter context and fixed allowlists below are now deployed at f17c19a / dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn. [Production Shunter event tests](val-web-003/release-evidence/shunter-production-analytics.json) and [site navigation/privacy/form tests](val-web-003/release-evidence/production-analytics.json) pass using the actual deployed runtime. G-SW6LXY29P7 only; safe UTM parameters retained; single eligible page views and accepted/deduplicated leads verified. No live GA settings changed. All test collection intercepted and accepted enquiry responses isolated; no reporting ingestion or inbox delivery claimed. [Release limitations/owner actions](val-web-003/PRODUCTION-RELEASE.md). The earlier preview-only/not-deployed statements below are historical.
+
 ## VAL-WEB-003 protected-preview contract - 15 December 2026
 
 Candidate `1799db811e117a344cafc981501ff0e9d1b4a727` adds fixed `interest=shunter` to the existing demo/enquiry context. The existing `demo_cta_click` and `product_cta_click` events accept six placements only on `/shunter`: `shunter_hero`, `shunter_adoption`, `shunter_modules`, `shunter_evidence`, `shunter_solutions`, `shunter_final`. Optional `module` is restricted to `projects`, `assets-maintenance`, `workforce`, `inventory-logistics`, `documents`, `operations`, also only on `/shunter`. Unknown values are omitted or fall back to `body`; navigation/footer precedence remains.

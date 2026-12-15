@@ -1,0 +1,20 @@
+{
+  "closedAtUTC": "2026-12-15T09:55:43.634588+00:00",
+  "status": "CLOSED",
+  "candidate": "f17c19ad3ecc8fdf47640f0bd33380eacae8419c",
+  "productionDeployment": "dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn",
+  "mandatoryChecksPassed": true,
+  "ownerVisualAcceptance": true,
+  "build": 0,
+  "lint": 0,
+  "typecheck": 0,
+  "testsPassed": 29,
+  "criticalFindings": 0,
+  "publicRoutes": 16,
+  "layouts": 34,
+  "campaignParametersPreserved": true,
+  "accessibilityFindingsIdenticalToAcceptedPreview": true,
+  "materialRegression": false,
+  "rollbackRequired": false,
+  "nextPackageStarted": false
+}

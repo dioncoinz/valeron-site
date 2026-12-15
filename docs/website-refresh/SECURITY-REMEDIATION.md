@@ -1,5 +1,7 @@
 # VAL-WEB-001 security remediation
 
+**VAL-WEB-003 production revalidation, 15 December 2026:** f17c19a / dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn retains critical remediations. [Fresh audit](val-web-003/release-evidence/security-audit.json): **0 critical / 10 high / 7 moderate**. Full advisory objects equal the previously reviewed baseline; manifests and flagged usage unchanged. No unacceptable production risk identified for this scoped change; all 17 residual findings remain open. [Production checks](val-web-003/PRODUCTION-RELEASE.md). Current rollback is the patched VAL-WEB-002 deployment dpl_6ososaKa9STVa4N2CecgY5ALEPq4, not the original vulnerable baseline. Earlier package-specific rollback statements below are historical.
+
 **15 December 2026 revalidation:** VAL-WEB-002 production 3b423733e5931e36c57c394eec0ef249dab750ad / dpl_6ososaKa9STVa4N2CecgY5ALEPq4 retains both critical remediations. Fresh audit: 0 critical / 10 high / 7 moderate; full advisory objects and dependency usage unchanged from the review below. No unacceptable scoped production risk identified. Residual findings remain open. [Current audit](val-web-002/release-evidence/security-audit.json), [release](val-web-002/PRODUCTION-RELEASE.md).
 
 ## VAL-WEB-001 remediation and residual risk review

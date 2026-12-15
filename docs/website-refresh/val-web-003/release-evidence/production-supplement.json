@@ -1,0 +1,241 @@
+{
+  "at": "2026-12-15T09:50:21.339Z",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/shunter",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/metricz",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/industries",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/custom-solutions",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/book-demo",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions/mining-workforce-management",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions/mining-shutdown-management",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions/digital-prestart-fleet-management",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions/contractor-mobilisation",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions/mining-timesheet-labour-capture",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions/tool-equipment-tracking",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    },
+    {
+      "path": "/solutions/custom-mining-software",
+      "status": 200,
+      "robots": null,
+      "xRobotsTag": null
+    }
+  ],
+  "redirects": [
+    {
+      "url": "http://valeron.com.au/shunter",
+      "status": 308,
+      "location": "https://valeron.com.au/shunter"
+    },
+    {
+      "url": "https://www.valeron.com.au/shunter",
+      "status": 308,
+      "location": "https://valeron.com.au/shunter"
+    },
+    {
+      "url": "https://valeron.com.au/shunter/",
+      "status": 308,
+      "location": "/shunter"
+    }
+  ],
+  "externalLinks": [],
+  "faq": [
+    "Can we start with one module?",
+    "Can Shunter support a whole-business rollout?",
+    "Which modules can we adopt today?",
+    "Is maintenance a separate module?",
+    "Can Documents be adopted independently?",
+    "How much does Shunter cost?",
+    "Will it work with our existing systems?",
+    "What should we bring to a demonstration?"
+  ],
+  "headingHierarchy": [
+    {
+      "level": "H1",
+      "text": "Industrial work management.Built around your business."
+    },
+    {
+      "level": "H2",
+      "text": "The right people. A clearer plan."
+    },
+    {
+      "level": "H2",
+      "text": "Less time piecing the picture together."
+    },
+    {
+      "level": "H3",
+      "text": "Clearer priorities"
+    },
+    {
+      "level": "H3",
+      "text": "Better coordination"
+    },
+    {
+      "level": "H3",
+      "text": "A manageable first step"
+    },
+    {
+      "level": "H2",
+      "text": "One module. Or a whole-business plan."
+    },
+    {
+      "level": "H3",
+      "text": "Solve the problem that matters now."
+    },
+    {
+      "level": "H3",
+      "text": "Connect the bigger picture."
+    },
+    {
+      "level": "H2",
+      "text": "Six modules. Built around your priorities."
+    },
+    {
+      "level": "H3",
+      "text": "Projects"
+    },
+    {
+      "level": "H3",
+      "text": "Assets & Maintenance"
+    },
+    {
+      "level": "H3",
+      "text": "Workforce"
+    },
+    {
+      "level": "H3",
+      "text": "Inventory & Logistics"
+    },
+    {
+      "level": "H3",
+      "text": "Documents"
+    },
+    {
+      "level": "H3",
+      "text": "Operations"
+    },
+    {
+      "level": "H3",
+      "text": "A shared foundation"
+    },
+    {
+      "level": "H2",
+      "text": "Start with the way your team works."
+    },
+    {
+      "level": "H3",
+      "text": "Understand the work"
+    },
+    {
+      "level": "H3",
+      "text": "Choose your starting point"
+    },
+    {
+      "level": "H3",
+      "text": "Plan a manageable rollout"
+    },
+    {
+      "level": "H3",
+      "text": "Know what you're committing to."
+    },
+    {
+      "level": "H2",
+      "text": "Start with a familiar operational challenge."
+    },
+    {
+      "level": "H3",
+      "text": "Mining workforce coordination"
+    },
+    {
+      "level": "H3",
+      "text": "Mining shutdown coordination"
+    },
+    {
+      "level": "H2",
+      "text": "Questions about adopting Shunter"
+    },
+    {
+      "level": "H2",
+      "text": "Show us the work you want to improve."
+    }
+  ],
+  "previewProtection": 302,
+  "passed": true
+}

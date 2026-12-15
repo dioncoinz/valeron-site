@@ -1,5 +1,7 @@
 # VAL-WEB-003 ? current SEO inventory
 
+**Current disposition: VAL-WEB-003 CLOSED and deployed**, 15 December 2026, 17:45:39.181 AWST. Exact approved commit f17c19ad3ecc8fdf47640f0bd33380eacae8419c / production dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn; final owner visual acceptance confirmed. [Authoritative production handover](PRODUCTION-RELEASE.md), [standing SEO release review](SEO-RELEASE-REVIEW.md). The planning/candidate statements below are historical and superseded where approval, production or current status is discussed. Product capability evidence and separately staged pages remain outstanding. VAL-WEB-004 has not commenced.
+
 Captured 15 December 2026 from rendered production. This is an evidence snapshot, not proposed replacement metadata. Source: [audit.json](evidence/audit.json). All 16 sitemap pages returned 200, had one H1 and one canonical, and had no observed robots exclusion. See [strategy](SEO-AND-LANDING-PAGE-STRATEGY.md) for page-specific decisions.
 
 ## /

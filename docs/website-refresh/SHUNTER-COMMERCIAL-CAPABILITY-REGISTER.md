@@ -1,5 +1,24 @@
 # Shunter commercial capability register
 
+## Approved website wording now in production — 15 December 2026
+
+Owner commercial and final visual acceptance is complete for f17c19ad3ecc8fdf47640f0bd33380eacae8419c, deployed as dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn at 17:45:39.181 AWST. [Final wording](val-web-003/release-evidence/production/final-wording.txt), [production closure](val-web-003/PRODUCTION-RELEASE.md). Last website verification: **15 December 2026**. Website package VAL-WEB-003 is CLOSED; this is not a Shunter product readiness certificate.
+
+| Exact commercial module | Approved/deployed availability wording | Evidence and continuing boundary |
+|---|---|---|
+| Projects | In development | O1/O2; no released advanced scheduling/reporting claim |
+| Assets & Maintenance | Available for sale and demonstration | O1/O2 owner-confirmed sale/demo offer; controlled-pilot context; specific workflow release set remains unverified |
+| Workforce | Demo available · rollout by agreement | O1/O2; H1 historical genuine synthetic-data screenshot; current production boundaries remain unverified |
+| Inventory & Logistics | Availability by enquiry | O1/O2; current release readiness unverified; BOM provisionally internal, not advertised as proven |
+| Documents | Availability by enquiry | O2 independent commercial module; current scope/readiness/dependencies confirmed by enquiry |
+| Operations | Demo available · rollout by agreement | O1/O2; production scope and additional development agreed before purchase |
+
+All six final benefit/purpose descriptions, shared platform wording, availability disclosures, scoping FAQ and historical screenshot were owner accepted. Available functionality and rollout commitments must still be agreed before purchase. R1 (current v1.3.0/Package B release manifest, handover and capability records) remains **not supplied** and required before asserting specific unverified functionality. No technical production-availability classification was promoted. Exclusions for Control Centre, no-code configuration, advanced Projects, integrated Reportz, custom timesheets and customer-specific functionality remain. Metricz/Reportz remain independent.
+
+## Historical planning and candidate records
+
+The draft wording and pending publication/approval statements below are retained as audit history; the accepted live wording above supersedes them. Their release-evidence limitations remain applicable.
+
 ## Current commercial-copy refinement
 
 Candidate `f17c19a` replaces repeated internal verification language with customer priorities and module benefits. [Exact benefit lines, availability labels and evidence boundaries](val-web-003/COMMERCIAL-REFINEMENT.md). Workforce and Operations now show **Demo available · rollout by agreement**; Inventory & Logistics and Documents show **Availability by enquiry**. Projects remains **In development**; Assets & Maintenance remains **Available for sale and demonstration**. The shared introduction and purchasing FAQ retain the commitment to establish features, dependencies and any additional work before purchase. These are wording changes, not changes to commercial/production classification. The missing R1 requirement remains. Final revised copy/placement acceptance and production approval are pending.

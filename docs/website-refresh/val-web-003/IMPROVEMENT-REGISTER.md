@@ -1,5 +1,25 @@
 # VAL-WEB-003 — prioritised improvement register and decisions
 
+## Final production disposition — CLOSED
+
+Owner accepted exact candidate f17c19a and final visual presentation. Released 15 December 2026 at 17:45:39.181 AWST as dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn. [Final release evidence and rollback](PRODUCTION-RELEASE.md). Mandatory preflight and production checks pass.
+
+| Improvement IDs | Final disposition |
+|---|---|
+| V003-01/05/06/09/10 | Approved proposition, six-module benefits, adoption wording, genuine historical image and purchasing/support copy deployed and verified; owner copy/visual gate complete |
+| V003-02/03/04 | Conservative public wording/availability approved and deployed. Unsupported detail excluded. R1 production release/capability evidence remains OPEN before claim expansion; no readiness upgrade |
+| V003-07/13/14 | Existing solution links/URLs retained. New module landing pages staged and NOT implemented |
+| V003-08 | Standing SEO review and deployed metadata/technical checks complete; GSC/keyword validation remains owner work |
+| V003-11/15/16 | Scoped accessibility, responsive/navigation and performance checks complete; existing unrelated contrast backlog remains OPEN |
+| V003-12 | Production analytics/privacy, campaign preservation, enquiry error/retry and deduplication verified with intercepted collection; account reporting checks remain OPEN |
+| V003-17/18 | Original workbook, keyword validation and organic/enquiry outcome measurement remain OPEN; no business-justification/VAL-WEB-004 implementation |
+| Security | Zero critical; unchanged 10 high/7 moderate findings remain OPEN under scoped review |
+| Release | CLOSED; exact SHA f17c19ad3ecc8fdf47640f0bd33380eacae8419c, rollback dpl_6ososaKa9STVa4N2CecgY5ALEPq4 / 3b42373 |
+
+## Historical implementation and planning dispositions
+
+Earlier pending acceptance/production statements below are superseded by this closure. Evidence and separately staged work remain open as specified above.
+
 **Latest refinement disposition:** V003-05/06/09/10 revised at `f17c19a` following owner feedback: benefits and adoption messaging strengthened, internal terminology reduced, genuine image moved next to the hero, concise availability retained. No new capability evidence or module readiness is implied. [Current refinement and acceptance record](COMMERCIAL-REFINEMENT.md). Design/module structure are accepted; revised wording and production approval remain at the gate.
 
 ## Current implementation disposition

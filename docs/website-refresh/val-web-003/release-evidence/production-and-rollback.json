@@ -1,0 +1,14 @@
+{
+  "previousProductionCommit": "3b423733e5931e36c57c394eec0ef249dab750ad",
+  "rollbackDeployment": "dpl_6ososaKa9STVa4N2CecgY5ALEPq4",
+  "rollbackUrl": "https://valeron-site-f8xdx1jmv-dions-projects-820a4cef.vercel.app",
+  "retainedState": "READY",
+  "deployedCommit": "f17c19ad3ecc8fdf47640f0bd33380eacae8419c",
+  "productionDeployment": "dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn",
+  "releaseTimeUTC": "2026-12-15T09:45:39.181Z",
+  "releaseTimeAWST": "2026-12-15T17:45:39.181+08:00",
+  "releaseMethod": "Normal fast-forward master 3b42373..f17c19a; Vercel Git production build",
+  "domainInspection": "Vercel CLI inspect valeron.com.au independently returned production dpl_7X2PNqb4ne57AiBhVUtjn9yspgrn READY",
+  "gitVerification": "git ls-remote origin refs/heads/master returned exact approved SHA",
+  "rolledBack": false
+}
