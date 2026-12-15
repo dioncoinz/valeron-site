@@ -37,7 +37,8 @@
 .moduleGrid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .moduleCard { padding: 28px; border: 1px solid #c5cfd5; border-top: 3px solid var(--accent); display: flex; flex-direction: column; }
 .moduleCard .status { color: #344e5e; font-weight: 600; font-size: .8125rem; line-height: 1.5; }
-.moduleCard .moduleNote { font-size: .875rem; }
+.moduleCard .moduleBenefit { color: var(--navy); font-weight: 600; }
+.adoptionStatement { color: var(--navy); font-size: 1.25rem; line-height: 1.6; font-weight: 600; margin-top: 24px; }
 .moduleCard .textLink { margin-top: auto; padding-top: 22px; }
 .shared { margin-top: 36px; padding-top: 28px; border-top: 1px solid #c5cfd5; max-width: 920px; }
 .evidenceGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }

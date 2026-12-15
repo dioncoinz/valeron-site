@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "baselineApplication": "1799db811e117a344cafc981501ff0e9d1b4a727",
+  "commands": [
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npx.cmd --no-install tsc --noEmit",
+      "exitCode": 0
+    },
+    {
+      "command": "SEO_BASE_URL=http://127.0.0.1:3104 npm.cmd test",
+      "exitCode": 0,
+      "tests": 29,
+      "passed": 29,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "applicationScope": [
+    "app/shunter/page.tsx",
+    "app/shunter/shunter.module.css"
+  ],
+  "dependencyChanges": false,
+  "securityEvidence": "Same-day implementation-evidence/checks/security-audit.json reused: 0 critical, 10 high, 7 moderate; package.json and lockfile unchanged",
+  "liveAnalyticsOrEmailDelivery": false
+}

@@ -1,0 +1,42 @@
+Browserslist: browsers data (caniuse-lite) is 11 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ Compiled successfully in 7.4s
+  Running TypeScript ...
+  Finished TypeScript in 10.4s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/25) ...
+  Generating static pages using 7 workers (6/25) 
+  Generating static pages using 7 workers (12/25) 
+  Generating static pages using 7 workers (18/25) 
+✓ Generating static pages using 7 workers (25/25) in 5.8s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/contact
+├ ○ /book-demo
+├ ○ /contact
+├ ○ /custom-solutions
+├ ƒ /examples
+├ ○ /icon.png
+├ ○ /industries
+├ ○ /metricz
+├ ○ /opengraph-image
+├ ○ /robots.txt
+├ ○ /shunter
+├ ○ /shutdown-suite
+├ ○ /sitemap.xml
+├ ○ /solutions
+└   /solutions/[slug]
+  ├ ● /solutions/mining-workforce-management
+  ├ ● /solutions/mining-shutdown-management
+  ├ ● /solutions/digital-prestart-fleet-management
+  └ ● [+4 more paths]
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
