@@ -1,5 +1,11 @@
 # Analytics event register
 
+## VAL-WEB-003 protected-preview contract - 15 December 2026
+
+Candidate `1799db811e117a344cafc981501ff0e9d1b4a727` adds fixed `interest=shunter` to the existing demo/enquiry context. The existing `demo_cta_click` and `product_cta_click` events accept six placements only on `/shunter`: `shunter_hero`, `shunter_adoption`, `shunter_modules`, `shunter_evidence`, `shunter_solutions`, `shunter_final`. Optional `module` is restricted to `projects`, `assets-maintenance`, `workforce`, `inventory-logistics`, `documents`, `operations`, also only on `/shunter`. Unknown values are omitted or fall back to `body`; navigation/footer precedence remains.
+
+No event names, GA stream, page-view owner, consent/account configuration or lead-acceptance rules changed. `G-SW6LXY29P7`, safe campaign attribution, personal-data filtering, production-only collection and accepted-receipt deduplication remain. [Isolated browser evidence](val-web-003/implementation-evidence/analytics.json) verifies all six module interactions once, rejection of unsafe contexts, two page views across two navigated pages and one lead/request on a double submission. All collection was intercepted. [Protected-preview evidence](val-web-003/implementation-evidence/preview/qa.json) checks that no Google requests occur and the actual preview endpoint cannot deliver an enquiry. Live GA reporting and inbox delivery are not claimed. **Not deployed to production.**
+
 ## VAL-WEB-002 deployed addendum — 15 December 2026
 
 The verified homepage candidate extends only the existing `placement` parameter with `homepage_hero`, `homepage_product`, `homepage_value`, `homepage_products` and `homepage_final`. Values are an explicit allowlist, accepted only on `/`; header/mobile_nav/footer precedence is preserved and unknown values fall back to body. The same delegated listener owns CTA events. Event names, products, automatic page views, accepted-enquiry receipt deduplication and G-SW6LXY29P7 are unchanged. Homepage product demo links remain product=valeron under existing path classification; placement distinguishes section context.

@@ -19,7 +19,7 @@
 | Security | Fresh audit: 0 critical, 10 high, 7 moderate; critical remediation retained; residual scoped review unchanged |
 | Analytics | G-SW6LXY29P7 only; privacy and enquiry integrity preserved; no live account changes |
 | SEO | Standing standard reviewed before release; no material deficiency; existing URLs, metadata, canonicals and indexing preserved |
-| Next package | VAL-WEB-003 not commenced; commercial content and scope approval required |
+| Next package | VAL-WEB-003 implemented and verified in protected preview at `1799db8`; commercial acceptance and production approval pending. Production identity above remains unchanged |
 
 Next.js 16.5.1, React/React DOM 19.2.3, Node 24, sharp 0.35.6, cross-spawn 7.1.2. Existing production environment and GA4 G-SW6LXY29P7 retained. Vercel project prj_iKbC36tjDxEtihXMqGvUnYEeBkOJ / team_7hT5ujcaNeaF9sdcjQj2IqXb; deployment protection remains all_except_custom_domains. The current application source includes the accepted homepage and caption removal; closure/SEO documentation is separately versioned.
 

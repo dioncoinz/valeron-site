@@ -1,6 +1,6 @@
 # VAL-WEB-003 — implementation and acceptance handover
 
-**Implementation authorised for protected preview only, 15 December 2026. Production approval pending.** This record supersedes the planning-only status in the earlier review pack; planning evidence remains historical. No VAL-WEB-004 work is authorised or commenced.
+**Implementation and protected-preview verification complete, 15 December 2026. Commercial acceptance and production approval pending.** This record supersedes the planning-only status in the earlier review pack; planning evidence remains historical. No VAL-WEB-004 work is authorised or commenced.
 
 ## Implemented scope
 
@@ -55,7 +55,7 @@ GA4 remains **G-SW6LXY29P7**. Existing `demo_cta_click` / `product_cta_click` co
 
 Build, lint, typecheck and all **29 automated tests** pass, including the existing suite and three new Shunter privacy/context/SEO checks. The local browser pass covers all 16 public pages at desktop/mobile plus Shunter tablet/narrow mobile, 12 isolated form scenarios, real no-delivery API outcomes and menu/keyboard behaviour. All non-Shunter page main text, titles, descriptions, H1s, canonicals and schema match the captured production baseline.
 
-Shunter and homepage automated contrast checks pass at tested sizes. Existing About-page contrast findings (13 nodes) and breadcrumb/eyebrow findings on five independent solution pages (3 nodes each) remain outside the scoped redesign; these are not presented as whole-site accessibility conformance. The modified shared controls introduce no new finding in the local pass. Full protected-preview results and performance comparison must be recorded before handing over the final candidate.
+Shunter and homepage automated contrast checks pass at tested sizes. Existing About-page contrast findings (13 nodes) and breadcrumb/eyebrow findings on five independent solution pages (3 nodes each) remain outside the scoped redesign; these are not presented as whole-site accessibility conformance. The modified shared controls introduce no new finding in the local pass. Final protected-preview results and matched production performance comparison are recorded below. Fresh production checks reproduce the residual About/solution findings; shared corrections reduce the total affected nodes rather than introduce new failures.
 
 Analytics browser verification executes the current source under an intercepted production origin with real Google tag execution and **all collection intercepted**. Six module events each emitted once; unsafe module/placement values were omitted; entry and demo navigation emitted one page view each; a double submission produced one request and one Shunter `generate_lead`. The candidate's preview build omits analytics, so the isolated harness installs the same source explicitly for the production-path check. Existing account reporting and real provider/inbox delivery are not claimed.
 
@@ -69,4 +69,69 @@ After commercial acceptance and explicit production approval of the exact candid
 
 If mandatory production checks fail or a material regression occurs, restore **dpl_6ososaKa9STVa4N2CecgY5ALEPq4** through the existing Vercel rollback process and verify restored identity, availability, navigation, enquiries, analytics and SEO. Record failure/restoration and account for Vercel rollback's effect on automatic domain assignment before any later release.
 
-**Current gate: protected-preview verification and final candidate identity to be appended; production deployment is not authorised.**
+## Final protected-preview acceptance record
+
+| Field | Verified record |
+|---|---|
+| Exact candidate | **1799db811e117a344cafc981501ff0e9d1b4a727** (`1799db8`) |
+| Branch | `work/val-web-003-shunter`; pushed to the existing linked website repository; `master` unchanged |
+| Protected preview | [Review Shunter](https://valeron-site-7u4qyaggx-dions-projects-820a4cef.vercel.app/shunter) - normal authorised Vercel sign-in required |
+| Deployment | `dpl_2T7yXo6Mbq3hK8EUHY9UVW1t1iYr`, READY, preview target, exact Git SHA independently checked |
+| Ready time | 15 December 2026, **16:45:21.287 AWST** / 08:45:21.287 UTC |
+| Production/protection recheck | 15 December 2026, **16:54:27 AWST**: production remains `3b42373` / `dpl_6ososaKa9STVa4N2CecgY5ALEPq4`, READY with apex/www aliases; SSO `all_except_custom_domains` remains enabled |
+| Access | Existing short-lived OIDC authorisation, scoped to preview origin; no public share link, protection change or persisted credential |
+| Build / static checks | Build, lint and typecheck pass; **29 tests pass, 0 fail, 0 skipped** |
+| Browser / layout | **16 public routes, 34 layouts**, Shunter at 1440/768/390/320px, no horizontal overflow or page errors |
+| Accessibility | Shunter: **0 automated A/AA violations** at all four sizes; homepage: 0 at desktop/mobile. Keyboard CTA and mobile route/same-route/Escape closure pass. This is not a manual full WCAG certification |
+| Enquiries | 12 isolated browser scenarios pass; actual API invalid=400, honeypot=200/accepted false, preview delivery=503. No test email or commercial lead was delivered |
+| Analytics | Preview produces **0 Google requests**. Intercepted production-path checks verify six module events once, safe parameters, single page views and one accepted lead on double submission; ID remains **G-SW6LXY29P7** |
+| Preservation | Non-Shunter main text, titles, descriptions, H1s, canonicals and schemas match all captured production pages; homepage and solution sources unchanged |
+| SEO / social | Shunter canonical unchanged; sitemap/robots byte-identical to baseline; all Shunter main links resolve; OG returns 200 at **1200 x 630**; no new routes or duplicate landing pages |
+| Security | **0 critical, 10 high, 7 moderate**; unchanged dependency tree and previously reviewed residual backlog |
+
+[Machine-readable deployment record](implementation-evidence/deployment-record.json), [browser evidence](implementation-evidence/preview/qa.json), [final technical supplement](implementation-evidence/preview/supplement.json), [checks and reproducible evidence index](implementation-evidence/README.md).
+
+The application candidate is committed and pushed at the exact SHA above. Final preview evidence and register updates are a separate local documentation follow-up; they do not alter the deployed preview or constitute a new application candidate. No application files changed after verification.
+
+### Performance and homepage regression
+
+Three fresh-context lab runs per environment and device, cache disabled, same workstation/Chrome. Mobile uses 4x CPU throttling, 100ms latency and 200,000 bytes/s. All third-party traffic is blocked. Differences include the protected preview environment; these are not field Core Web Vitals, INP or a ranking/outcome claim.
+
+| Shunter metric | Existing production | Candidate preview |
+|---|---:|---:|
+| Desktop median LCP | 1.160s (0.904-1.532) | **0.892s** (0.868-0.940) |
+| Throttled mobile median LCP | 2.508s (2.440-2.592) | **2.404s** (2.160-2.436) |
+| CLS, all runs | 0 | **0** |
+| Desktop page height, 1440px | 7,863px | 6,674px |
+| Mobile page height, 390px | 12,416px | 11,174px |
+
+No material measured performance regression. Homepage full-page comparison: **0 differing pixels on mobile**; **61 of 9,430,560 pixels on desktop** above the per-channel tolerance of 10 (0.000647%), with matching dimensions and no material visual change. Homepage content and metadata also match. [Full measurement and existing contrast evidence](implementation-evidence/performance-regression.json).
+
+### Before / after and final commercial copy
+
+| View | Existing production | Implemented protected preview |
+|---|---|---|
+| Desktop hero | [Before](evidence/shunter-hero-1440.png) | [After](implementation-evidence/preview/shunter-hero-1440.png) |
+| Mobile hero | [Before](evidence/shunter-hero-390.png) | [After](implementation-evidence/preview/shunter-hero-390.png) |
+| Complete desktop | [Before](evidence/shunter-full-1440.png) | [After](implementation-evidence/preview/shunter-full-1440.png) |
+| Complete mobile | [Before](evidence/shunter-full-390.png) | [After](implementation-evidence/preview/shunter-full-390.png) |
+| Six modules | [Original groupings](evidence/shunter-modules-1440.png) | [Desktop](implementation-evidence/preview/shunter-modules-1440.png), [mobile](implementation-evidence/preview/shunter-modules-390.png) |
+| Equal adoption pathways | Not explicit in baseline | [Desktop](implementation-evidence/preview/shunter-adoption-1440.png), [mobile](implementation-evidence/preview/shunter-adoption-390.png) |
+| Product detail | Dense full desktop interfaces | [Readable mobile detail](implementation-evidence/preview/shunter-image-390.png) with full original access |
+
+[Exact final rendered commercial wording](implementation-evidence/preview/final-wording.txt). The [permanent capability register](../SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md) records exact visible availability labels and evidence boundaries.
+
+### Standing SEO acceptance
+
+On-page intent, unique title/description, single H1/logical headings, natural terminology, original customer-focused copy, descriptive image alt and relevant internal links were reviewed. Shunter owns industrial work management; the homepage retains industrial software positioning and the workforce/shutdown pages retain distinct solution intent. No new page competes for an existing solution's primary intent. No unverified numerical benefit or endorsement was introduced.
+
+Technical review covers all 16 route statuses and canonical metadata, existing sitemap inclusion, robots configuration, parsed Organization/SoftwareApplication JSON-LD, social metadata/image response, responsive presentation, genuine WebP image delivery and lab loading performance. Shunter main destinations are internal and resolve; no new external destination was introduced. The same-day baseline verifies HTTP to HTTPS, www to apex and trailing-slash redirects; redirect/routing configuration is unchanged. Protected-preview noindex is expected and does not change production indexing. No material SEO deficiency was identified in the approved implementation scope. Keyword demand/competition validation, actual indexing, GSC/GA reporting, field CWV and historical account privacy review remain owner/account tasks; no outcomes are claimed.
+
+### Remaining acceptance and backlog
+
+1. **Commercial acceptance:** review final availability labels, scoped implementation/support/assurance wording and the labelled historical synthetic-data crop. These are the concrete remaining content choices, not requests to reapprove the six-module structure.
+2. **Production approval:** approve the exact candidate only after commercial acceptance; production deployment has not occurred. Apply the procedure and rollback reference above.
+3. **Release evidence:** obtain Shunter v1.3.0/Package B records before adding specific unverified capability claims. No security-control certification is inferred from this website work.
+4. **Existing backlog:** retain the 17 noncritical dependency findings, unrelated About/five solution-page contrast findings, owner GA/GSC checks, keyword validation and staged module pages. These do not represent newly implemented capabilities or a whole-site accessibility pass.
+
+No new exception was silently accepted on the owner's behalf. The previously authorised conservative claim treatment is applied; remaining final content acceptance is explicit. The production baseline and closed VAL-WEB-001/002 status remain unchanged. **VAL-WEB-003 remains open at commercial acceptance and production approval. VAL-WEB-004 has not commenced.**

@@ -2,7 +2,7 @@
 
 **VAL-WEB-003 implementation update:** the owner approved protected-preview work and bounded contrast/mobile-menu fixes. The Shunter candidate, conservative claim handling and verification are recorded in [IMPLEMENTATION-HANDOVER.md](val-web-003/IMPLEMENTATION-HANDOVER.md). No production release or VAL-WEB-004 work is authorised. This supersedes the planning-only VAL-WEB-003 state below; closed packages and residual security/reporting backlog remain unchanged.
 
-**15 December 2026: VAL-WEB-002 CLOSED and production verified.** Exact commit 3b423733e5931e36c57c394eec0ef249dab750ad, deployment dpl_6ososaKa9STVa4N2CecgY5ALEPq4. [Production handover](val-web-002/PRODUCTION-RELEASE.md). VAL-WEB-001 remains closed. **VAL-WEB-003 planning complete; design and implementation approval pending**, with no public website changes. [Review pack](val-web-003/README.md), [package priorities](val-web-003/IMPROVEMENT-REGISTER.md).
+**15 December 2026: VAL-WEB-002 CLOSED and production verified.** Exact commit 3b423733e5931e36c57c394eec0ef249dab750ad, deployment dpl_6ososaKa9STVa4N2CecgY5ALEPq4. [Production handover](val-web-002/PRODUCTION-RELEASE.md). VAL-WEB-001 remains closed. **VAL-WEB-003 implemented in protected preview; commercial acceptance and production approval pending.** [Review pack](val-web-003/README.md), [package priorities](val-web-003/IMPROVEMENT-REGISTER.md).
 
 ## Current dispositions
 
@@ -18,7 +18,7 @@
 | Security / VAL-010 | Fresh audit 0 critical, 10 high, 7 moderate; both prior critical findings remain remediated; scoped residual review unchanged | Separately scope the 17 noncritical package findings; reassess if usage changes |
 | GA account / privacy / VAL-006 / VAL-009 | Website transmission controls verified; account, processed reporting and historic privacy review open | Owner: stream, Realtime, generate_lead, attribution, GSC and bounded privacy review |
 | Organic measurement | Standing SEO standard requires impressions, clicks, CTR, positions and organic landing-page traffic | Owner/account access and ongoing measurement; no fabricated account evidence |
-| VAL-WEB-003 | Discovery/planning complete; six-module structure approved; proposed copy, SEO map and capability register prepared | Approve detailed content/design/scope; obtain current release proof before publishing specific unverified claims; no implementation/deployment authorised |
+| VAL-WEB-003 | Candidate `1799db8`: flagship proposition, two adoption paths, six modules, conservative availability, genuine image crop, SEO, scoped contrast/menu corrections and bounded CTA context implemented; protected preview verified | Commercial acceptance and exact production approval remain; obtain release proof before expanding specific capability claims |
 | VAL-WEB-004 resources | Existing demo CTA retained; no unavailable tools or packs advertised | Separately authorise resource/ROI scope and event contract |
 
 No product application, dedicated product page, infrastructure, dependency or live GA configuration change was introduced by VAL-WEB-002. Historical audit proposals below are retained; the current dispositions above supersede their pending states.

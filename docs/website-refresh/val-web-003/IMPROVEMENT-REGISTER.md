@@ -2,9 +2,28 @@
 
 ## Current implementation disposition
 
-The owner subsequently approved the page direction, six-module presentation, scoped shared contrast/navigation corrections and protected-preview implementation. See [implementation handover](IMPLEMENTATION-HANDOVER.md). V003-01/05/06/08/09/10/11/12/15/16 are implemented within the approved scope and undergoing final protected-preview verification. V003-02/03/04 use conservative availability/scoping wording; current production capability evidence and detailed assurances remain outstanding. V003-07 preserves existing Workforce/shutdown pages and links without rewriting unverified capabilities. V003-13/14 remain staged; no new module landing pages. V003-17/18 remain owner/reporting work. Unrelated About and independent solution-page contrast issues remain backlog. Production release and VAL-WEB-004 are not authorised. Earlier planning statuses below are retained as history.
+The owner subsequently approved the page direction, six-module presentation, scoped shared contrast/navigation corrections and protected-preview implementation. See [implementation handover](IMPLEMENTATION-HANDOVER.md). V003-01/05/06/08/09/10/11/12/15/16 are implemented within the approved scope and verified on protected preview candidate `1799db8`. V003-02/03/04 use conservative availability/scoping wording; current production capability evidence and detailed assurances remain outstanding. V003-07 preserves existing Workforce/shutdown pages and links without rewriting unverified capabilities. V003-13/14 remain staged; no new module landing pages. V003-17/18 remain owner/reporting work. Unrelated About and independent solution-page contrast issues remain backlog. Production release and VAL-WEB-004 are not authorised. Earlier planning statuses below are retained as history.
 
-**15 December 2026: planning complete; implementation and publication not authorised.** Priority is proposed sequencing, not approval. P0 = claim/approval gate; P1 = recommended first implementation; P2 = conditional or subsequent scope. Evidence: [review](README.md), [browser audit](evidence/audit.json), [SEO strategy](SEO-AND-LANDING-PAGE-STRATEGY.md), [capability register](../SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md).
+## Final candidate dispositions
+
+| IDs / area | Candidate status | Remaining action |
+|---|---|---|
+| V003-01/05/06 | Flagship proposition, exact six modules and equal adoption paths implemented | Final commercial acceptance |
+| V003-02/03/04 | Unverified details withheld; readiness and assurance boundaries visible | Obtain current release records before expanding claims; accept exact conservative wording |
+| V003-07/13/14 | Existing workforce/shutdown URLs and links preserved; no new module pages | Stage evidence-led landing pages separately |
+| V003-08 | Unique metadata, canonical, schema, alt and OG verified | Owner GSC/keyword validation and post-release observation |
+| V003-09 | Genuine historical synthetic-data crop with context, provenance and full source | Final image/crop acceptance; current release captures remain a later evidence task |
+| V003-10 | Scoped implementation/support process and eight purchasing FAQs | Accept wording; specific service/assurance commitments require separate evidence |
+| V003-11/15/16 | Shunter 0 automated A/AA findings at four widths; responsive imagery and mobile menu closure verified | About 13 and five independent solution pages 3 contrast nodes each remain separate backlog; no broader redesign |
+| V003-12 | Existing events extended with fixed safe Shunter context; enquiry/lead privacy and preview isolation pass | Live reporting remains owner verification; no account changes |
+| V003-17/18 | Original GSC workbook, keyword validation and post-release organic/enquiry measurement remain owner/future work | No live reporting outcome claimed; business justification/VAL-WEB-004 remain separately excluded |
+| Production gate | `1799db8` / `dpl_2T7yXo6Mbq3hK8EUHY9UVW1t1iYr` verified in protected preview | Commercial acceptance and production approval; retain `3b42373` / `dpl_6ososaKa9STVa4N2CecgY5ALEPq4` rollback reference |
+
+All verification evidence and exact content are linked in the [handover](IMPLEMENTATION-HANDOVER.md). No production release or package closure is claimed.
+
+## Historical planning register
+
+**Superseded planning disposition, 15 December 2026: planning complete; implementation and publication not yet authorised at that stage.** Priority is proposed sequencing, not approval. P0 = claim/approval gate; P1 = recommended first implementation; P2 = conditional or subsequent scope. Evidence: [review](README.md), [browser audit](evidence/audit.json), [SEO strategy](SEO-AND-LANDING-PAGE-STRATEGY.md), [capability register](../SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md).
 
 | ID | Priority / scope | Finding and proposed action | Acceptance evidence / decision | Status |
 |---|---|---|---|---|
@@ -27,7 +46,7 @@ The owner subsequently approved the page direction, six-module presentation, sco
 | V003-17 | P2 — search evidence | Inspect original GSC workbook and validate keyword intent/demand before expansion | Filters/date/query/page/device/country analysis recorded; no invented volumes or ranking claims | Owner-reported totals accepted for planning; Library workbook unavailable here |
 | V003-18 | P2 — measurement | Compare organic visibility and accepted enquiries after an eventual release | Comparable date windows, low-volume caveats, owner-account evidence for GSC/GA; no live settings changes | Future measurement, no outcome claimed |
 
-## Owner decisions before implementation or publication
+## Historical owner decisions before implementation
 
 | Decision | Recommendation / concrete approval item | Current disposition |
 |---|---|---|
@@ -48,4 +67,4 @@ The owner subsequently approved the page direction, six-module presentation, sco
 
 After explicit implementation approval: reconcile evidence, implement only the approved scope, review exact code/content/metadata diff, run build/lint/typecheck/applicable tests, check critical dependencies and residual risk, use protected preview without weakening protection, verify desktop/tablet/mobile and keyboard/accessibility, test isolated enquiries and analytics/privacy, apply the standing SEO standard, and present the exact candidate for production approval. Retain a known rollback deployment and repeat mandatory post-production checks if a release is later authorised.
 
-This register does not create a release candidate or authorise those implementation/deployment actions now. Package remains at the commercial design and implementation approval gate.
+The original planning table above is historical. The owner subsequently authorised implementation and protected preview. Candidate `1799db8` now awaits final commercial acceptance and production approval; the package is not closed.

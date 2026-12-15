@@ -1,8 +1,8 @@
 # VAL-WEB-003 — Shunter commercial and SEO review
 
-**Current status: protected-preview implementation authorised and completed locally; verification and production approval gate in [IMPLEMENTATION-HANDOVER.md](IMPLEMENTATION-HANDOVER.md).** The planning record below is retained as the basis for the owner's subsequent implementation approval; its earlier “no implementation authorised” statements are historical. Production remains unchanged.
+**Current status: candidate `1799db8` implemented and verified in protected preview; commercial acceptance and production approval pending. [Final handover](IMPLEMENTATION-HANDOVER.md).** The planning record below is retained as the basis for the owner's subsequent implementation approval; its earlier “no implementation authorised” statements are historical. Production remains unchanged.
 
-**Planning complete; commercial design and implementation approval pending.** Prepared 15 December 2026. No application code, public content, metadata, analytics, infrastructure or deployment was changed. VAL-WEB-001 and VAL-WEB-002 remain closed. VAL-WEB-003 is not an implemented or released package.
+**Historical planning-stage record, superseded above.** Prepared 15 December 2026. No application code, public content, metadata, analytics, infrastructure or deployment was changed. VAL-WEB-001 and VAL-WEB-002 remain closed. VAL-WEB-003 is not an implemented or released package.
 
 ## Recommendation
 
@@ -14,7 +14,8 @@ Retain “Enterprise capability. Without enterprise complexity.” and “Built 
 
 | Deliverable | Record |
 |---|---|
-| Current page assessment, recommendation and scope | This document |
+| Final implemented candidate, preview, verification and production gate | [IMPLEMENTATION-HANDOVER.md](IMPLEMENTATION-HANDOVER.md) |
+| Historical page assessment, recommendation and scope | This document |
 | Permanent commercial module and capability register | [SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md](../SHUNTER-COMMERCIAL-CAPABILITY-REGISTER.md) |
 | Ten-part page structure and actual proposed wording | [PROPOSED-PAGE-AND-COPY.md](PROPOSED-PAGE-AND-COPY.md) |
 | Keyword strategy, competitor research and six-module landing-page map | [SEO-AND-LANDING-PAGE-STRATEGY.md](SEO-AND-LANDING-PAGE-STRATEGY.md) |

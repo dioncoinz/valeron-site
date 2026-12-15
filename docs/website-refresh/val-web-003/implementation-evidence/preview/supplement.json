@@ -1,0 +1,106 @@
+{
+  "at": "2026-12-15T08:56:21.638Z",
+  "sections": [
+    {
+      "width": 1440,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 1866,
+        "width": 1440,
+        "height": 1300
+      }
+    },
+    {
+      "width": 1440,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 1117,
+        "width": 1440,
+        "height": 749
+      }
+    },
+    {
+      "width": 768,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 2086,
+        "width": 768,
+        "height": 1703
+      }
+    },
+    {
+      "width": 768,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 1234,
+        "width": 768,
+        "height": 851
+      }
+    },
+    {
+      "width": 390,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 2996,
+        "width": 390,
+        "height": 2879
+      }
+    },
+    {
+      "width": 390,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 1721,
+        "width": 390,
+        "height": 1275
+      }
+    },
+    {
+      "width": 320,
+      "id": "platform",
+      "bounds": {
+        "left": 0,
+        "top": 3442,
+        "width": 320,
+        "height": 3306
+      }
+    },
+    {
+      "width": 320,
+      "id": "adoption",
+      "bounds": {
+        "left": 0,
+        "top": 1875,
+        "width": 320,
+        "height": 1567
+      }
+    }
+  ],
+  "redirects": [
+    {
+      "url": "https://valeron-site-7u4qyaggx-dions-projects-820a4cef.vercel.app/shunter/",
+      "status": 308,
+      "location": "/shunter"
+    },
+    {
+      "url": "https://www.valeron.com.au/shunter",
+      "status": 308,
+      "location": "https://valeron.com.au/shunter"
+    },
+    {
+      "url": "http://valeron.com.au/shunter",
+      "status": 308,
+      "location": "https://valeron.com.au/shunter"
+    }
+  ],
+  "previewRobotsHeader": "noindex",
+  "metaRobots": null,
+  "unauthenticatedStatus": 302,
+  "passed": true
+}

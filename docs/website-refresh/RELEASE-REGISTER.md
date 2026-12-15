@@ -4,6 +4,19 @@
 
 15 December 2026: owner authorised Shunter commercial/SEO implementation and bounded shared usability corrections in protected preview. [Candidate handover and verification](val-web-003/IMPLEMENTATION-HANDOVER.md). No production deployment approved. Current VAL-WEB-002 production below remains the baseline and future rollback reference. Earlier planning-only statuses are historical; detailed capability release evidence remains outstanding, with conservative candidate wording.
 
+| VAL-WEB-003 field | Candidate acceptance record |
+|---|---|
+| Exact application commit | `1799db811e117a344cafc981501ff0e9d1b4a727` |
+| Protected preview | [Shunter candidate](https://valeron-site-7u4qyaggx-dions-projects-820a4cef.vercel.app/shunter) |
+| Deployment / ready time | `dpl_2T7yXo6Mbq3hK8EUHY9UVW1t1iYr`, READY; 15 December 2026 16:45:21.287 AWST |
+| Verification | Build/lint/typecheck and 29 tests pass; 16 routes/34 layouts; isolated enquiries, analytics/privacy, SEO/social and homepage regression pass |
+| Performance | Median LCP desktop 0.892s, throttled mobile 2.404s; CLS 0; no material baseline regression |
+| Security / residuals | 0 critical; existing 10 high/7 moderate backlog unchanged; unrelated existing contrast findings retained |
+| Production / future rollback | **Unchanged** `3b42373` / `dpl_6ososaKa9STVa4N2CecgY5ALEPq4`; rechecked 16:54:27 AWST |
+| Claim treatment / acceptance | Owner-authorised conservative descriptions; exact final wording/crop pending commercial acceptance; current detailed release evidence remains outstanding |
+| Status | **Implementation and protected-preview verification complete; production approval pending. Package OPEN.** No VAL-WEB-004 |
+| Evidence / procedure | [Final handover](val-web-003/IMPLEMENTATION-HANDOVER.md), [evidence index](val-web-003/implementation-evidence/README.md); deployment/rollback steps in handover |
+
 ## Current production — VAL-WEB-002 closed
 
 | Field | Final record |
@@ -23,9 +36,9 @@
 | Security | Fresh audit: 0 critical, 10 high, 7 moderate; critical remediation retained; residual scoped review unchanged |
 | Analytics | G-SW6LXY29P7 only; privacy and enquiry integrity preserved; no live account changes |
 | SEO | Standing standard reviewed before release; no material deficiency; existing URLs, metadata, canonicals and indexing preserved |
-| Next package | VAL-WEB-003 planning complete; commercial design and implementation approval pending; no release candidate or deployment authorised |
+| Next package | VAL-WEB-003 candidate `1799db8` implemented in protected preview; commercial acceptance and production approval pending |
 
-[Authoritative production verification and handover](val-web-002/PRODUCTION-RELEASE.md). [Standing SEO acceptance](SEO-STANDARD.md), [candidate assessment](val-web-002/STANDING-SEO-REVIEW.md), [owner account actions](GA4-OWNER-HANDOVER.md). Current rollback target is **dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi / cec51d9**, not the older target in the historical VAL-WEB-001 record below.
+[Authoritative production verification and handover](val-web-002/PRODUCTION-RELEASE.md). [Standing SEO acceptance](SEO-STANDARD.md), [candidate assessment](val-web-002/STANDING-SEO-REVIEW.md), [owner account actions](GA4-OWNER-HANDOVER.md). The retained **VAL-WEB-002** rollback target is **dpl_5Vd13DyjDt5QSWeWewoXRu7JjCmi / cec51d9**. A future **VAL-WEB-003** release must instead record the current production **dpl_6ososaKa9STVa4N2CecgY5ALEPq4 / 3b42373** as its rollback target.
 
 ## VAL-WEB-003 planning gate — 15 December 2026
 

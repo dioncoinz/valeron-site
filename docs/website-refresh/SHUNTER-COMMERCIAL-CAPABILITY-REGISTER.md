@@ -33,6 +33,21 @@ Read-only connected-repository discovery found older November branches and no pu
 
 Use these classifications independently for production and commercial availability: **Commercially released**, **Available for controlled pilot**, **In development**, **Planned**, **Unverified**. Record the authority as well as the label. A demonstration offer is not equivalent to a general commercial release. Where a capability is expressly excluded below, retain that restriction until specific evidence supersedes it; do not silently promote it from a screenshot or navigation item.
 
+## Implemented candidate wording - protected preview only
+
+Candidate **1799db811e117a344cafc981501ff0e9d1b4a727**, reviewed 15 December 2026. The owner authorised the recommended direction and conservative implementation; exact rendered wording and presentation now await commercial acceptance and production approval. [Complete rendered wording](val-web-003/implementation-evidence/preview/final-wording.txt) and [claim-to-evidence mapping](val-web-003/IMPLEMENTATION-HANDOVER.md) supersede the short planning drafts below for this candidate. R1 remains missing; no capability status has been promoted.
+
+| Module | Exact visible availability label | Treatment / evidence |
+|---|---|---|
+| Projects | In development | Explicit development/validation qualification; no released scheduling/reporting claim. O1/O2 |
+| Assets & Maintenance | Available for sale and demonstration | Owner-confirmed commercial offer; scope confirmed for the operation. O1/O2; no per-workflow release sign-off |
+| Workforce | Demonstrations and scoping | Current functionality and rollout boundaries to confirm. O1/O2; historical synthetic capture H1 is clearly labelled |
+| Inventory & Logistics | Availability confirmed by enquiry | Available functionality and commercial release scope to confirm. O1/O2; no BOM claim |
+| Documents | Availability confirmed by enquiry | Independent commercial module; functionality and dependencies scoped. O1/O2 |
+| Operations | Demonstrations and scoping | Confirm production capability and any additional development for the customer's scope. O1/O2 |
+
+Implementation/support and assurance copy states matters to confirm during scoping; it promises no certifications, specific integrations, universal access/audit controls, service levels, timelines or included migration. Detailed functional wording in the historical tables below remains withheld. Final acceptance items are the visible availability wording, scoped implementation/assurance wording and the historical synthetic-data crop. All specific future capability claims still require release evidence and owner approval.
+
 ## Module-level register
 
 All rows last reviewed **15 December 2026**. Production verification date is **not established** for every row until R1 is available. Release version in every row is **v1.3.0 owner-reported; per-module inclusion unverified**. These shared fields apply to the complete table, not just to the platform heading.
@@ -86,6 +101,6 @@ No capability has been promoted to **Planned** merely because it is discussed. U
 
 ## How to approve a claim
 
-For each ID, attach the precise release version/commit and manifest or handover section, supported workflow evidence, limitations and entitlement/dependency details. Record production verification date, verifier, commercial availability decision, exact approved website wording and owner approval date. Preserve superseded records. Recheck any screenshot against the same version. Only then may the implementation package use that functional claim. Current approval covers the **six-module structure**, not the proposed detailed copy or a website deployment.
+For each ID, attach the precise release version/commit and manifest or handover section, supported workflow evidence, limitations and entitlement/dependency details. Record production verification date, verifier, commercial availability decision, exact approved website wording and owner approval date. Preserve superseded records. Recheck any screenshot against the same version. Only then may the implementation package use that functional claim. Current approval covers the six-module structure and conservative protected-preview implementation described above. Detailed functional expansions and production deployment remain subject to their separate evidence and approval gates.
 
 Related: [VAL-WEB-003 review](val-web-003/README.md), [page and copy](val-web-003/PROPOSED-PAGE-AND-COPY.md), [landing-page strategy](val-web-003/SEO-AND-LANDING-PAGE-STRATEGY.md).

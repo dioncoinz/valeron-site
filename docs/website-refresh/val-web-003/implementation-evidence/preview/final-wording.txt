@@ -1,0 +1,196 @@
+SHUNTER / BY VALERON
+
+Industrial work management.
+Built around your business.
+
+Enterprise capability. Without enterprise complexity.
+
+Shunter is Valeron’s flagship industrial work management platform. Start with an individual module to address an immediate need, or plan whole-business adoption across multiple modules.
+
+Book a Shunter demo
+Explore the six modules
+↓
+
+For small and medium industrial businesses — and larger organisations looking for a practical, scoped approach.
+
+THE WORK COMES FIRST
+
+Less time piecing the picture together.
+
+Equipment records in one spreadsheet. People and availability in another. Instructions in email. When plans change, your team needs a clear place to start.
+
+Know what needs attention
+
+Identify the records, decisions and follow-up actions that matter to your operation.
+
+Keep people and work in context
+
+Define the people, information and preparation needed for the job before making a commitment.
+
+Make the first step manageable
+
+Choose an immediate business problem and agree the available functionality and scope to address it.
+
+TWO WAYS TO ADOPT SHUNTER
+
+One module. Or a whole-business plan.
+
+01 / Individual module
+
+Start with the problem in front of you.
+
+Choose a focused starting point. Assets & Maintenance, for example, can be the starting conversation for an equipment management requirement.
+
+Agree the available workflows, data, people and implementation steps for that first scope.
+
+Discuss an individual module 
+
+02 / Whole business
+
+Plan across your operation.
+
+Map how work moves across your business and identify the combination of Shunter modules that belongs in the plan.
+
+Confirm available capability, dependencies and responsibilities, then agree a practical rollout sequence.
+
+Discuss whole-business adoption 
+
+Your scope determines the starting point. Adding modules is planned around available capability and your organisation’s needs.
+
+THE MODULAR PLATFORM
+
+Six modules. A scope that fits.
+
+Choose an individual module or discuss a combination. Availability differs by module; the descriptions below explain where to start the conversation.
+
+Projects
+
+In development
+
+Discuss the project work, responsibilities and progress information your team needs to coordinate.
+
+Projects is under development and validation. It is not presented as a fully released module.
+
+Discuss Projects 
+Assets & Maintenance
+
+Available for sale and demonstration
+
+Start with the equipment your operation depends on. Discuss the asset records, maintenance and field checks relevant to your business.
+
+The available workflows and implementation scope are confirmed for your operation.
+
+Explore Assets & Maintenance 
+Workforce
+
+Demonstrations and scoping
+
+Bring a workforce requirement: the people you need, the evidence to review and the assignments to coordinate.
+
+Confirm current functionality and rollout boundaries with Valeron.
+
+Explore Workforce for mining 
+Inventory & Logistics
+
+Availability confirmed by enquiry
+
+Discuss how your teams keep track of parts, stock and the logistics information needed for operational work.
+
+Available functionality and commercial release scope need to be confirmed.
+
+Discuss Inventory & Logistics 
+Documents
+
+Availability confirmed by enquiry
+
+Make operational documents part of the conversation: who needs them, how they are maintained and how access should work.
+
+An independent commercial module. Available functionality and implementation dependencies are confirmed during scoping.
+
+Discuss Documents 
+Operations
+
+Demonstrations and scoping
+
+Discuss how planners and supervisors allocate work, coordinate resources and follow up changing priorities.
+
+Confirm production capability and any additional development needed for your scope.
+
+Discuss Operations 
+Shared platform capabilities
+
+Dashboard, Administration and Master Data support the platform. Access depends on the modules, permissions and configuration agreed for your organisation. These are not additional separately licensed modules.
+
+SEE THE WORK IN CONTEXT
+
+A closer look at Workforce.
+
+This genuine Shunter test capture shows a workforce request and candidate review. It illustrates the workflow with synthetic records, not customer results.
+
+Bring your own process to a demonstration. Valeron will confirm the current capability and implementation boundaries relevant to your operation.
+
+Explore the Workforce use case 
+Candidate-review detail from a persisted test workflow. Synthetic data; historical capture, not a current production release record.
+View the full request screenshot
+(opens in a new tab)
+ 
+
+BUILT BY INDUSTRY. DESIGNED FOR INDUSTRY.
+
+Start with the way your team works.
+
+Work with Valeron to define the first scope and the wider plan. Data preparation, configuration, training and support arrangements are discussed as part of your implementation.
+
+Understand the work
+
+Bring the process, people and information you need to coordinate.
+
+Confirm the scope
+
+Review available modules, capability boundaries and any additional requirements.
+
+Agree the rollout
+
+Define responsibilities, preparation and support before implementation.
+
+Meet the industry experience behind Valeron 
+Make assurance part of the scope.
+
+Discuss your access, data handling and operational assurance requirements with Valeron. Supported configuration, authentication, hosting, backup and integration arrangements must be confirmed for your scope before you commit.
+
+No specific security certification or third-party integration is assumed.
+
+INDUSTRIAL WORK IN PRACTICE
+
+Start with a familiar operational challenge.
+Mining workforce coordination
+
+Explore the people, requirements, readiness and assignment use case, including its scope boundaries.
+
+Explore mining workforce management 
+Mining shutdown coordination
+
+Review the shutdown planning, readiness and work-coordination conversation with Valeron.
+
+Explore mining shutdown management 
+
+Metricz and other Valeron products remain independently positioned. Explore Valeron solutions
+
+Questions about adopting Shunter
+Can we start with one module?
+Can Shunter support a whole-business rollout?
+Are all six modules fully released?
+Is maintenance a separate module?
+Can Documents be adopted independently?
+How much does Shunter cost?
+Will it work with our existing systems?
+What should we bring to a demonstration?
+
+YOUR NEXT STEP
+
+Show us the work you want to improve.
+
+One module or a wider operational plan. Tell us about the problem, and we’ll discuss where Shunter could fit.
+
+Book a Shunter demo
+Talk to Valeron
